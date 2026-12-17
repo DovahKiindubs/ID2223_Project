@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Poetry Machine",
+    "artist": "David Link",
+    "year": "2001",
+    "visual_description": "Three people in a room with a projection on the wall. One person stands at a lectern, another sits, and a third person stands nearby. The projection contains text."
+  },
+  "image_sha256": "3cf5f6c767fe0e6f9b76d8f1c1dc066a158cdb5ef21a513f245885e4403b80fc",
+  "retrieved": [
+    {
+      "id": "v2_trauma2",
+      "title": "Trauma and its aftermath",
+      "text": "In psychology, trauma refers to an overwhelming experience with enduring effects on a person's sense of safety or functioning. In a work of testimony, distinguish the narrated event from its aftermath, such as an account of recurring distress. A violent scene can document what happened while leaving the psychological effects on a particular person unknown.",
+      "source": "https://dictionary.apa.org/trauma",
+      "status": "source_checked",
+      "similarity": 0.130129
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.129386
+    },
+    {
+      "id": "migration_borders",
+      "title": "Immigration: borders, exclusion, citizenship, refugees and sovereignty",
+      "text": "Immigration generally concerns moving to another country for an indefinite stay, distinct from brief visits. Philosophical disputes concern states' rights to exclude and individuals' claims to admission or movement. Refugee protection, family reunion, labor recruitment and irregular migration introduce different obligations and vulnerabilities. The entry presents competing arguments rather than a single settled solution. Border crossing alone does not establish that a person is a refugee or in exile.",
+      "source": "https://plato.stanford.edu/entries/immigration/",
+      "status": "source_checked",
+      "similarity": 0.097813
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:21.74417Z",
+    "message": {
+      "role": "assistant",
+      "content": "Three people in a room with a projection on the wall. One person stands at a lectern, another sits, and a third person stands nearby. The projection contains text."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1559199250,
+    "load_duration": 2858041,
+    "prompt_eval_count": 1128,
+    "prompt_eval_duration": 1139365000,
+    "eval_count": 36,
+    "eval_duration": 396879000
+  }
+}

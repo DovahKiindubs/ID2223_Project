@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",
+    "artist": "Tiffany Chung",
+    "year": "2017"
+  },
+  "query": "reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries Tiffany Chung",
+  "image_sha256": "f53dfd532b09b34a4d779fd38463c028416d9b7100e7ba39bd1961d45ed1fce0",
+  "retrieved": [
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.13323
+    },
+    {
+      "id": "v2_hk",
+      "title": "Hong Kong visual culture across media",
+      "text": "M+ in Hong Kong brings visual art, design, architecture, moving image and Hong Kong visual culture into a common collecting remit for the twentieth and twenty-first centuries. This institutional framing is useful when a collection juxtaposes a design object and a moving-image installation. Their placement in the same museum does not erase the differences in how they were produced or viewed.",
+      "source": "https://www.mplus.org.hk/en/about/",
+      "status": "source_checked",
+      "similarity": 0.112888
+    },
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.066203
+    }
+  ]
+}

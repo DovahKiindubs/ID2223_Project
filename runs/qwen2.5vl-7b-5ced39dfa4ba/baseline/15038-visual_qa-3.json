@@ -1,0 +1,28 @@
+{
+  "id": "15038-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "is the woman sitting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": null,
+  "answer": "yes",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:04.856267Z",
+    "message": {
+      "role": "assistant",
+      "content": "yes"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 120691834,
+    "load_duration": 2694500,
+    "prompt_eval_count": 1171,
+    "prompt_eval_duration": 84519000,
+    "eval_count": 2,
+    "eval_duration": 17787000
+  }
+}

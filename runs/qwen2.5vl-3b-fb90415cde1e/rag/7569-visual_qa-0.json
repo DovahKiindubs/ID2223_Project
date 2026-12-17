@@ -1,0 +1,55 @@
+{
+  "id": "7569-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Mistress and Maid",
+    "question": "what is the dress color of the woman on the right?",
+    "catalog_evidence": {
+      "creator": [
+        "Johannes Vermeer"
+      ],
+      "inception": [
+        "1666"
+      ],
+      "collection": [
+        "The Frick Collection"
+      ],
+      "location": [
+        "The Frick Collection"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Dutch Golden Age painting"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "woman",
+        "domestic worker"
+      ]
+    }
+  },
+  "image_sha256": "7041f5a3377d713a7086ab00dc58533acbba5955f2905a3045b7cc828cad6603",
+  "source": "https://www.wikidata.org/wiki/Q3739396",
+  "answer": "yellow",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:18.230971Z",
+    "message": {
+      "role": "assistant",
+      "content": "yellow"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 86366459,
+    "load_duration": 3196500,
+    "prompt_eval_count": 1397,
+    "prompt_eval_duration": 57641000,
+    "eval_count": 2,
+    "eval_duration": 9678000
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "work": "CA-0577",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "fa4624e629b212e042ba9123e7d197b5e07ec896ce37d1a7578f5d9d877b2128",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "身份与再现：作品可能涉及身份的再现，通过展示一个人的足迹来象征个人或文化身份。",
+    "I": 1,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:44:11.316367Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"身份与再现：作品可能涉及身份的再现，通过展示一个人的足迹来象征个人或文化身份。\",\n  \"I\": 1,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2550613000,
+    "load_duration": 2217125,
+    "prompt_eval_count": 2045,
+    "prompt_eval_duration": 1227144000,
+    "eval_count": 133,
+    "eval_duration": 1297662000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "17490-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Singing Butler",
+    "question": "what is the dress color of the woman in the center?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "f0e13c6a9d97781ae9750c7ed4e2723d7b1fbc1571bb1be9379158e109c52aea",
+  "source": null,
+  "answer": "red",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:05.737024Z",
+    "message": {
+      "role": "assistant",
+      "content": "red"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 63792458,
+    "load_duration": 1168333,
+    "prompt_eval_count": 1186,
+    "prompt_eval_duration": 44990000,
+    "eval_count": 2,
+    "eval_duration": 9655000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "4891-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "where Caravaggio had spent the previous months before arriving in Malta?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": null,
+  "answer": "Rome",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:43:55.157093Z",
+    "message": {
+      "role": "assistant",
+      "content": "Rome"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3741612083,
+    "load_duration": 2584467750,
+    "prompt_eval_count": 1190,
+    "prompt_eval_duration": 1123419000,
+    "eval_count": 3,
+    "eval_duration": 19087000
+  }
+}

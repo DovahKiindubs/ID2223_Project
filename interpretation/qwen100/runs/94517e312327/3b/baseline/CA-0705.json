@@ -1,0 +1,40 @@
+{
+  "work": "CA-0705",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "1247fadaf1bd2d8bc8dccd12c5466918daa01c0be77762ad4dcf7d0e3411e150",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a large, black, stylized spider with red eyes and blue spots on its body, positioned in the foreground. Behind the spider, there is a green, abstract house with a yellow roof and a yellow, abstract tree with a green top. The background features a starry night sky with yellow dots.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:47.649242Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a large, black, stylized spider with red eyes and blue spots on its body, positioned in the foreground. Behind the spider, there is a green, abstract house with a yellow roof and a yellow, abstract tree with a green top. The background features a starry night sky with yellow dots.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1772373500,
+    "load_duration": 4154833,
+    "prompt_eval_count": 2056,
+    "prompt_eval_duration": 33976000,
+    "eval_count": 161,
+    "eval_duration": 1698417000
+  }
+}

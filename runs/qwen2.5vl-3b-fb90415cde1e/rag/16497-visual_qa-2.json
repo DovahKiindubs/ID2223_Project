@@ -1,0 +1,60 @@
+{
+  "id": "16497-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Persistence of Memory",
+    "question": "what is the color of the sand",
+    "catalog_evidence": {
+      "creator": [
+        "Salvador Dalí"
+      ],
+      "inception": [
+        "1931"
+      ],
+      "collection": [
+        "Museum of Modern Art"
+      ],
+      "location": [
+        "Museum of Modern Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "surrealism"
+      ],
+      "genre": [
+        "landscape painting",
+        "still life"
+      ],
+      "depicts": [
+        "watch",
+        "ant",
+        "cliff"
+      ],
+      "country of origin": [
+        "Spain"
+      ]
+    }
+  },
+  "image_sha256": "476e77f105a4af3ef179a78a4b94f7c1cc54ee3a9fffe98676ba1b8caffae8c9",
+  "source": "https://www.wikidata.org/wiki/Q25729",
+  "answer": "yellow",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:02.162217Z",
+    "message": {
+      "role": "assistant",
+      "content": "yellow"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1113640666,
+    "load_duration": 1273833,
+    "prompt_eval_count": 1287,
+    "prompt_eval_duration": 1094049000,
+    "eval_count": 2,
+    "eval_duration": 9755000
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "work": "CA-0150",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "d568ce01b4aae7c5393d08dc9df11af49a80bd2b99de85e600b9f1068ae093fd",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The artwork combines a vibrant, abstract sculpture of feet and toes with an old map of Hispaniola, suggesting a fusion of modern art and historical geography. The colorful, fluid forms of the sculpture contrast with the detailed, historical lines of the map, creating a dialogue between the past and the present.",
+    "I": 3,
+    "B": 3,
+    "M": 2,
+    "P": 1,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 2,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T19:59:52.023098Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The artwork combines a vibrant, abstract sculpture of feet and toes with an old map of Hispaniola, suggesting a fusion of modern art and historical geography. The colorful, fluid forms of the sculpture contrast with the detailed, historical lines of the map, creating a dialogue between the past and the present.\",\n  \"I\": 3,\n  \"B\": 3,\n  \"M\": 2,\n  \"P\": 1,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 3,\n  \"N\": 2,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5156207125,
+    "load_duration": 4484542,
+    "prompt_eval_count": 2012,
+    "prompt_eval_duration": 1996205000,
+    "eval_count": 166,
+    "eval_duration": 3116055000
+  },
+  "format_retry": 0
+}

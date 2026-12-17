@@ -1,0 +1,41 @@
+{
+  "work": "CA-2692",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "1a7282a5e994a40b7cce70f9d8ad747ead7ae437ef4605e7329d62156163fb10",
+  "source_ids": [
+    "arte_povera"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T23:31:26.691673Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 4,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 2\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2081310875,
+    "load_duration": 2737708,
+    "prompt_eval_count": 2090,
+    "prompt_eval_duration": 141226000,
+    "eval_count": 101,
+    "eval_duration": 1908577000
+  }
+}

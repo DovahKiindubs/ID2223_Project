@@ -1,0 +1,65 @@
+{
+  "id": "11466-visual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "what is in the background?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1874"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "realism",
+        "Impressionism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "man",
+        "boat",
+        "Seine",
+        "Argenteuil",
+        "woman",
+        "sailboat",
+        "sail",
+        "rope",
+        "straw hat",
+        "headdress",
+        "tiller"
+      ]
+    }
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": "https://www.wikidata.org/wiki/Q15290965",
+  "answer": "Seine",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:57.062743Z",
+    "message": {
+      "role": "assistant",
+      "content": "Seine"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 121614792,
+    "load_duration": 2966042,
+    "prompt_eval_count": 1281,
+    "prompt_eval_duration": 82991000,
+    "eval_count": 3,
+    "eval_duration": 18765000
+  }
+}

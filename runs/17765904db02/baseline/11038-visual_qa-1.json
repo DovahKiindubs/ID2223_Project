@@ -1,0 +1,54 @@
+{
+  "id": "11038-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Regatta at Sainte-Adresse",
+    "question": "are we at the beach?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c9607b3f9658c8c9d4f2e609cc689412ef9daeaf88a5c09b64e8cff125c354b5",
+  "source": null,
+  "answer": "Yes",
+  "raw": {
+    "created_at": 1797441732,
+    "id": "resp_03AaJ_4D56rBVCEQAAAAB9aFaGAQHLMJ3tSlzRsQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yes"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4EDvrBVCEQAAAAB9aFaGAQGTVH53vRN2egCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 533,
+      "output_tokens": 1,
+      "total_tokens": 534,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "13639-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "La Parisienne",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Félix Resurrección Hidalgo"
+      ],
+      "inception": [
+        "1889"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ]
+    }
+  },
+  "image_sha256": "6f77afec5672654ec5230b78b907065f953d90d244d7d94e729609a99d672b8e",
+  "source": "https://www.wikidata.org/wiki/Q6464290",
+  "answer": "1889",
+  "raw": {
+    "created_at": 1797441710,
+    "id": "resp_03AaJ_3-YZrBdxJAAAAAB9aFaGAQEbPXR9FzYBhQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1889"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3-jsrBdxJAAAAAB9aFaGAQHqw1wxcNsA6QCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 553,
+      "output_tokens": 2,
+      "total_tokens": 555,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

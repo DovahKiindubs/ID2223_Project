@@ -1,0 +1,41 @@
+{
+  "work": "CA-0433",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "597d2bd8beee5eeaedeaa6ae25c920f91123b0539248d16c00a9ab8eb3c9ddcb",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这件作品由一个矩形金属框架构成，框架内有垂直和水平的铁丝网，形成一个网格状的图案。框架的顶部有两个圆形金属环，背景是纯白色的。这件作品可能象征着某种限制或边界，铁丝网的网格结构可能",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T19:57:11.759746Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"interpretation\": \"这件作品由一个矩形金属框架构成，框架内有垂直和水平的铁丝网，形成一个网格状的图案。框架的顶部有两个圆形金属环，背景是纯白色的。这件作品可能象征着某种限制或边界，铁丝网的网格结构可能\",\"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 4, \"N\": 0, \"F\": 4, \"S\": 0}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3110035875,
+    "load_duration": 4206917,
+    "prompt_eval_count": 2039,
+    "prompt_eval_duration": 31132000,
+    "eval_count": 149,
+    "eval_duration": 3044679000
+  },
+  "format_retry": 1
+}

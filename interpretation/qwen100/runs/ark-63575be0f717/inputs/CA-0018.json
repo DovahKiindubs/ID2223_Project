@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "Silueta Series",
+    "artist": "Ana Mendieta",
+    "year": "1976"
+  },
+  "query": "Silueta Series Ana Mendieta",
+  "image_sha256": "3b2ca9121f79e783a4198819296e603a0ff0eead44dca59a3b9b8993461bc54b",
+  "retrieved": [
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "score": 7.3526,
+      "trace": {
+        "visible_features": [
+          "body_outline",
+          "outdoor_ground"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 4.7792,
+      "trace": {
+        "visible_features": [
+          "outdoor_ground"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "land_art",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "arte_povera",
+      "title": "Arte povera: everyday materials, materiality and commercial value",
+      "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "plant_matter"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

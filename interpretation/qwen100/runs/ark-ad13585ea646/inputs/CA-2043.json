@@ -1,0 +1,61 @@
+{
+  "fields": {
+    "title": "Sculpturing a Peace Monument",
+    "artist": "Total Refusal – Digital Disarmament (Michael Stumpf, Leonhard Müllner und Robin Klengel)",
+    "year": "2018"
+  },
+  "query": "Sculpturing a Peace Monument Total Refusal – Digital Disarmament (Michael Stumpf, Leonhard Müllner und Robin Klengel)",
+  "image_sha256": "99cf5c2748fb0cd7ba66c19fd77870ecf64d4d23d8b7c336674d9bd13da1b0d0",
+  "retrieved": [
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "score": 5.7262,
+      "trace": {
+        "visible_features": [
+          "game_interface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "digital"
+        ],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "documentary-photography",
+      "title": "Documentary photography / 纪实照片、选取与观看距离",
+      "text": "纪实摄影记录人物、地点和事件，也可通过选取被忽视的处境介入公共讨论。画面中谁位于中央、什么被裁出边框、照片是否以相同机位组成序列，都会改变证据的用途。拍摄地点和日期有助于定位一次观看，但作者立场、事件前因和现场人物的想法需要其他材料印证。",
+      "source": "https://www.tate.org.uk/art/art-terms/d/documentary-photography",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "street_scene"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_ruin",
+      "title": "Ruins, picturesque decay and abrupt destruction",
+      "text": "Artists have used ruins for mourning, picturesque pleasure, satire and speculation about catastrophe. Tate's historical survey distinguishes slow weathering from sudden destruction and traces later reinterpretations of picturesque conventions. In an image of a disused industrial site, evidence of abandonment supports a reading about decay. A claim about war, nostalgia or the cause of closure needs further context.",
+      "source": "https://www.tate.org.uk/whats-on/tate-britain/ruin-lust",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "concrete_block"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "4891-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": null,
+  "answer": "1606",
+  "raw": {
+    "created_at": 1797441580,
+    "id": "resp_03AaJ_3ep5rBgJgwAAAAB9aFaGAQI4tuf71YjmswCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1606"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3e1NrBgJgwAAAAB9aFaGAQKiZA0NnVbZLwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 506,
+      "output_tokens": 2,
+      "total_tokens": 508,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

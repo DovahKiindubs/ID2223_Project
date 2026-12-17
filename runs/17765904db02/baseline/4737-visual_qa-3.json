@@ -1,0 +1,54 @@
+{
+  "id": "4737-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "are there any grapes in the picture?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": null,
+  "answer": "Yes",
+  "raw": {
+    "created_at": 1797441516,
+    "id": "resp_03AaJ_3PBirBWrZwAAAAB9aFaGAQFEyfIHncv6vgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yes"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3POnrBWrZwAAAAB9aFaGAQFLQdZc52ofYACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 649,
+      "output_tokens": 1,
+      "total_tokens": 650,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "fields": {
+    "title": "Museum of Modern Art, Department of Eagles",
+    "artist": "Marcel Broodthaers",
+    "year": "1968"
+  },
+  "query": "Museum of Modern Art, Department of Eagles Marcel Broodthaers",
+  "image_sha256": "3de165982702c458d2af22488b67c9c0bb5a606857da5442f6c6a1a81a92e8b7",
+  "retrieved": [
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "score": 7.2206,
+      "trace": {
+        "visible_features": [
+          "display_case",
+          "exhibition_room"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "museum"
+        ],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_sing",
+      "title": "Southeast Asian contemporary art and public collections",
+      "text": "Singapore Art Museum describes its collecting and exhibition program from a Southeast Asian perspective. It presents contemporary work across several venues and uses public programs to connect collections with audiences. This offers a regional example of how collecting, exhibition sites and programming shape public encounters with contemporary art. An institutional mission provides context for those choices but cannot determine a particular artist's intention.",
+      "source": "https://www.singaporeartmuseum.sg/about",
+      "score": 4.2507,
+      "trace": {
+        "visible_features": [
+          "exhibition_room"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "museum"
+        ],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_capital",
+      "title": "Cultural capital and recognition in institutions",
+      "text": "In Bourdieu's sociology, cultural knowledge acquired through family and education can confer advantages when institutions recognize it. OpenStax describes how implicit expectations in schools reward familiarity with particular codes. An analogous question in a museum is whose prior knowledge an exhibition assumes. An expensive object alone does not show how learned cultural competencies translate into unequal access.",
+      "source": "https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education",
+      "score": 3.9928,
+      "trace": {
+        "visible_features": [
+          "display_case"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "museum"
+        ],
+        "graph_path": null
+      }
+    }
+  ]
+}

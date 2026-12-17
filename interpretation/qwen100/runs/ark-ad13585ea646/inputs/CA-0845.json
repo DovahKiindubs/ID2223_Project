@@ -1,0 +1,67 @@
+{
+  "fields": {
+    "title": "The Holy Artwork",
+    "artist": "Christian Jankowski",
+    "year": "2001"
+  },
+  "query": "The Holy Artwork Christian Jankowski",
+  "image_sha256": "e0b303c3f3d5445d249237a87f5ec34020f61416e2f288670aeef5b313917e9e",
+  "retrieved": [
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "score": 7.2359,
+      "trace": {
+        "visible_features": [
+          "body_action",
+          "stage_podium"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "body-art",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "social_practice",
+      "title": "Socially engaged practice: community, collaboration, care and pedagogy",
+      "text": "Socially engaged practice involves people and communities through collaboration, debate or social interaction. Participation can be the material of the work, with the collaborative process as important as, or more important than, a resulting object. Projects may connect to education, activism or efforts to improve local conditions. Such work often requires sustained relationships with a community. Neither a group photograph nor the artist's stated good intentions demonstrates the quality of participation.",
+      "source": "https://www.tate.org.uk/art/art-terms/s/socially-engaged-practice",
+      "score": 6.6845,
+      "trace": {
+        "visible_features": [
+          "audience",
+          "stage_podium"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "body-art",
+      "title": "Body art / 身体作为材料及行动的记录",
+      "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+      "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+      "score": 4.679,
+      "trace": {
+        "visible_features": [
+          "body_action"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "performance",
+          "relation": "inverse_related"
+        }
+      }
+    }
+  ]
+}

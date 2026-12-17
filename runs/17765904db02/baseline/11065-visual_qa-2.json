@@ -1,0 +1,54 @@
+{
+  "id": "11065-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "what is she holding?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "A cup",
+  "raw": {
+    "created_at": 1797441674,
+    "id": "resp_03AaJ_31x-rBWAawAAAAB9aFaGAQKaFWZD16rBQACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "A cup"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_317OrBWAawAAAAB9aFaGAQKoY0Yb2Zr4IwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 670,
+      "output_tokens": 2,
+      "total_tokens": 672,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "untitled (to Barnett Newman) four, 1971 for Dwan Gallery",
+    "artist": "Dan Flavin",
+    "year": "1971"
+  },
+  "query": "untitled (to Barnett Newman) four, 1971 for Dwan Gallery Dan Flavin",
+  "image_sha256": "613c9f8a121a45bba969066ee85d80348390413625fc345b39e42f8211ff53da",
+  "retrieved": [
+    {
+      "id": "arte_povera",
+      "title": "Arte povera: everyday materials, materiality and commercial value",
+      "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+      "status": "source_checked",
+      "similarity": 0.15071
+    }
+  ]
+}

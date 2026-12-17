@@ -1,0 +1,41 @@
+{
+  "work": "CA-1887",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "a0162a49d25a4991bc6f7bdc7269004325a0eca85807b98aa28123b2036ba86f",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这幅作品展示了蒲公英的图像，背景是深蓝色，蒲公英的种子在空中飘散。一位女性站在屏幕前，似乎在观看或思考。屏幕右侧有一个麦克风，可能用于讲解或评论。这幅作品可能与自然、生命或环境有关，因为蒲公英通常象征着自由和希望。",
+    "I": 0,
+    "B": 2,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 0,
+    "F": 3,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:08:14.951034Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这幅作品展示了蒲公英的图像，背景是深蓝色，蒲公英的种子在空中飘散。一位女性站在屏幕前，似乎在观看或思考。屏幕右侧有一个麦克风，可能用于讲解或评论。这幅作品可能与自然、生命或环境有关，因为蒲公英通常象征着自由和希望。\",\n\n \"I\": 0,\n \"B\": 2,\n \"M\": 0,\n \"P\": 0,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 3,\n \"N\": 0,\n \"F\": 3,\n \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3370086667,
+    "load_duration": 3741500,
+    "prompt_eval_count": 2043,
+    "prompt_eval_duration": 83039000,
+    "eval_count": 166,
+    "eval_duration": 3224009000
+  },
+  "format_retry": 0
+}

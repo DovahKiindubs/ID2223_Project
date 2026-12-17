@@ -1,0 +1,60 @@
+{
+  "fields": {
+    "title": "Napoleon Leading the Army over the Alps",
+    "artist": "Kehinde Wiley",
+    "year": "2005"
+  },
+  "query": "Napoleon Leading the Army over the Alps Kehinde Wiley",
+  "image_sha256": "2d25fce97bfd71c1e0f05786ced9cf9e6b7c3b1439e6a58ccc3ea09792577a46",
+  "retrieved": [
+    {
+      "id": "portrait",
+      "title": "Portrait / 肖像中的姿态、观看者与地位",
+      "text": "肖像通过身体朝向、衣着、视点、尺度和背景塑造人物的公共形象。低视点和昂首姿态可能来自权力肖像的惯例；同一姿态换到另一位模特身上，意义可能改变。单人特写也可以只研究光照、轮廓或相似性。应区别人物自我呈现、作者的构图决定与观者猜测的人物心理。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/portrait",
+      "score": 8.033,
+      "trace": {
+        "visible_features": [
+          "horse_rider",
+          "single_portrait"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "appropriation",
+      "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+      "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "horse_rider"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 1.3242,
+      "trace": {
+        "visible_features": [],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "over"
+        ],
+        "graph_path": null
+      }
+    }
+  ]
+}

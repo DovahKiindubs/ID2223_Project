@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Women and Dog",
+    "artist": "Marisol",
+    "year": "1963–1964"
+  },
+  "query": "Women and Dog Marisol",
+  "image_sha256": "3067ed1d76aa9673115a6433e22469e3454d37f193d1efee02aa830cfb6bd669",
+  "retrieved": [
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "status": "source_checked",
+      "similarity": 0.146442
+    }
+  ]
+}

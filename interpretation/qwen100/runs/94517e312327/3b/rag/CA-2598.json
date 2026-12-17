@@ -1,0 +1,44 @@
+{
+  "work": "CA-2598",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "779624efb2be2ba6fb03e9010c436929a2526bb0189279b95b75984edf4d0f3a",
+  "source_ids": [
+    "v2_pain3",
+    "v2_vision",
+    "colonial_domination"
+  ],
+  "answer": {
+    "interpretation": "The sculpture is a black metal bird with a dotted pattern on its wings and tail, perched on a vertical rod with a hook at the bottom. The bird's posture is dynamic, with its wings spread wide and its tail extended, suggesting movement and energy.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:45:14.685613Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The sculpture is a black metal bird with a dotted pattern on its wings and tail, perched on a vertical rod with a hook at the bottom. The bird's posture is dynamic, with its wings spread wide and its tail extended, suggesting movement and energy.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1592987084,
+    "load_duration": 2944167,
+    "prompt_eval_count": 2397,
+    "prompt_eval_duration": 152850000,
+    "eval_count": 146,
+    "eval_duration": 1409568000
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "work": "CA-3047",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "3b6f7c7a4e85a3d9e36ef581866bb34c3fd71690452c655564552baede9f7636",
+  "source_ids": [
+    "v2_conscious",
+    "v2_vision"
+  ],
+  "answer": {
+    "interpretation": "This image depicts a small, lived-in space with various personal items and furniture, suggesting a domestic setting. The presence of a television, books, and other household items indicates a personal and intimate environment. The pink hammock and the bed with a simple mattress and pillow suggest a focus on comfort and everyday life. The overall arrangement and the inclusion of personal items point towards a narrative of daily life and personal space.",
+    "I": 3,
+    "B": 3,
+    "M": 2,
+    "P": 1,
+    "C": 1,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 2,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T19:56:00.541589Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"This image depicts a small, lived-in space with various personal items and furniture, suggesting a domestic setting. The presence of a television, books, and other household items indicates a personal and intimate environment. The pink hammock and the bed with a simple mattress and pillow suggest a focus on comfort and everyday life. The overall arrangement and the inclusion of personal items point towards a narrative of daily life and personal space.\",\n  \"I\": 3,\n  \"B\": 3,\n  \"M\": 2,\n  \"P\": 1,\n  \"C\": 1,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 3,\n  \"N\": 2,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5407740125,
+    "load_duration": 3228875,
+    "prompt_eval_count": 2197,
+    "prompt_eval_duration": 1940944000,
+    "eval_count": 189,
+    "eval_duration": 3438530000
+  },
+  "format_retry": 0
+}

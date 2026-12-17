@@ -1,0 +1,40 @@
+{
+  "work": "CA-0985",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "613c9f8a121a45bba969066ee85d80348390413625fc345b39e42f8211ff53da",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "This image appears to be a minimalist abstract drawing, possibly a conceptual piece. The use of simple geometric shapes and a minimal color palette suggests an emphasis on form and space rather than narrative or emotional content.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:45:06.77187Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"This image appears to be a minimalist abstract drawing, possibly a conceptual piece. The use of simple geometric shapes and a minimal color palette suggests an emphasis on form and space rather than narrative or emotional content.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2590313500,
+    "load_duration": 2844500,
+    "prompt_eval_count": 2063,
+    "prompt_eval_duration": 1234157000,
+    "eval_count": 137,
+    "eval_duration": 1326776000
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "work": "CA-0018",
+  "arm": "rag",
+  "model": "deepseek-v4-1-flash-261017",
+  "image_sha256": "3b2ca9121f79e783a4198819296e603a0ff0eead44dca59a3b9b8993461bc54b",
+  "source_ids": [
+    "land_art",
+    "site-specific",
+    "arte_povera"
+  ],
+  "format_retry": 0,
+  "answer": {
+    "I": 3,
+    "B": 4,
+    "M": 3,
+    "P": 2,
+    "C": 1,
+    "G": 2,
+    "V": 2,
+    "A": 1,
+    "T": 1,
+    "E": 4,
+    "O": 3,
+    "N": 2,
+    "F": 3,
+    "S": 4
+  },
+  "raw": {
+    "created_at": 1797464379,
+    "id": "resp_03AaKBOcw_rBW7bgAAAAB9aFaGAQIq5wPOLwQvxgCMaxxityUPPeU",
+    "max_output_tokens": 256,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"I\": 3, \"B\": 4, \"M\": 3, \"P\": 2, \"C\": 1, \"G\": 2, \"V\": 2, \"A\": 1, \"T\": 1, \"E\": 4, \"O\": 3, \"N\": 2, \"F\": 3, \"S\": 4}"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaKBOc7urBW7bgAAAAB9aFaGAQI3W1DrBJvLLgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 1615,
+      "output_tokens": 84,
+      "total_tokens": 1699,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "text": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "store": false
+  }
+}

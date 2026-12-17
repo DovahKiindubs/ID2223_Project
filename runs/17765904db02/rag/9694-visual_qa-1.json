@@ -1,0 +1,85 @@
+{
+  "id": "9694-visual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Artist in His Museum",
+    "question": "is the man bald?",
+    "catalog_evidence": {
+      "creator": [
+        "Charles Willson Peale"
+      ],
+      "inception": [
+        "1822"
+      ],
+      "collection": [
+        "Pennsylvania Academy of the Fine Arts"
+      ],
+      "location": [
+        "Pennsylvania Academy of the Fine Arts"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "self-portrait",
+        "portrait"
+      ],
+      "depicts": [
+        "Charles Willson Peale",
+        "man"
+      ],
+      "main subject": [
+        "Charles Willson Peale"
+      ],
+      "country of origin": [
+        "United States"
+      ]
+    }
+  },
+  "image_sha256": "4a7de2a0e1e5782216f52dc8b96abc8c42f61aebf4d9dd56ce0d5efa71a49d54",
+  "source": "https://www.wikidata.org/wiki/Q7714586",
+  "answer": "No",
+  "raw": {
+    "created_at": 1797441722,
+    "id": "resp_03AaJ_4BcYrBVE5gAAAAB9aFaGAQE0Lp1lN83_tQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "No"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4BmSrBVE5gAAAAB9aFaGAQEfkn-xo-rqkwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 721,
+      "output_tokens": 1,
+      "total_tokens": 722,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

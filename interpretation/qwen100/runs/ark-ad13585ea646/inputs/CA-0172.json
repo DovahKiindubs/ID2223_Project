@@ -1,0 +1,71 @@
+{
+  "fields": {
+    "title": "Untitled (Vessel)",
+    "artist": "Magdalene Anyango N. Odundo",
+    "year": "1997"
+  },
+  "query": "Untitled (Vessel) Magdalene Anyango N. Odundo",
+  "image_sha256": "4483d3f6995e124b3cc052d43aab39e924dc60ba275797b6aad19d4a9ea466fb",
+  "retrieved": [
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 9.6877,
+      "trace": {
+        "visible_features": [
+          "curved_shell",
+          "vessel"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "vessel"
+        ],
+        "graph_path": {
+          "via": "v2_form",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 4.9763,
+      "trace": {
+        "visible_features": [
+          "curved_shell"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "sculpture",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "monochrome",
+      "title": "Monochrome / 单色表面与可见差异",
+      "text": "单色作品可借明度、密度、光泽和厚度产生差异。一个几乎相同的色域中，轻微叠层、折痕或磨光处可能比颜色名称更重要。也要辨别是作品限制了色彩，还是记录照片采用黑白摄影。由形式进一步推断精神性或纯粹性时，需要另有历史或创作材料支持。",
+      "source": "https://www.tate.org.uk/art/art-terms/m/monochrome",
+      "score": 4.9082,
+      "trace": {
+        "visible_features": [
+          "burnished_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "v2_form",
+          "relation": "inverse_related"
+        }
+      }
+    }
+  ]
+}

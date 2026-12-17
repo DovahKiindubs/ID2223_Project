@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "GTX",
+    "artist": "Hans-Jürgen Lannoch, Helga Lannoch",
+    "year": "1976"
+  },
+  "query": "GTX Hans-Jürgen Lannoch, Helga Lannoch",
+  "image_sha256": "52ea4b3fa1b91e5228c86485ab77b9fa61e0abdc9524acf7113c259adbe36d61",
+  "retrieved": []
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Desire, Despair",
+    "artist": "Jack Pierson",
+    "year": "1996",
+    "visual_description": "The image features a vertical arrangement of colorful letters on a gray background. The letters spell out \"DE SIRE PAILR\" in a playful, artistic style."
+  },
+  "image_sha256": "c85944aa590ee7a9de7a4f492185e21ce2d3dc32381780e3f465c3cf5824853e",
+  "retrieved": [
+    {
+      "id": "v2_chile",
+      "title": "Chile: public memory, testimony and archival evidence",
+      "text": "Chile's Museo de la Memoria y los Derechos Humanos documents state violations of human rights between 1973 and 1990 and commemorates victims and their families. Its holdings bring oral testimony into relation with legal records, letters, documentary photographs and broadcasts. These materials offer distinct positions from which to reconstruct events. A witness account and an administrative record can refer to the same event while preserving different kinds of evidence.",
+      "source": "https://mmdh.cl/museo",
+      "status": "source_checked",
+      "similarity": 0.088988
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.0641
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.058812
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:46.443062Z",
+    "message": {
+      "role": "assistant",
+      "content": "The image features a vertical arrangement of colorful letters on a gray background. The letters spell out \"DE SIRE PAILR\" in a playful, artistic style."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1495897791,
+    "load_duration": 2579625,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1132852000,
+    "eval_count": 34,
+    "eval_duration": 332244000
+  }
+}

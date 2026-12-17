@@ -1,0 +1,43 @@
+{
+  "work": "CA-0021",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "50351616e941c4b546d0e8aed9b917e62f8e2c0d4bc731129908dcbaa24aabed",
+  "source_ids": [
+    "installation",
+    "conceptual_art",
+    "institutional_critique"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T23:21:29.782079Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1038947584,
+    "load_duration": 4876875,
+    "prompt_eval_count": 2315,
+    "prompt_eval_duration": 163203000,
+    "eval_count": 88,
+    "eval_duration": 830272000
+  }
+}

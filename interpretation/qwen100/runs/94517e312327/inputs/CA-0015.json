@@ -1,0 +1,43 @@
+{
+  "fields": {
+    "title": "Napoleon Leading the Army over the Alps",
+    "artist": "Kehinde Wiley",
+    "year": "2005",
+    "visual_description": "A man in a gold robe rides a rearing horse. The background is red with gold patterns. The horse's hooves are on a stone. The man wears a white headband and yellow boots. The frame is ornate and gold."
+  },
+  "image_sha256": "2d25fce97bfd71c1e0f05786ced9cf9e6b7c3b1439e6a58ccc3ea09792577a46",
+  "retrieved": [
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.102926
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.09701
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:43.65828Z",
+    "message": {
+      "role": "assistant",
+      "content": "A man in a gold robe rides a rearing horse. The background is red with gold patterns. The horse's hooves are on a stone. The man wears a white headband and yellow boots. The frame is ornate and gold."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2044754583,
+    "load_duration": 7163750,
+    "prompt_eval_count": 1387,
+    "prompt_eval_duration": 1510942000,
+    "eval_count": 50,
+    "eval_duration": 498522000
+  }
+}

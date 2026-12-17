@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "Centrifuge",
+    "artist": "Sarah Sze",
+    "year": "2017"
+  },
+  "query": "Centrifuge Sarah Sze",
+  "image_sha256": "a62dfc015656c3f3a2d1a88b54104142ddc780609d06def4b89a97be74dcc080",
+  "retrieved": [
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 8.033,
+      "trace": {
+        "visible_features": [
+          "projection",
+          "scaffolding"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "video",
+      "title": "Video / 录像、回路与展陈",
+      "text": "录像可以保存已经结束的行动，也可以把正在发生的事情送回展厅。两种情形有不同的时间关系。观察摄像机、监视器、被摄对象的位置，再判断它们能否构成同一回路。一帧画面通常无法独立证明播放是实时还是预录。多屏展览还需考虑各屏同时发声或先后亮起时，观者会走向哪里。",
+      "source": "https://www.tate.org.uk/art/art-terms/v/video",
+      "score": 4.8813,
+      "trace": {
+        "visible_features": [
+          "projection"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "installation",
+          "relation": "inverse_uses_medium"
+        }
+      }
+    },
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "light_array"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

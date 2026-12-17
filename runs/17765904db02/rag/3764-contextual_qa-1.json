@@ -1,0 +1,98 @@
+{
+  "id": "3764-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Venus of Urbino",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Titian"
+      ],
+      "inception": [
+        "1538"
+      ],
+      "collection": [
+        "Uffizi Gallery"
+      ],
+      "location": [
+        "Uffizi Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Venetian school"
+      ],
+      "genre": [
+        "mythological painting",
+        "nude"
+      ],
+      "depicts": [
+        "naked woman",
+        "bed",
+        "bed sheet",
+        "mattress",
+        "cushion",
+        "dog",
+        "waist-length hair",
+        "titian hair",
+        "earring",
+        "bracelet",
+        "ring",
+        "bouquet"
+      ],
+      "main subject": [
+        "Venus"
+      ],
+      "country of origin": [
+        "Republic of Venice"
+      ]
+    }
+  },
+  "image_sha256": "22bf2c3323b058a3369a79a826dc979aaa9790b99d021855e3a0b03dca14e4c6",
+  "source": "https://www.wikidata.org/wiki/Q727875",
+  "answer": "1538",
+  "raw": {
+    "created_at": 1797441789,
+    "id": "resp_03AaJ_4RxLrBgICAAAAAB9aFaGAQKnrL70hr2Q9QCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1538"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4R9LrBgICAAAAAB9aFaGAQLkokWHdWztdACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 671,
+      "output_tokens": 2,
+      "total_tokens": 673,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

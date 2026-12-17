@@ -1,0 +1,28 @@
+{
+  "id": "9449-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Portrait of Caroline Murat, Queen of Naples",
+    "question": "where is the painting now?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3c4e324ea3061c40372ebce117048b07f0bca75c355a2c2b347f42823bb4a8a7",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:28.95602Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 125997084,
+    "load_duration": 3563417,
+    "prompt_eval_count": 1188,
+    "prompt_eval_duration": 84934000,
+    "eval_count": 2,
+    "eval_duration": 17773000
+  }
+}

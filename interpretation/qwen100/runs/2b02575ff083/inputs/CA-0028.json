@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "Untitled (Your body is a battleground)",
+    "artist": "Barbara Kruger",
+    "year": "1989"
+  },
+  "query": "Untitled (Your body is a battleground) Barbara Kruger",
+  "image_sha256": "43c2082384b66c49f26cf6441610a1ed27ea876f279b72de9bc6ce884865215e",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.167939
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.132698
+    }
+  ]
+}

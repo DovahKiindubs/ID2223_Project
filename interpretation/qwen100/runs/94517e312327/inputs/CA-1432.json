@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Coffin Paint 070329",
+    "artist": "Wang Guangle",
+    "year": "2007",
+    "visual_description": "Abstract painting with horizontal lines in brown and white, white base, no discernible subjects or figures."
+  },
+  "image_sha256": "cf0c8db6143aa08decefa9e2dbc7a336fc21879c927d29d4dcb9d94e8727df43",
+  "retrieved": [
+    {
+      "id": "feminist_aesthetics",
+      "title": "Feminist aesthetics: gaze, genius, identity and cultural value",
+      "text": "Feminist aesthetics examines how assumptions about gender shape concepts of art, artists and aesthetic value. It also considers the interaction of gender with sexuality, race, nationality and social position. Accounts of the gaze examine how images position viewers as active observers and depicted subjects as objects of attention; this concerns a structured viewing relationship rather than simply the viewer's biological sex. Critiques of artistic genius and selection practices investigate why recognition has historically been unequal.",
+      "source": "https://plato.stanford.edu/entries/feminism-aesthetics/",
+      "status": "source_checked",
+      "similarity": 0.088632
+    },
+    {
+      "id": "v2_geo",
+      "title": "Anthropocene in geoscience and cultural analysis",
+      "text": "In 2024 the International Union of Geological Sciences and the International Commission on Stratigraphy approved the rejection of a proposed formal Anthropocene Epoch. Their statement also recognizes the term's continuing use to discuss human impacts on the Earth system. In an artistic context, planetary changes and human agency can be central to the term even when a work makes no stratigraphic claim.",
+      "source": "https://stratigraphy.org/news/152",
+      "status": "source_checked",
+      "similarity": 0.086691
+    },
+    {
+      "id": "v2_debt3",
+      "title": "Debt as an obligation between borrower and lender",
+      "text": "A bond illustrates debt as a relationship with a time dimension. An issuer borrows funds and agrees to repay principal at maturity, generally with specified interest payments. In interpreting a financial document displayed as art, identify who owes what to whom and when payment is due. A price or an image of money by itself establishes no such obligation.",
+      "source": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+      "status": "source_checked",
+      "similarity": 0.086409
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:02.561857Z",
+    "message": {
+      "role": "assistant",
+      "content": "Abstract painting with horizontal lines in brown and white, white base, no discernible subjects or figures."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1648210542,
+    "load_duration": 6604792,
+    "prompt_eval_count": 1351,
+    "prompt_eval_duration": 1424659000,
+    "eval_count": 21,
+    "eval_duration": 183755000
+  }
+}

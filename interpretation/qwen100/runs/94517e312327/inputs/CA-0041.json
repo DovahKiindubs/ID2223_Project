@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "The Repair from Occident to Extra-Occidental Cultures",
+    "artist": "Kader Attia",
+    "year": "2012",
+    "visual_description": "A museum exhibit features various sculptures and busts displayed on shelves. Busts are arranged in rows, with some standing upright and others lying flat. The display includes framed photographs and books, creating a structured and organized presentation."
+  },
+  "image_sha256": "2dec8c4c4a858ed54c5d372e59478def9d1f15898207fd34addc66caf18baccb",
+  "retrieved": [
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "status": "source_checked",
+      "similarity": 0.116143
+    },
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "status": "source_checked",
+      "similarity": 0.078898
+    },
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "status": "source_checked",
+      "similarity": 0.071647
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:01.407057Z",
+    "message": {
+      "role": "assistant",
+      "content": "A museum exhibit features various sculptures and busts displayed on shelves. Busts are arranged in rows, with some standing upright and others lying flat. The display includes framed photographs and books, creating a structured and organized presentation."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1575476333,
+    "load_duration": 3076417,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1120385000,
+    "eval_count": 45,
+    "eval_duration": 431597000
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Museum of Modern Art, Department of Eagles",
+    "artist": "Marcel Broodthaers",
+    "year": "1968",
+    "visual_description": "Two men stand in an art gallery, examining framed artworks on the walls. Tables display various objects, including a bird and a globe. The room is well-lit, focusing on the artworks and the visitors."
+  },
+  "image_sha256": "3de165982702c458d2af22488b67c9c0bb5a606857da5442f6c6a1a81a92e8b7",
+  "retrieved": [
+    {
+      "id": "v2_lux3",
+      "title": "Luxury, adornment and restrictions of rank",
+      "text": "The V&A describes medieval European jewellery in a hierarchy of rank, with precious metals and gemstones worn by nobles and simpler materials common among lower ranks. Adornment could also carry protective meaning. Luxury can therefore concern socially restricted access to materials as well as display. A contemporary imitation of a jewel may invoke this distinction without itself being expensive.",
+      "source": "https://www.vam.ac.uk/articles/a-history-of-jewellery",
+      "status": "source_checked",
+      "similarity": 0.1145
+    },
+    {
+      "id": "arte_povera",
+      "title": "Arte povera: everyday materials, materiality and commercial value",
+      "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+      "status": "source_checked",
+      "similarity": 0.072593
+    },
+    {
+      "id": "v2_sing",
+      "title": "Southeast Asian contemporary art and public collections",
+      "text": "Singapore Art Museum describes its collecting and exhibition program from a Southeast Asian perspective. It presents contemporary work across several venues and uses public programs to connect collections with audiences. This offers a regional example of how collecting, exhibition sites and programming shape public encounters with contemporary art. An institutional mission provides context for those choices but cannot determine a particular artist's intention.",
+      "source": "https://www.singaporeartmuseum.sg/about",
+      "status": "source_checked",
+      "similarity": 0.068151
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:41.564947Z",
+    "message": {
+      "role": "assistant",
+      "content": "Two men stand in an art gallery, examining framed artworks on the walls. Tables display various objects, including a bird and a globe. The room is well-lit, focusing on the artworks and the visitors."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1550989542,
+    "load_duration": 2087750,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1127901000,
+    "eval_count": 43,
+    "eval_duration": 408405000
+  }
+}

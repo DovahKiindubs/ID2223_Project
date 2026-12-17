@@ -1,0 +1,82 @@
+{
+  "id": "11065-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "what is she holding?",
+    "catalog_evidence": {
+      "creator": [
+        "Frederick Sandys"
+      ],
+      "inception": [
+        "1868"
+      ],
+      "collection": [
+        "Birmingham Museums Trust",
+        "Birmingham Museum and Art Gallery"
+      ],
+      "location": [
+        "Birmingham Museum and Art Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "panel",
+        "gilding"
+      ],
+      "movement": [
+        "Pre-Raphaelite Brotherhood"
+      ],
+      "genre": [
+        "mythological painting"
+      ],
+      "depicts": [
+        "Anura"
+      ]
+    }
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": "https://www.wikidata.org/wiki/Q6805218",
+  "answer": "A cup",
+  "raw": {
+    "created_at": 1797441565,
+    "id": "resp_03AaJ_3bEarBWxmAAAAAB9aFaGAQHDp1CTQ9hy-wCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "A cup"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3bPWrBWxmAAAAAB9aFaGAQH86ZtbXaVLoACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 759,
+      "output_tokens": 2,
+      "total_tokens": 761,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

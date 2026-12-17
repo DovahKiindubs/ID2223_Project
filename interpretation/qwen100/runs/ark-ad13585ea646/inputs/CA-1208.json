@@ -1,0 +1,60 @@
+{
+  "fields": {
+    "title": "The Abandoned",
+    "artist": "Liu Heng",
+    "year": "2002"
+  },
+  "query": "The Abandoned Liu Heng",
+  "image_sha256": "30b590f850d2c411ce4671932f1b2e5941dc76130c5272781094e385a579bb1d",
+  "retrieved": [
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 7.6401,
+      "trace": {
+        "visible_features": [
+          "exhibition_room",
+          "mesh_grid"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "building_volume"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_ruin",
+      "title": "Ruins, picturesque decay and abrupt destruction",
+      "text": "Artists have used ruins for mourning, picturesque pleasure, satire and speculation about catastrophe. Tate's historical survey distinguishes slow weathering from sudden destruction and traces later reinterpretations of picturesque conventions. In an image of a disused industrial site, evidence of abandonment supports a reading about decay. A claim about war, nostalgia or the cause of closure needs further context.",
+      "source": "https://www.tate.org.uk/whats-on/tate-britain/ruin-lust",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "building_volume"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

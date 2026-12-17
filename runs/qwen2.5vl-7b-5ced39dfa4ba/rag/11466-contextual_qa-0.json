@@ -1,0 +1,65 @@
+{
+  "id": "11466-contextual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1874"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "realism",
+        "Impressionism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "man",
+        "boat",
+        "Seine",
+        "Argenteuil",
+        "woman",
+        "sailboat",
+        "sail",
+        "rope",
+        "straw hat",
+        "headdress",
+        "tiller"
+      ]
+    }
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": "https://www.wikidata.org/wiki/Q15290965",
+  "answer": "Édouard Manet",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:14.013111Z",
+    "message": {
+      "role": "assistant",
+      "content": "Édouard Manet"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 305421375,
+    "load_duration": 3841042,
+    "prompt_eval_count": 1283,
+    "prompt_eval_duration": 175284000,
+    "eval_count": 7,
+    "eval_duration": 106047000
+  }
+}

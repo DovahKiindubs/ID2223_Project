@@ -1,0 +1,61 @@
+{
+  "fields": {
+    "title": "reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",
+    "artist": "Tiffany Chung",
+    "year": "2017"
+  },
+  "query": "reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries Tiffany Chung",
+  "image_sha256": "f53dfd532b09b34a4d779fd38463c028416d9b7100e7ba39bd1961d45ed1fce0",
+  "retrieved": [
+    {
+      "id": "v2_diaspora",
+      "title": "Diaspora and cultural belonging",
+      "text": "Tate describes diaspora through the cultural experiences of people who migrate and their descendants. In art, ties across places can yield competing accounts of belonging, displacement and how a community represents itself. A diasporic reading gains support when a work engages those ties across generations or places. An artist's birthplace alone gives little evidence about the work's subject.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/diaspora",
+      "score": 6.5668,
+      "trace": {
+        "visible_features": [
+          "map_surface",
+          "route_lines"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_disp2",
+      "title": "Displacement within national borders",
+      "text": "UNHCR describes internal displacement as forced flight from home while remaining within one's country. Conflict, persecution and disasters are among its causes. Both the involuntary character of departure and the border crossed matter. Evidence of uprooting can support a displacement interpretation even when a person's legal status is unknown.",
+      "source": "https://www.unhcr.org/about-unhcr/who-we-protect/internally-displaced-people",
+      "score": 6.5668,
+      "trace": {
+        "visible_features": [
+          "map_surface",
+          "route_lines"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "migration_borders",
+      "title": "Immigration: borders, exclusion, citizenship, refugees and sovereignty",
+      "text": "Immigration generally concerns moving to another country for an indefinite stay, distinct from brief visits. Philosophical disputes concern states' rights to exclude and individuals' claims to admission or movement. Refugee protection, family reunion, labor recruitment and irregular migration introduce different obligations and vulnerabilities. The entry presents competing arguments rather than a single settled solution. Border crossing alone does not establish that a person is a refugee or in exile.",
+      "source": "https://plato.stanford.edu/entries/immigration/",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "route_lines"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

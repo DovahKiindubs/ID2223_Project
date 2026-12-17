@@ -1,0 +1,42 @@
+{
+  "work": "CA-0900",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "41acec4f6161ae9f2351b6ab4d6278bb2dc76d020d5d943542bc13c198236dad",
+  "source_ids": [
+    "colonial_domination"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a woman standing against a pink background, wearing a brown off-the-shoulder top and a green skirt. Her hands are in her pockets, and she has short, gray hair. The pink background and the woman's attire suggest a sense of modernity and perhaps a touch of elegance.",
+    "I": 0,
+    "B": 2,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:14.348191Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a woman standing against a pink background, wearing a brown off-the-shoulder top and a green skirt. Her hands are in her pockets, and she has short, gray hair. The pink background and the woman's attire suggest a sense of modernity and perhaps a touch of elegance.\",\n  \"I\": 0, \"B\": 2, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1749568208,
+    "load_duration": 2701250,
+    "prompt_eval_count": 2110,
+    "prompt_eval_duration": 81215000,
+    "eval_count": 158,
+    "eval_duration": 1636844000
+  }
+}

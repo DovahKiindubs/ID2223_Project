@@ -1,0 +1,28 @@
+{
+  "id": "14154-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Dogs Playing Poker",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "52e34e4bfb475e0a2d776f28c1c654023eeb16dfb77d8a38ec26c9e9fb23f467",
+  "source": null,
+  "answer": "1896",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:15.123374Z",
+    "message": {
+      "role": "assistant",
+      "content": "1896"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 175074250,
+    "load_duration": 2726167,
+    "prompt_eval_count": 1194,
+    "prompt_eval_duration": 84795000,
+    "eval_count": 5,
+    "eval_duration": 69821000
+  }
+}

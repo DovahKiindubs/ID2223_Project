@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Reef",
+    "artist": "Liz Larner",
+    "year": "2019"
+  },
+  "query": "Reef Liz Larner",
+  "image_sha256": "db27da97b9991a7f98ca4a6328439ac08e86ec50c27dbb1af01afc026c75ae5b",
+  "retrieved": []
+}

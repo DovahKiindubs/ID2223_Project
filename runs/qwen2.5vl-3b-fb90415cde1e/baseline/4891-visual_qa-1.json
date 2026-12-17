@@ -1,0 +1,28 @@
+{
+  "id": "4891-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "what is on the table?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": null,
+  "answer": "skull",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:42.084532Z",
+    "message": {
+      "role": "assistant",
+      "content": "skull"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 82213375,
+    "load_duration": 2396708,
+    "prompt_eval_count": 1182,
+    "prompt_eval_duration": 46193000,
+    "eval_count": 3,
+    "eval_duration": 18738000
+  }
+}

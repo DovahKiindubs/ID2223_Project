@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Les Pissenlits",
+    "artist": "Michel Bret, Edmond Couchot",
+    "year": "1990",
+    "visual_description": "A woman stands in front of a screen displaying dandelions. A microphone is positioned on a stand to her right. The screen is mounted on a white wall."
+  },
+  "image_sha256": "a0162a49d25a4991bc6f7bdc7269004325a0eca85807b98aa28123b2036ba86f",
+  "retrieved": [
+    {
+      "id": "internet_art",
+      "title": "Internet and software art: network, browser, interface and virtuality",
+      "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+      "status": "source_checked",
+      "similarity": 0.110941
+    },
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.074551
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.066281
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:18.560044Z",
+    "message": {
+      "role": "assistant",
+      "content": "A woman stands in front of a screen displaying dandelions. A microphone is positioned on a stand to her right. The screen is mounted on a white wall."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1545703375,
+    "load_duration": 43929291,
+    "prompt_eval_count": 1119,
+    "prompt_eval_duration": 1110694000,
+    "eval_count": 34,
+    "eval_duration": 366253000
+  }
+}

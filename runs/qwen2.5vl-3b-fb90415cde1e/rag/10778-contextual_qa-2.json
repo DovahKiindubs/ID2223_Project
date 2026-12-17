@@ -1,0 +1,55 @@
+{
+  "id": "10778-contextual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "where is the painting on display?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1863"
+      ],
+      "collection": [
+        "Musée d'Orsay"
+      ],
+      "location": [
+        "Musée d'Orsay"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "French Realism"
+      ],
+      "genre": [
+        "nude"
+      ],
+      "depicts": [
+        "Victorine Meurent",
+        "Laure"
+      ]
+    }
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": "https://www.wikidata.org/wiki/Q737062",
+  "answer": "Musée d'Orsay",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:38.895442Z",
+    "message": {
+      "role": "assistant",
+      "content": "Musée d'Orsay"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 135737042,
+    "load_duration": 3253000,
+    "prompt_eval_count": 1292,
+    "prompt_eval_duration": 57582000,
+    "eval_count": 7,
+    "eval_duration": 58723000
+  }
+}

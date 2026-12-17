@@ -1,0 +1,77 @@
+{
+  "id": "14247-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "what is the man reading?",
+    "catalog_evidence": {
+      "creator": [
+        "George W. Joy"
+      ],
+      "inception": [
+        "1895"
+      ],
+      "collection": [
+        "London Museum"
+      ],
+      "location": [
+        "London Museum"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "Omnibus"
+      ]
+    }
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": "https://www.wikidata.org/wiki/Q30716130",
+  "answer": "newspaper",
+  "raw": {
+    "created_at": 1797441762,
+    "id": "resp_03AaJ_4LHQrBdeMgAAAAB9aFaGAQIdWvCKpE8h1QCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "newspaper"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4LRjrBdeMgAAAAB9aFaGAQLRbg_0RP6c5QCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 566,
+      "output_tokens": 3,
+      "total_tokens": 569,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

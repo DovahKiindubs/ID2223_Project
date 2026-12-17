@@ -1,0 +1,44 @@
+{
+  "work": "CA-0667",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "1f4894f99af78bed59cddd2057218eb49b812522e3d67ed2b19544c8084760d2",
+  "source_ids": [
+    "v2_global2",
+    "v2_conscious",
+    "colonial_domination"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a white, pixelated structure with a grid-like pattern, supported by four black legs, set against a blue background. This structure appears to be an abstract representation of a building or a monument.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:43:48.280424Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a white, pixelated structure with a grid-like pattern, supported by four black legs, set against a blue background. This structure appears to be an abstract representation of a building or a monument.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2752734084,
+    "load_duration": 2389250,
+    "prompt_eval_count": 2287,
+    "prompt_eval_duration": 1321153000,
+    "eval_count": 136,
+    "eval_duration": 1405812000
+  }
+}

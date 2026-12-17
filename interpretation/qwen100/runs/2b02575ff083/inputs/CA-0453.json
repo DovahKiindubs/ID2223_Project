@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Le Mur s'en va (The wall goes away)",
+    "artist": "Craig Kauffman",
+    "year": "1969"
+  },
+  "query": "Le Mur s'en va (The wall goes away) Craig Kauffman",
+  "image_sha256": "f21b7ce3166fd81c949e70d9815fe20bf481516c71e96e045ca7517a4059f94a",
+  "retrieved": [
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.164465
+    }
+  ]
+}

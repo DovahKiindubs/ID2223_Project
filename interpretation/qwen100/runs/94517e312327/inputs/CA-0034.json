@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "160 cm Line Tattooed on 4 People",
+    "artist": "Santiago Sierra",
+    "year": "2000",
+    "visual_description": "Four people sit on stools, backs exposed. One applies white tape to a woman's back. Others watch."
+  },
+  "image_sha256": "b7ff29355e1eebc97db80b8607785fa494190af3bfd389ae1f239820b9f58849",
+  "retrieved": [
+    {
+      "id": "v2_toxicity",
+      "title": "Toxicity, lead and delayed injury",
+      "text": "Lead illustrates how a toxic exposure may have lasting effects even when immediate symptoms are not obvious. Children are especially vulnerable to developmental harm. In interpreting works about industrial residues, distinguish a material's capacity to cause injury from evidence that a population was exposed. Neither the identity of a substance nor its dose can be established from its color in a photograph.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+      "status": "source_checked",
+      "similarity": 0.092847
+    },
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "status": "source_checked",
+      "similarity": 0.082532
+    },
+    {
+      "id": "v2_condition",
+      "title": "The human condition in existential thought",
+      "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "status": "source_checked",
+      "similarity": 0.068329
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:54.714845Z",
+    "message": {
+      "role": "assistant",
+      "content": "Four people sit on stools, backs exposed. One applies white tape to a woman's back. Others watch."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1312076500,
+    "load_duration": 3267375,
+    "prompt_eval_count": 1095,
+    "prompt_eval_duration": 1076951000,
+    "eval_count": 23,
+    "eval_duration": 205447000
+  }
+}

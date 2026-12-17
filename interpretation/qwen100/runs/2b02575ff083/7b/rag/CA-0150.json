@@ -1,0 +1,39 @@
+{
+  "work": "CA-0150",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "d568ce01b4aae7c5393d08dc9df11af49a80bd2b99de85e600b9f1068ae093fd",
+  "source_ids": [],
+  "answer": {
+    "I": 2,
+    "B": 3,
+    "M": 2,
+    "P": 2,
+    "C": 1,
+    "G": 1,
+    "V": 1,
+    "A": 1,
+    "T": 1,
+    "E": 1,
+    "O": 3,
+    "N": 1,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:37:18.922091Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"I\": 2, \"B\": 3, \"M\": 2, \"P\": 2, \"C\": 1, \"G\": 1, \"V\": 1, \"A\": 1, \"T\": 1, \"E\": 1, \"O\": 3, \"N\": 1, \"F\": 3, \"S\": 3}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1659255500,
+    "load_duration": 3619000,
+    "prompt_eval_count": 1951,
+    "prompt_eval_duration": 24736000,
+    "eval_count": 85,
+    "eval_duration": 1589912000
+  }
+}

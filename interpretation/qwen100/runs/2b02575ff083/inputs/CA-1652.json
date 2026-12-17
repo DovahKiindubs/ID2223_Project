@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Sargasso",
+    "artist": "Lee Bul",
+    "year": "1998"
+  },
+  "query": "Sargasso Lee Bul",
+  "image_sha256": "5603e4218df3909061bdececf34b6cb6dc45f06e21eeb9d2bb92199226b69340",
+  "retrieved": []
+}

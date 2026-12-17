@@ -1,0 +1,40 @@
+{
+  "work": "CA-0286",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "a6c38af6606b585480aab940226e5bc283fd471c18ca7dcc497f632a068c4164",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这幅画描绘了一幅壮丽的山景，瀑布从高处倾泻而下，周围是茂密的森林和几座建筑。画面中没有直接的文本信息，但可以推测这幅画可能与自然景观的保护或对自然的敬畏有关。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:44:58.764261Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"这幅画描绘了一幅壮丽的山景，瀑布从高处倾泻而下，周围是茂密的森林和几座建筑。画面中没有直接的文本信息，但可以推测这幅画可能与自然景观的保护或对自然的敬畏有关。\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2831819209,
+    "load_duration": 3527417,
+    "prompt_eval_count": 2019,
+    "prompt_eval_duration": 1267974000,
+    "eval_count": 156,
+    "eval_duration": 1537920000
+  }
+}

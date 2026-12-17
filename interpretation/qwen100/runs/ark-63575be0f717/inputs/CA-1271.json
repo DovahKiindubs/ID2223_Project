@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "Stratégie en chambre",
+    "artist": "Wang Du",
+    "year": "1999"
+  },
+  "query": "Stratégie en chambre Wang Du",
+  "image_sha256": "ac52a140a4966d58a5eb3510cece53ed91fec67f7e5e6f273f891fb76aeac406",
+  "retrieved": [
+    {
+      "id": "assemblage",
+      "title": "Assemblage / 现成部件的拼装与原有用途",
+      "text": "拼装把彼此异质的实体放在同一结构中。部件原先的用途可能仍然可辨，例如招牌字母还保留商业字体，家居物件仍指向日常使用。新组合可以让这些用途相互冲突。分析时应分别指出旧功能、物件在新结构中的位置，以及组合是否允许触摸、进入或操作。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/assemblage",
+      "score": 8.033,
+      "trace": {
+        "visible_features": [
+          "floor_object",
+          "miniature_figure"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "collage",
+      "title": "Collage / 拼贴：剪取、接缝与重新组合",
+      "text": "拼贴把已有纸片、照片、布料等贴到同一承载面。可以沿边缘追踪来源之间的错接：一种印刷尺度忽然变大，一段文字被遮盖，或一条图案穿过不同图像。它们之间的新关系往往比识别单个片段更重要。还应分清真正附着的材料与绘画模拟的胶贴效果。",
+      "source": "https://www.tate.org.uk/art/art-terms/c/collage",
+      "score": 4.8813,
+      "trace": {
+        "visible_features": [
+          "printed_pages"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "assemblage",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "archive",
+      "title": "Archive / 档案、陈列与事件留存",
+      "text": "档案可以保存信函、草图、照片、经济记录和影音资料。对转瞬即逝的行动，记录有时成为机构日后能够展示的主要材料。看一组同规格照片时，先分清单件是什么、按何种规则排列、哪些身份信息被保留或删去。连续陈列能建立比较，但盒子和编号也可能只是收纳手段，记忆或监控的判断还要寻找具体使用条件。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/archive",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "printed_pages"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "work": "CA-0631",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "3687e33f1f8fd633da893bc84be6ca0239f551ebd4062d302a13f74640337399",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这组图像展示了三座高耸的建筑在雾蒙蒙、雪夜中的景象。树木光秃，街道两旁有路灯，窗户逐渐亮起。整体氛围显得阴郁而神秘。",
+    "I": 2,
+    "B": 3,
+    "M": 2,
+    "P": 1,
+    "C": 0,
+    "G": 0,
+    "V": 1,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:16:20.914205Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这组图像展示了三座高耸的建筑在雾蒙蒙、雪夜中的景象。树木光秃，街道两旁有路灯，窗户逐渐亮起。整体氛围显得阴郁而神秘。\",\n\n  \"I\": 2,\n  \"B\": 3,\n  \"M\": 2,\n  \"P\": 1,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 1,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 3,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5083279208,
+    "load_duration": 2998042,
+    "prompt_eval_count": 2030,
+    "prompt_eval_duration": 2129473000,
+    "eval_count": 151,
+    "eval_duration": 2901698000
+  },
+  "format_retry": 0
+}

@@ -1,0 +1,82 @@
+{
+  "id": "11065-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "what is she wearing on her neck?",
+    "catalog_evidence": {
+      "creator": [
+        "Frederick Sandys"
+      ],
+      "inception": [
+        "1868"
+      ],
+      "collection": [
+        "Birmingham Museums Trust",
+        "Birmingham Museum and Art Gallery"
+      ],
+      "location": [
+        "Birmingham Museum and Art Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "panel",
+        "gilding"
+      ],
+      "movement": [
+        "Pre-Raphaelite Brotherhood"
+      ],
+      "genre": [
+        "mythological painting"
+      ],
+      "depicts": [
+        "Anura"
+      ]
+    }
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": "https://www.wikidata.org/wiki/Q6805218",
+  "answer": "red necklaces",
+  "raw": {
+    "created_at": 1797441408,
+    "id": "resp_03AaJ_20sGrBXUEgAAAAB9aFaGAQJJ5go2u_siWACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "red necklaces"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2033rBXUEgAAAAB9aFaGAQLF7QbuJtGcowCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 762,
+      "output_tokens": 3,
+      "total_tokens": 765,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

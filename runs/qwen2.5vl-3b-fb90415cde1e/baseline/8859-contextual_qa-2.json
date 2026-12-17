@@ -1,0 +1,28 @@
+{
+  "id": "8859-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "where this painting is located?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "Musée du Louvre",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:34.743047Z",
+    "message": {
+      "role": "assistant",
+      "content": "Musée du Louvre"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 112039750,
+    "load_duration": 3155167,
+    "prompt_eval_count": 1207,
+    "prompt_eval_duration": 46383000,
+    "eval_count": 6,
+    "eval_duration": 45859000
+  }
+}

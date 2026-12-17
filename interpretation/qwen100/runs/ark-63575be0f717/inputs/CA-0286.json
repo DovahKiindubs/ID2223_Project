@@ -1,0 +1,43 @@
+{
+  "fields": {
+    "title": "Panorama of Mount Lu",
+    "artist": "Zhang Daqian",
+    "year": "1981"
+  },
+  "query": "Panorama of Mount Lu Zhang Daqian",
+  "image_sha256": "a6c38af6606b585480aab940226e5bc283fd471c18ca7dcc497f632a068c4164",
+  "retrieved": [
+    {
+      "id": "testimony_witnessing",
+      "title": "Testimony and witnessing: knowledge, credibility and epistemic injustice",
+      "text": "Testimony is a major route through which people learn about history and one another, but its epistemic role raises questions about trust, justification and credibility. Scholarship also examines injustice when a speaker receives less credibility than they deserve. Eyewitness evidence, moral testimony and aesthetic testimony pose different issues. A work that presents a voice or document should therefore be examined for who is speaking, under what conditions and with what claim to knowledge, rather than assumed to provide unmediated truth.",
+      "source": "https://plato.stanford.edu/entries/testimony-episprob/",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "inscription"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_grief2",
+      "title": "Loss, mourning and bereavement",
+      "text": "Loss may be the event around which a memorial is organized. Grief describes a response, and bereavement denotes the period following the death of someone close. A public ritual can commemorate a death without revealing how any one participant feels. Evidence such as a dedication can establish whose absence the work marks.",
+      "source": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-pdq",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "inscription"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "8859-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "what is she wearing on her head?",
+    "catalog_evidence": {
+      "creator": [
+        "Élisabeth Louise Vigée Le Brun"
+      ],
+      "inception": [
+        "1789"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "woman",
+        "book",
+        "ribbon",
+        "muslin",
+        "hat",
+        "couch",
+        "Marie Charlotte Louise Perrette Bontemps"
+      ],
+      "main subject": [
+        "Marie Charlotte Louise Perrette Bontemps"
+      ]
+    }
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": "https://www.wikidata.org/wiki/Q19912372",
+  "answer": "hat",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:55.067841Z",
+    "message": {
+      "role": "assistant",
+      "content": "hat"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 153761708,
+    "load_duration": 2896166,
+    "prompt_eval_count": 1319,
+    "prompt_eval_duration": 112781000,
+    "eval_count": 2,
+    "eval_duration": 18098000
+  }
+}

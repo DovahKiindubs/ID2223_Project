@@ -1,0 +1,54 @@
+{
+  "id": "7567-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Man Writing a Letter",
+    "question": "what collection this painting ca be seen in?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "bf6f2ab6135a739b5892c13a7850340a246bc351065f41667cfb3074d905dea6",
+  "source": null,
+  "answer": "National Gallery of Ireland",
+  "raw": {
+    "created_at": 1797441555,
+    "id": "resp_03AaJ_3Yj0rBVrsgAAAAB9aFaGAQL2BWCnBJvz3gCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "National Gallery of Ireland"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3YuWrBVrsgAAAAB9aFaGAQJnTYUBexCyqACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 626,
+      "output_tokens": 4,
+      "total_tokens": 630,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

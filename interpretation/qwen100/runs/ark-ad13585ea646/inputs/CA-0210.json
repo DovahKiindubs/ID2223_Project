@@ -1,0 +1,62 @@
+{
+  "fields": {
+    "title": "Paradise for a Tourist Brochure",
+    "artist": "Freddy Rodríguez",
+    "year": "1990"
+  },
+  "query": "Paradise for a Tourist Brochure Freddy Rodríguez",
+  "image_sha256": "6f92e68820808512381281e2633f81f169e94923a90b63902a02f3c8126d86da",
+  "retrieved": [
+    {
+      "id": "photomontage",
+      "title": "Photomontage / 摄影蒙太奇与图文编辑",
+      "text": "摄影蒙太奇将分别拍摄的图像剪接到同一图面，使彼此没有共同现场的对象形成新的视觉关系。达达主义和后来的政治图像曾利用这种办法制造反差。区分“照片记录过某件事”和“编排在此表达某种立场”，需检查裁切、尺度冲突、文字覆盖与接缝。政治意图必须有具体线索。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "overlaid_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "collage",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "archive",
+      "title": "Archive / 档案、陈列与事件留存",
+      "text": "档案可以保存信函、草图、照片、经济记录和影音资料。对转瞬即逝的行动，记录有时成为机构日后能够展示的主要材料。看一组同规格照片时，先分清单件是什么、按何种规则排列、哪些身份信息被保留或删去。连续陈列能建立比较，但盒子和编号也可能只是收纳手段，记忆或监控的判断还要寻找具体使用条件。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/archive",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "printed_pages"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "collage",
+      "title": "Collage / 拼贴：剪取、接缝与重新组合",
+      "text": "拼贴把已有纸片、照片、布料等贴到同一承载面。可以沿边缘追踪来源之间的错接：一种印刷尺度忽然变大，一段文字被遮盖，或一条图案穿过不同图像。它们之间的新关系往往比识别单个片段更重要。还应分清真正附着的材料与绘画模拟的胶贴效果。",
+      "source": "https://www.tate.org.uk/art/art-terms/c/collage",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "printed_pages"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

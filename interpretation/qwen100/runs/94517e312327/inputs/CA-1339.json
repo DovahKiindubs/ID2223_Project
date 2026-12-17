@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Obsessive Memories",
+    "artist": "Liu Jianhua",
+    "year": "2002",
+    "visual_description": "A porcelain figurine depicts a woman in a pink dress with floral patterns, lying on her back with one leg raised. The dress features a floral design and a small hole in the bottom. The background is plain white."
+  },
+  "image_sha256": "c83465f47bf17ca0e91f002b19f283396a01482f65e5a7c441fc56929115dd49",
+  "retrieved": [
+    {
+      "id": "v2_hk",
+      "title": "Hong Kong visual culture across media",
+      "text": "M+ in Hong Kong brings visual art, design, architecture, moving image and Hong Kong visual culture into a common collecting remit for the twentieth and twenty-first centuries. This institutional framing is useful when a collection juxtaposes a design object and a moving-image installation. Their placement in the same museum does not erase the differences in how they were produced or viewed.",
+      "source": "https://www.mplus.org.hk/en/about/",
+      "status": "source_checked",
+      "similarity": 0.150114
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.098026
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.084039
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:00.897976Z",
+    "message": {
+      "role": "assistant",
+      "content": "A porcelain figurine depicts a woman in a pink dress with floral patterns, lying on her back with one leg raised. The dress features a floral design and a small hole in the bottom. The background is plain white."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1612154666,
+    "load_duration": 2366791,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1142968000,
+    "eval_count": 45,
+    "eval_duration": 447328000
+  }
+}

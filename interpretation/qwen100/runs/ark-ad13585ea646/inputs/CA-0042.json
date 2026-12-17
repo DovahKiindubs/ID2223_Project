@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "Atrabiliarios",
+    "artist": "Doris Salcedo",
+    "year": "1992"
+  },
+  "query": "Atrabiliarios Doris Salcedo",
+  "image_sha256": "002e5fc7bb211467042d419433c9bd72d645a0d3788ac4aff7537da0ac282a64",
+  "retrieved": [
+    {
+      "id": "relief",
+      "title": "Relief / 从平面浮起：表面、厚度与阴影",
+      "text": "浮雕从一个基面向外伸出，凸出的体积与底面之间保持联系。侧光和阴影可让微小折角形成强烈的明暗差。沿边缘看它是否真的离开墙面，可以区别印刷的深度错觉与材料本身的厚度；换一个视点时阴影和轮廓也可能变化。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relief",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "wall_niche"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "exhibition_room"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "exhibition_room"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

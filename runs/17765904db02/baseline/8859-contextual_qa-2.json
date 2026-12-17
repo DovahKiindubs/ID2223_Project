@@ -1,0 +1,54 @@
+{
+  "id": "8859-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "where this painting is located?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "Metropolitan Museum of Art",
+  "raw": {
+    "created_at": 1797441394,
+    "id": "resp_03AaJ_2xQrrBXV1AAAAAB9aFaGAQLaMO8mMwS8RACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Metropolitan Museum of Art"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2xatrBXV1AAAAAB9aFaGAQLmVA0yP28DGACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 651,
+      "output_tokens": 5,
+      "total_tokens": 656,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

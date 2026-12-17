@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Lichtblitz [alternativer Titel: mosstrut zkm]",
+    "artist": "Leonardo Mosso",
+    "year": "2005",
+    "visual_description": "A large, open atrium with a glass ceiling and metal beams. Green neon lights hang from the ceiling. Large potted plants are placed in the center. Stairs and seating areas are visible on the right."
+  },
+  "image_sha256": "331445199e5485f63d71e4cfb100823bb7d562842c5eba0b9daa5e009a7d58ce",
+  "retrieved": [
+    {
+      "id": "v2_ext4",
+      "title": "Extinction, species loss and geological scale",
+      "text": "Extinction concerns the loss of a species. The Natural History Museum characterizes a mass extinction as a geologically rapid episode in which an exceptionally large fraction of species disappears globally. This scale matters in art about biodiversity. A locally absent plant, an endangered species and a species extinct worldwide mark different kinds of loss.",
+      "source": "https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html",
+      "status": "source_checked",
+      "similarity": 0.110107
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.100614
+    },
+    {
+      "id": "v2_exile3",
+      "title": "Exile, banishment and continued absence",
+      "text": "Exile can involve formal banishment or a prolonged absence from a homeland under compelling circumstances. Its legal consequences have differed across historical settings. An account of a prohibited or dangerous return supports a different reading from an account of voluntary travel. A map showing departure, by itself, leaves that distinction open.",
+      "source": "https://en.wikipedia.org/wiki/Exile",
+      "status": "source_checked",
+      "similarity": 0.087808
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:32.332407Z",
+    "message": {
+      "role": "assistant",
+      "content": "A large, open atrium with a glass ceiling and metal beams. Green neon lights hang from the ceiling. Large potted plants are placed in the center. Stairs and seating areas are visible on the right."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1677635958,
+    "load_duration": 6949958,
+    "prompt_eval_count": 1165,
+    "prompt_eval_duration": 1206493000,
+    "eval_count": 44,
+    "eval_duration": 435303000
+  }
+}

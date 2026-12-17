@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Shapolsky et al.",
+    "artist": "Hans Haacke",
+    "year": "1971",
+    "visual_description": "Black and white photos of buildings, cars, and streets. Text descriptions of properties and deeds."
+  },
+  "image_sha256": "3f736d78cd28de3f2a35337cb27c0e75b1c4908d98b0bce34705934c39a1e3f8",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.12573
+    },
+    {
+      "id": "identity_politics",
+      "title": "Identity politics: race, gender, belonging and representation",
+      "text": "Tate places identity politics in an anti-authoritarian political and cultural movement concerned with identity, repression, inequality and injustice, often through marginalized experiences. Its artistic context includes Black civil rights, second-wave feminism and gay and lesbian liberation. Debates concerned what art should be made, for whom, and how a less Western-centered art history could be written. This is a historical account of a movement, not evidence that every depiction of an identifiable person addresses identity politics.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/identity-politics",
+      "status": "source_checked",
+      "similarity": 0.08725
+    },
+    {
+      "id": "v2_police",
+      "title": "Policing mobility under South African pass laws",
+      "text": "South African pass laws made identification and employment documents instruments for regulating Black residents' movement. Under apartheid a missing pass could lead to arrest. Organized resistance included refusal to carry passes. This history explains how a photograph, register or official stamp can acquire coercive force through police enforcement. Connecting a particular document to that system requires its place, date and function.",
+      "source": "https://sahistory.org.za/article/pass-laws-south-africa-1800-1994",
+      "status": "source_checked",
+      "similarity": 0.086735
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:40.005478Z",
+    "message": {
+      "role": "assistant",
+      "content": "Black and white photos of buildings, cars, and streets. Text descriptions of properties and deeds."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1384563125,
+    "load_duration": 4181708,
+    "prompt_eval_count": 1136,
+    "prompt_eval_duration": 1177930000,
+    "eval_count": 20,
+    "eval_duration": 184734000
+  }
+}

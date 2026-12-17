@@ -1,0 +1,82 @@
+{
+  "id": "9621-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Still Life - Balsam Apples and Vegetables",
+    "question": "is there a cabbage?",
+    "catalog_evidence": {
+      "creator": [
+        "James Peale"
+      ],
+      "inception": [
+        "1810s (qualified date)"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "still life"
+      ],
+      "depicts": [
+        "vegetable",
+        "tomato",
+        "still life"
+      ],
+      "country of origin": [
+        "United States"
+      ]
+    }
+  },
+  "image_sha256": "505368830eb12ff447c29048d7a8088d42ee7026a87f303377b5c9f40af77eeb",
+  "source": "https://www.wikidata.org/wiki/Q20170246",
+  "answer": "Yes",
+  "raw": {
+    "created_at": 1797441742,
+    "id": "resp_03AaJ_4GYDrBVrsgAAAAB9aFaGAQFVxL0-N93QqwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yes"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4Gh0rBVrsgAAAAB9aFaGAQHH4ghfFv4MEgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 618,
+      "output_tokens": 1,
+      "total_tokens": 619,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

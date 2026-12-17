@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "Women and Dog",
+    "artist": "Marisol",
+    "year": "1963–1964"
+  },
+  "query": "Women and Dog Marisol",
+  "image_sha256": "3067ed1d76aa9673115a6433e22469e3454d37f193d1efee02aa830cfb6bd669",
+  "retrieved": [
+    {
+      "id": "assemblage",
+      "title": "Assemblage / 现成部件的拼装与原有用途",
+      "text": "拼装把彼此异质的实体放在同一结构中。部件原先的用途可能仍然可辨，例如招牌字母还保留商业字体，家居物件仍指向日常使用。新组合可以让这些用途相互冲突。分析时应分别指出旧功能、物件在新结构中的位置，以及组合是否允许触摸、进入或操作。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/assemblage",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "carved_figure"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "body-art",
+      "title": "Body art / 身体作为材料及行动的记录",
+      "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+      "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "body_row"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "identity_politics",
+      "title": "Identity politics: race, gender, belonging and representation",
+      "text": "Tate places identity politics in an anti-authoritarian political and cultural movement concerned with identity, repression, inequality and injustice, often through marginalized experiences. Its artistic context includes Black civil rights, second-wave feminism and gay and lesbian liberation. Debates concerned what art should be made, for whom, and how a less Western-centered art history could be written. This is a historical account of a movement, not evidence that every depiction of an identifiable person addresses identity politics.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/identity-politics",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "body_row"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

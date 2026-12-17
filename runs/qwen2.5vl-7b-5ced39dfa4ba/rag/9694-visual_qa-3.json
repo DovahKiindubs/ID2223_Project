@@ -1,0 +1,59 @@
+{
+  "id": "9694-visual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Artist in His Museum",
+    "question": "what is on the table",
+    "catalog_evidence": {
+      "creator": [
+        "Charles Willson Peale"
+      ],
+      "inception": [
+        "1822"
+      ],
+      "collection": [
+        "Pennsylvania Academy of the Fine Arts"
+      ],
+      "location": [
+        "Pennsylvania Academy of the Fine Arts"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "self-portrait",
+        "portrait"
+      ],
+      "depicts": [
+        "Charles Willson Peale",
+        "man"
+      ],
+      "main subject": [
+        "Charles Willson Peale"
+      ],
+      "country of origin": [
+        "United States"
+      ]
+    }
+  },
+  "image_sha256": "4a7de2a0e1e5782216f52dc8b96abc8c42f61aebf4d9dd56ce0d5efa71a49d54",
+  "source": "https://www.wikidata.org/wiki/Q7714586",
+  "answer": "paintbrushes",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:32.583594Z",
+    "message": {
+      "role": "assistant",
+      "content": "paintbrushes"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 183654083,
+    "load_duration": 4088833,
+    "prompt_eval_count": 1265,
+    "prompt_eval_duration": 105782000,
+    "eval_count": 4,
+    "eval_duration": 52415000
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "work": "CA-0004",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "810d05842d74a2cf10ebbe47a29c489b8531b98d2e683b65e31226b039cc75e8",
+  "source_ids": [
+    "v2_censor",
+    "v2_pain3",
+    "installation"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a long, black and white geometric patterned wall art installation in a gallery. The artwork features repeating geometric shapes and lines. The wall is bordered by a wooden frame, and the floor is tiled. Several people are visible in the background, observing the art.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:53.069226Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The image depicts a long, black and white geometric patterned wall art installation in a gallery. The artwork features repeating geometric shapes and lines. The wall is bordered by a wooden frame, and the floor is tiled. Several people are visible in the background, observing the art.\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1776377292,
+    "load_duration": 3399792,
+    "prompt_eval_count": 2300,
+    "prompt_eval_duration": 162714000,
+    "eval_count": 149,
+    "eval_duration": 1573975000
+  }
+}

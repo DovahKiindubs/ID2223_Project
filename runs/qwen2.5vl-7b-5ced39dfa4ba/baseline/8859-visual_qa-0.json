@@ -1,0 +1,28 @@
+{
+  "id": "8859-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "what is she wearing on her head?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "hat",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:52:32.656842Z",
+    "message": {
+      "role": "assistant",
+      "content": "hat"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 122577709,
+    "load_duration": 2780417,
+    "prompt_eval_count": 1209,
+    "prompt_eval_duration": 82243000,
+    "eval_count": 2,
+    "eval_duration": 17849000
+  }
+}

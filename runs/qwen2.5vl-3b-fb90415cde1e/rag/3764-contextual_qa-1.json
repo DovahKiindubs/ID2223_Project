@@ -1,0 +1,72 @@
+{
+  "id": "3764-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Venus of Urbino",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Titian"
+      ],
+      "inception": [
+        "1538"
+      ],
+      "collection": [
+        "Uffizi Gallery"
+      ],
+      "location": [
+        "Uffizi Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Venetian school"
+      ],
+      "genre": [
+        "mythological painting",
+        "nude"
+      ],
+      "depicts": [
+        "naked woman",
+        "bed",
+        "bed sheet",
+        "mattress",
+        "cushion",
+        "dog",
+        "waist-length hair",
+        "titian hair",
+        "earring",
+        "bracelet",
+        "ring",
+        "bouquet"
+      ],
+      "main subject": [
+        "Venus"
+      ],
+      "country of origin": [
+        "Republic of Venice"
+      ]
+    }
+  },
+  "image_sha256": "22bf2c3323b058a3369a79a826dc979aaa9790b99d021855e3a0b03dca14e4c6",
+  "source": "https://www.wikidata.org/wiki/Q727875",
+  "answer": "1538",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:18.13191Z",
+    "message": {
+      "role": "assistant",
+      "content": "1538"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 142795625,
+    "load_duration": 2960791,
+    "prompt_eval_count": 1324,
+    "prompt_eval_duration": 85771000,
+    "eval_count": 5,
+    "eval_duration": 37126000
+  }
+}

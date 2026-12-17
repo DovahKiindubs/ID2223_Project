@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "title": "Untitled",
+    "artist": "Guillermo Kuitca",
+    "year": "1995"
+  },
+  "query": "Untitled Guillermo Kuitca",
+  "image_sha256": "1f4894f99af78bed59cddd2057218eb49b812522e3d67ed2b19544c8084760d2",
+  "retrieved": [
+    {
+      "id": "monochrome",
+      "title": "Monochrome / 单色表面与可见差异",
+      "text": "单色作品可借明度、密度、光泽和厚度产生差异。一个几乎相同的色域中，轻微叠层、折痕或磨光处可能比颜色名称更重要。也要辨别是作品限制了色彩，还是记录照片采用黑白摄影。由形式进一步推断精神性或纯粹性时，需要另有历史或创作材料支持。",
+      "source": "https://www.tate.org.uk/art/art-terms/m/monochrome",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "limited_palette"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 3.9369,
+      "trace": {
+        "visible_features": [
+          "geometric_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "monochrome",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "abstract-art",
+      "title": "Abstract art / 抽象形式与再现的边界",
+      "text": "抽象艺术既可能从风景、建筑或身体形态简化而来，也可能采用没有外部原型的形和笔迹。可以观察还有哪些线索让人辨认对象，哪些颜色或比例已经独立组织画面。网格、圆形和重复线段并不自动具有同一文化含义，比较应落在具体构图关系上。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/abstract-art",
+      "score": 3.7759,
+      "trace": {
+        "visible_features": [
+          "geometric_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "op-art",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

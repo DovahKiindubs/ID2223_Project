@@ -1,0 +1,43 @@
+{
+  "work": "CA-0015",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "2d25fce97bfd71c1e0f05786ced9cf9e6b7c3b1439e6a58ccc3ea09792577a46",
+  "source_ids": [
+    "colonial_domination",
+    "conceptual_art"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a man in a gold robe riding a rearing horse. The background is red with gold patterns, and the horse's hooves are on a stone. The man wears a white headband and yellow boots. The frame is ornate and gold.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:26.425395Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a man in a gold robe riding a rearing horse. The background is red with gold patterns, and the horse's hooves are on a stone. The man wears a white headband and yellow boots. The frame is ornate and gold.\",\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3541916959,
+    "load_duration": 5707125,
+    "prompt_eval_count": 2558,
+    "prompt_eval_duration": 1786364000,
+    "eval_count": 163,
+    "eval_duration": 1711770000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "10963-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "who acquired the painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:26.395691Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 122941833,
+    "load_duration": 2872625,
+    "prompt_eval_count": 1175,
+    "prompt_eval_duration": 84666000,
+    "eval_count": 2,
+    "eval_duration": 17780000
+  }
+}

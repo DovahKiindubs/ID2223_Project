@@ -1,0 +1,28 @@
+{
+  "id": "3764-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Venus of Urbino",
+    "question": "what os unusual and unique in Titian?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "22bf2c3323b058a3369a79a826dc979aaa9790b99d021855e3a0b03dca14e4c6",
+  "source": null,
+  "answer": "Titian's \"Venus of Urbino\" is unique for its use of chiaroscuro, which creates a dramatic contrast between light and dark areas, and its depiction of the nude female form in a realistic and sensuous manner.",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:09.716873Z",
+    "message": {
+      "role": "assistant",
+      "content": "Titian's \"Venus of Urbino\" is unique for its use of chiaroscuro, which creates a dramatic contrast between light and dark areas, and its depiction of the nude female form in a realistic and sensuous manner."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 508060708,
+    "load_duration": 4212958,
+    "prompt_eval_count": 1187,
+    "prompt_eval_duration": 45379000,
+    "eval_count": 48,
+    "eval_duration": 439739000
+  }
+}

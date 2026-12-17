@@ -1,0 +1,40 @@
+{
+  "work": "CA-1293",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "69bc39e42053cf22e4977c1dabb8f402760b45d6a6e029eb6dc23f9f1b43f1a1",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a large crowd gathered on a stone wall, with some individuals kneeling and others standing. Police officers in uniforms are positioned behind the crowd. The background features tall buildings with various signs and advertisements.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 3,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:46:14.475836Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a large crowd gathered on a stone wall, with some individuals kneeling and others standing. Police officers in uniforms are positioned behind the crowd. The background features tall buildings with various signs and advertisements.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 3, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1581900417,
+    "load_duration": 4260583,
+    "prompt_eval_count": 2063,
+    "prompt_eval_duration": 31264000,
+    "eval_count": 138,
+    "eval_duration": 1502215000
+  }
+}

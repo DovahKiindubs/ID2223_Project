@@ -1,0 +1,56 @@
+{
+  "id": "9621-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Still Life - Balsam Apples and Vegetables",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "James Peale"
+      ],
+      "inception": [
+        "1810s (qualified date)"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "still life"
+      ],
+      "depicts": [
+        "vegetable",
+        "tomato",
+        "still life"
+      ],
+      "country of origin": [
+        "United States"
+      ]
+    }
+  },
+  "image_sha256": "505368830eb12ff447c29048d7a8088d42ee7026a87f303377b5c9f40af77eeb",
+  "source": "https://www.wikidata.org/wiki/Q20170246",
+  "answer": "1810s (qualified date)",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:54.389102Z",
+    "message": {
+      "role": "assistant",
+      "content": "1810s (qualified date)"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 158093958,
+    "load_duration": 2391750,
+    "prompt_eval_count": 1285,
+    "prompt_eval_duration": 57691000,
+    "eval_count": 10,
+    "eval_duration": 82498000
+  }
+}

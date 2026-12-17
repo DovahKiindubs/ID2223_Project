@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Volunteer",
+    "artist": "James Rosenquist",
+    "year": "1963/64"
+  },
+  "query": "Volunteer James Rosenquist",
+  "image_sha256": "0ef8474114db32199c744b474974348f62dc82b2f3b0485b53bcf998c1f4662a",
+  "retrieved": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "4737-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "what is his face is made of?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": null,
+  "answer": "Fruit and vegetables",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:11.009308Z",
+    "message": {
+      "role": "assistant",
+      "content": "Fruit and vegetables"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 109294625,
+    "load_duration": 5377916,
+    "prompt_eval_count": 1241,
+    "prompt_eval_duration": 45048000,
+    "eval_count": 5,
+    "eval_duration": 36870000
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "work": "CA-0025",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "ccf2afee0911d5cab1c6614fa385b50afcd5931226ac0fe66f604cf08bb3cd56",
+  "source_ids": [
+    "v2_lux3",
+    "v2_pain3",
+    "v2_conscious"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a display case in a museum or gallery, showcasing a collection of small, framed artworks. The frames are arranged in neat rows, each containing a unique piece. The display is set against a dark background, with a green light casting a soft glow on the left side. The floor is wooden, adding to the serene atmosphere.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:37.199667Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The image depicts a display case in a museum or gallery, showcasing a collection of small, framed artworks. The frames are arranged in neat rows, each containing a unique piece. The display is set against a dark background, with a green light casting a soft glow on the left side. The floor is wooden, adding to the serene atmosphere.\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3152218291,
+    "load_duration": 3165916,
+    "prompt_eval_count": 2282,
+    "prompt_eval_duration": 1295737000,
+    "eval_count": 162,
+    "eval_duration": 1825376000
+  }
+}

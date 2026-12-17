@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "Reef",
+    "artist": "Liz Larner",
+    "year": "2019"
+  },
+  "query": "Reef Liz Larner",
+  "image_sha256": "db27da97b9991a7f98ca4a6328439ac08e86ec50c27dbb1af01afc026c75ae5b",
+  "retrieved": [
+    {
+      "id": "arte_povera",
+      "title": "Arte povera: everyday materials, materiality and commercial value",
+      "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+      "score": 7.3526,
+      "trace": {
+        "visible_features": [
+          "floor_object",
+          "mineral_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "open_ring"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 4.3298,
+      "trace": {
+        "visible_features": [
+          "mineral_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "v2_form",
+          "relation": "inverse_related"
+        }
+      }
+    }
+  ]
+}

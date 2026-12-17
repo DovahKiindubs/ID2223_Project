@@ -1,0 +1,40 @@
+{
+  "work": "CA-2598",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "779624efb2be2ba6fb03e9010c436929a2526bb0189279b95b75984edf4d0f3a",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "身份与再现：这件作品可能与艺术家的身份有关，但没有明确的证据表明这一点。作品中没有明确的个人或社会角色的描绘。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:45:01.5255Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"身份与再现：这件作品可能与艺术家的身份有关，但没有明确的证据表明这一点。作品中没有明确的个人或社会角色的描绘。\",\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2756366583,
+    "load_duration": 3093000,
+    "prompt_eval_count": 2136,
+    "prompt_eval_duration": 1328452000,
+    "eval_count": 142,
+    "eval_duration": 1397783000
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "fields": {
+    "title": "Groc",
+    "artist": "Antoni Llena",
+    "year": "1980"
+  },
+  "query": "Groc Antoni Llena",
+  "image_sha256": "26945666b886f54c86e3b7161b54c8a85155ce2190d27707c25a930ce3d7bd9d",
+  "retrieved": [
+    {
+      "id": "monochrome",
+      "title": "Monochrome / 单色表面与可见差异",
+      "text": "单色作品可借明度、密度、光泽和厚度产生差异。一个几乎相同的色域中，轻微叠层、折痕或磨光处可能比颜色名称更重要。也要辨别是作品限制了色彩，还是记录照片采用黑白摄影。由形式进一步推断精神性或纯粹性时，需要另有历史或创作材料支持。",
+      "source": "https://www.tate.org.uk/art/art-terms/m/monochrome",
+      "score": 8.6841,
+      "trace": {
+        "visible_features": [
+          "folded_paper",
+          "limited_palette"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "relief",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "relief",
+      "title": "Relief / 从平面浮起：表面、厚度与阴影",
+      "text": "浮雕从一个基面向外伸出，凸出的体积与底面之间保持联系。侧光和阴影可让微小折角形成强烈的明暗差。沿边缘看它是否真的离开墙面，可以区别印刷的深度错觉与材料本身的厚度；换一个视点时阴影和轮廓也可能变化。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relief",
+      "score": 8.1057,
+      "trace": {
+        "visible_features": [
+          "folded_paper",
+          "raised_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "monochrome",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 4.8223,
+      "trace": {
+        "visible_features": [
+          "raised_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "monochrome",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

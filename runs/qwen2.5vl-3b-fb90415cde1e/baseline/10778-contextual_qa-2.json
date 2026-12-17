@@ -1,0 +1,28 @@
+{
+  "id": "10778-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "where is the painting on display?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": null,
+  "answer": "Louvre Museum",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:24.239943Z",
+    "message": {
+      "role": "assistant",
+      "content": "Louvre Museum"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 94640666,
+    "load_duration": 3039083,
+    "prompt_eval_count": 1210,
+    "prompt_eval_duration": 47041000,
+    "eval_count": 4,
+    "eval_duration": 27760000
+  }
+}

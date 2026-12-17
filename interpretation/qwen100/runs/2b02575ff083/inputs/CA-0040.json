@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Where We Come From",
+    "artist": "Emily Jacir",
+    "year": "2001"
+  },
+  "query": "Where We Come From Emily Jacir",
+  "image_sha256": "8be1e86755719927b3be8d7d15ce537fc15d7802f5fe9286472204965a554396",
+  "retrieved": [
+    {
+      "id": "v2_pollution",
+      "title": "Air pollution and pathways of exposure",
+      "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+      "source": "https://www.who.int/health-topics/air-pollution",
+      "status": "source_checked",
+      "similarity": 0.160287
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "S.T. Sèrie: \"Máscara\"",
+    "artist": "Pepe Espaliú",
+    "year": "1989",
+    "visual_description": "A black, shoe-like object sits atop a light wooden pedestal. The pedestal is square with a flat top and four legs. The floor is dark, and the wall is light."
+  },
+  "image_sha256": "1a7282a5e994a40b7cce70f9d8ad747ead7ae437ef4605e7329d62156163fb10",
+  "retrieved": [
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.181797
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "status": "source_checked",
+      "similarity": 0.098436
+    },
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.070717
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:04.631436Z",
+    "message": {
+      "role": "assistant",
+      "content": "A black, shoe-like object sits atop a light wooden pedestal. The pedestal is square with a flat top and four legs. The floor is dark, and the wall is light."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1554185209,
+    "load_duration": 4588709,
+    "prompt_eval_count": 1119,
+    "prompt_eval_duration": 1167826000,
+    "eval_count": 37,
+    "eval_duration": 356976000
+  }
+}

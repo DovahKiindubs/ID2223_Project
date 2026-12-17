@@ -1,0 +1,54 @@
+{
+  "id": "4891-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "who were the protectors of Caravaggio?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": null,
+  "answer": "Cardinal Francesco Maria del Monte",
+  "raw": {
+    "created_at": 1797441368,
+    "id": "resp_03AaJ_2rACrBX3sQAAAAB9aFaGAQJAApPXiyq6_QCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Cardinal Francesco Maria del Monte"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2rLDrBX3sQAAAAB9aFaGAQIfSYBaC_cj2wCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 510,
+      "output_tokens": 6,
+      "total_tokens": 516,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

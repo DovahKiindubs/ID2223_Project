@@ -1,0 +1,60 @@
+{
+  "fields": {
+    "title": "Sémaphora III",
+    "artist": "Edmond Couchot",
+    "year": "1966"
+  },
+  "query": "Sémaphora III Edmond Couchot",
+  "image_sha256": "e1fd7c6e330fcb3e6d9d2e5eaf3ca00838c36bdd2eb81149db8ca31373996ad2",
+  "retrieved": [
+    {
+      "id": "kinetic-art",
+      "title": "Kinetic art / 运动机构、空气与时间变化",
+      "text": "动态艺术使实际运动参与作品的外观和持续时间。动力可以来自电机，也可以来自空气流动；转轴、吊点和部件之间的间隙提示它们可能怎样移动。静态照片只能显示一个状态，不能单凭形状确认运动频率、是否由观众触发，或是否存在闭环控制。视觉错觉造成的运动感是另一个机制。",
+      "source": "https://www.tate.org.uk/art/art-terms/k/kinetic-art",
+      "score": 7.3526,
+      "trace": {
+        "visible_features": [
+          "colored_components",
+          "light_array"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "relief",
+      "title": "Relief / 从平面浮起：表面、厚度与阴影",
+      "text": "浮雕从一个基面向外伸出，凸出的体积与底面之间保持联系。侧光和阴影可让微小折角形成强烈的明暗差。沿边缘看它是否真的离开墙面，可以区别印刷的深度错觉与材料本身的厚度；换一个视点时阴影和轮廓也可能变化。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relief",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "wall_object"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "assemblage",
+      "title": "Assemblage / 现成部件的拼装与原有用途",
+      "text": "拼装把彼此异质的实体放在同一结构中。部件原先的用途可能仍然可辨，例如招牌字母还保留商业字体，家居物件仍指向日常使用。新组合可以让这些用途相互冲突。分析时应分别指出旧功能、物件在新结构中的位置，以及组合是否允许触摸、进入或操作。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/assemblage",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "colored_components"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

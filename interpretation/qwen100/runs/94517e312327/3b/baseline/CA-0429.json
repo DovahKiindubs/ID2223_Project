@@ -1,0 +1,40 @@
+{
+  "work": "CA-0429",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "0ef8474114db32199c744b474974348f62dc82b2f3b0485b53bcf998c1f4662a",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a colorful ice cream with a missing blue puzzle piece, a spoon, and a person in a lab coat. The puzzle piece is a key element that suggests a theme of missing parts or incomplete information.",
+    "I": 2,
+    "B": 1,
+    "M": 1,
+    "P": 1,
+    "C": 1,
+    "G": 1,
+    "V": 1,
+    "A": 1,
+    "T": 1,
+    "E": 1,
+    "O": 1,
+    "N": 1,
+    "F": 1,
+    "S": 1
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:51.288301Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a colorful ice cream with a missing blue puzzle piece, a spoon, and a person in a lab coat. The puzzle piece is a key element that suggests a theme of missing parts or incomplete information.\",\n  \"I\": 2, \"B\": 1, \"M\": 1, \"P\": 1, \"C\": 1, \"G\": 1, \"V\": 1, \"A\": 1, \"T\": 1, \"E\": 1, \"O\": 1, \"N\": 1, \"F\": 1, \"S\": 1\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1520365042,
+    "load_duration": 4559167,
+    "prompt_eval_count": 2017,
+    "prompt_eval_duration": 34396000,
+    "eval_count": 140,
+    "eval_duration": 1448931000
+  }
+}

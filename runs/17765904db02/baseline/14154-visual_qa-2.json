@@ -1,0 +1,54 @@
+{
+  "id": "14154-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Dogs Playing Poker",
+    "question": "what is the color of the table?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "52e34e4bfb475e0a2d776f28c1c654023eeb16dfb77d8a38ec26c9e9fb23f467",
+  "source": null,
+  "answer": "Green",
+  "raw": {
+    "created_at": 1797441779,
+    "id": "resp_03AaJ_4PMOrBge0AAAAAB9aFaGAQHu6d3oLdwQUACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Green"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4PXerBge0AAAAAB9aFaGAQEBw16Qh__gjwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 533,
+      "output_tokens": 1,
+      "total_tokens": 534,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

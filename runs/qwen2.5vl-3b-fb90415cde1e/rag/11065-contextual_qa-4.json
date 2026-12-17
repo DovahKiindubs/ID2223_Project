@@ -1,0 +1,56 @@
+{
+  "id": "11065-contextual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "why the painting was rejected?",
+    "catalog_evidence": {
+      "creator": [
+        "Frederick Sandys"
+      ],
+      "inception": [
+        "1868"
+      ],
+      "collection": [
+        "Birmingham Museums Trust",
+        "Birmingham Museum and Art Gallery"
+      ],
+      "location": [
+        "Birmingham Museum and Art Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "panel",
+        "gilding"
+      ],
+      "movement": [
+        "Pre-Raphaelite Brotherhood"
+      ],
+      "genre": [
+        "mythological painting"
+      ],
+      "depicts": [
+        "Anura"
+      ]
+    }
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": "https://www.wikidata.org/wiki/Q6805218",
+  "answer": "Anura",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:37.804593Z",
+    "message": {
+      "role": "assistant",
+      "content": "Anura"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 103460000,
+    "load_duration": 4236541,
+    "prompt_eval_count": 1365,
+    "prompt_eval_duration": 59359000,
+    "eval_count": 3,
+    "eval_duration": 19404000
+  }
+}

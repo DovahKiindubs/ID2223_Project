@@ -1,0 +1,60 @@
+{
+  "id": "8859-contextual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "who was  Élisabeth Vigée Le Brun?",
+    "catalog_evidence": {
+      "creator": [
+        "Élisabeth Louise Vigée Le Brun"
+      ],
+      "inception": [
+        "1789"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "woman",
+        "book",
+        "ribbon",
+        "muslin",
+        "hat",
+        "couch",
+        "Marie Charlotte Louise Perrette Bontemps"
+      ],
+      "main subject": [
+        "Marie Charlotte Louise Perrette Bontemps"
+      ]
+    }
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": "https://www.wikidata.org/wiki/Q19912372",
+  "answer": "Élisabeth Vigée Le Brun",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:52:19.593917Z",
+    "message": {
+      "role": "assistant",
+      "content": "Élisabeth Vigée Le Brun"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1788458250,
+    "load_duration": 3681292,
+    "prompt_eval_count": 1322,
+    "prompt_eval_duration": 1639625000,
+    "eval_count": 8,
+    "eval_duration": 121371000
+  }
+}

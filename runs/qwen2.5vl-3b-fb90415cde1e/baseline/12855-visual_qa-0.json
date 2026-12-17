@@ -1,0 +1,28 @@
+{
+  "id": "12855-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "what is the sitting man playing?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "piano",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:41.81602Z",
+    "message": {
+      "role": "assistant",
+      "content": "piano"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 77566958,
+    "load_duration": 1628042,
+    "prompt_eval_count": 1183,
+    "prompt_eval_duration": 46846000,
+    "eval_count": 3,
+    "eval_duration": 18664000
+  }
+}

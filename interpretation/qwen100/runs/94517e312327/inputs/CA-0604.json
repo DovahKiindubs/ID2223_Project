@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Monk (Mönch)",
+    "artist": "Katharina Fritsch",
+    "year": "1997/99",
+    "visual_description": "A figure in a dark, flowing robe stands against a plain white background. The robe has a hood and a belt with a rope. The figure's hands are down by their sides."
+  },
+  "image_sha256": "5f916ea7e644c0601e032be711f318043d9627d313616f8ac483607aed1cd2ba",
+  "retrieved": [
+    {
+      "id": "v2_condition",
+      "title": "The human condition in existential thought",
+      "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "status": "source_checked",
+      "similarity": 0.176431
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.071067
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.030564
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:23.219635Z",
+    "message": {
+      "role": "assistant",
+      "content": "A figure in a dark, flowing robe stands against a plain white background. The robe has a hood and a belt with a rope. The figure's hands are down by their sides."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1529364208,
+    "load_duration": 3803958,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1127493000,
+    "eval_count": 38,
+    "eval_duration": 362775000
+  }
+}

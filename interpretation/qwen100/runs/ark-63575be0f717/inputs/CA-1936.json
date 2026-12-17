@@ -1,0 +1,67 @@
+{
+  "fields": {
+    "title": "Poetry Machine",
+    "artist": "David Link",
+    "year": "2001"
+  },
+  "query": "Poetry Machine David Link",
+  "image_sha256": "3cf5f6c767fe0e6f9b76d8f1c1dc066a158cdb5ef21a513f245885e4403b80fc",
+  "retrieved": [
+    {
+      "id": "video",
+      "title": "Video / 录像、回路与展陈",
+      "text": "录像可以保存已经结束的行动，也可以把正在发生的事情送回展厅。两种情形有不同的时间关系。观察摄像机、监视器、被摄对象的位置，再判断它们能否构成同一回路。一帧画面通常无法独立证明播放是实时还是预录。多屏展览还需考虑各屏同时发声或先后亮起时，观者会走向哪里。",
+      "source": "https://www.tate.org.uk/art/art-terms/v/video",
+      "score": 7.2359,
+      "trace": {
+        "visible_features": [
+          "projection",
+          "screen_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "installation",
+          "relation": "inverse_uses_medium"
+        }
+      }
+    },
+    {
+      "id": "internet_art",
+      "title": "Internet and software art: network, browser, interface and virtuality",
+      "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+      "score": 6.2916,
+      "trace": {
+        "visible_features": [
+          "keyboard",
+          "screen_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 4.679,
+      "trace": {
+        "visible_features": [
+          "projection"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "video",
+          "relation": "uses_medium"
+        }
+      }
+    }
+  ]
+}

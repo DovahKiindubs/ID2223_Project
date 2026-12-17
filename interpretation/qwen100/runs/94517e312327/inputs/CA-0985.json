@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "untitled (to Barnett Newman) four, 1971 for Dwan Gallery",
+    "artist": "Dan Flavin",
+    "year": "1971",
+    "visual_description": "A yellow rectangular object is suspended between two vertical blue lines. Red lines intersect the yellow object, creating a triangular shape. The background is a grid of green lines on white paper."
+  },
+  "image_sha256": "613c9f8a121a45bba969066ee85d80348390413625fc345b39e42f8211ff53da",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.144698
+    },
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "status": "source_checked",
+      "similarity": 0.132872
+    },
+    {
+      "id": "v2_hospitality",
+      "title": "Hospitality, welcome and the host's power",
+      "text": "Derrida's account of hospitality examines a tension between an unrestricted welcome and the power to set conditions on entry. Asking for papers or deciding who may cross a threshold makes that power visible. In participatory art, an invitation, its eligibility rules and the ability to refuse can shape the encounter as much as what happens once a guest enters.",
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "status": "source_checked",
+      "similarity": 0.073523
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:41.877282Z",
+    "message": {
+      "role": "assistant",
+      "content": "A yellow rectangular object is suspended between two vertical blue lines. Red lines intersect the yellow object, creating a triangular shape. The background is a grid of green lines on white paper."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1609215625,
+    "load_duration": 4348375,
+    "prompt_eval_count": 1128,
+    "prompt_eval_duration": 1176650000,
+    "eval_count": 37,
+    "eval_duration": 395468000
+  }
+}

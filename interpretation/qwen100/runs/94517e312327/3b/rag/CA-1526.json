@@ -1,0 +1,44 @@
+{
+  "work": "CA-1526",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "270c08de3ca65f78acc6433a5867ce8fe4d8f4d2fdf4092e05817f03d708ba93",
+  "source_ids": [
+    "testimony_witnessing",
+    "v2_capital",
+    "v2_vision"
+  ],
+  "answer": {
+    "interpretation": "The image is a black-and-white collage of four scenes, each depicting a different person in a different activity. The top left scene shows a man speaking, the top right shows a man playing a saxophone, the bottom left shows a woman speaking, and the bottom right shows a woman playing a violin. The text in the image is in Indonesian and English, suggesting that the work may be about cultural or social issues.",
+    "I": 2,
+    "B": 2,
+    "M": 2,
+    "P": 2,
+    "C": 2,
+    "G": 2,
+    "V": 2,
+    "A": 2,
+    "T": 2,
+    "E": 2,
+    "O": 2,
+    "N": 2,
+    "F": 2,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:31.024121Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image is a black-and-white collage of four scenes, each depicting a different person in a different activity. The top left scene shows a man speaking, the top right shows a man playing a saxophone, the bottom left shows a woman speaking, and the bottom right shows a woman playing a violin. The text in the image is in Indonesian and English, suggesting that the work may be about cultural or social issues.\",\n  \"I\": 2, \"B\": 2, \"M\": 2, \"P\": 2, \"C\": 2, \"G\": 2, \"V\": 2, \"A\": 2, \"T\": 2, \"E\": 2, \"O\": 2, \"N\": 2, \"F\": 2, \"S\": 2\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3241208125,
+    "load_duration": 2338625,
+    "prompt_eval_count": 2295,
+    "prompt_eval_duration": 1313596000,
+    "eval_count": 181,
+    "eval_duration": 1902130000
+  }
+}

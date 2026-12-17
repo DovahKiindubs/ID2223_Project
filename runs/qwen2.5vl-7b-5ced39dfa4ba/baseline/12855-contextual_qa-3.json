@@ -1,0 +1,28 @@
+{
+  "id": "12855-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "who is playing the piano in this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "man in brown suit",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:11.573269Z",
+    "message": {
+      "role": "assistant",
+      "content": "man in brown suit"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 166076292,
+    "load_duration": 1817500,
+    "prompt_eval_count": 1185,
+    "prompt_eval_duration": 82419000,
+    "eval_count": 5,
+    "eval_duration": 69627000
+  }
+}

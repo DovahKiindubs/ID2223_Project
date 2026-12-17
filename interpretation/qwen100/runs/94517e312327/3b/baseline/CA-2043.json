@@ -1,0 +1,40 @@
+{
+  "work": "CA-2043",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "99cf5c2748fb0cd7ba66c19fd77870ecf64d4d23d8b7c336674d9bd13da1b0d0",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "身份与再现：作品中没有明确的个人或群体，也没有直接的作者身份信息。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:47:09.782431Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"身份与再现：作品中没有明确的个人或群体，也没有直接的作者身份信息。\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2490635792,
+    "load_duration": 4054583,
+    "prompt_eval_count": 2064,
+    "prompt_eval_duration": 1259456000,
+    "eval_count": 115,
+    "eval_duration": 1199220000
+  }
+}

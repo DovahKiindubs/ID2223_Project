@@ -1,0 +1,60 @@
+{
+  "fields": {
+    "title": "migrtaion",
+    "artist": "Timo Kahlen",
+    "year": "2016"
+  },
+  "query": "migrtaion Timo Kahlen",
+  "image_sha256": "6f20133b075c1d1c44ddd60a8e8bbfe697a1f7786dfa2977b8f3d04bfcab2e84",
+  "retrieved": [
+    {
+      "id": "internet_art",
+      "title": "Internet and software art: network, browser, interface and virtuality",
+      "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+      "score": 7.3649,
+      "trace": {
+        "visible_features": [
+          "broken_words",
+          "screen_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "appropriation",
+      "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+      "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+      "score": 3.0082,
+      "trace": {
+        "visible_features": [
+          "screen_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "score": 3.0082,
+      "trace": {
+        "visible_features": [
+          "screen_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "work": "CA-1989",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "1a4826ba37a2074b85894e8cfd13f6ea6c8a6429df4ee796e12946056408aab2",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这件作品展示了金色的棋子放置在黑白格子棋盘上，背景是渐变的粉蓝色。棋子的设计具有未来感，可能象征着权力、竞争或策略。背景的渐变色可能暗示着时间的流逝或空间的转换。",
+    "I": 2,
+    "B": 3,
+    "M": 1,
+    "P": 2,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T19:54:55.399955Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这件作品展示了金色的棋子放置在黑白格子棋盘上，背景是渐变的粉蓝色。棋子的设计具有未来感，可能象征着权力、竞争或策略。背景的渐变色可能暗示着时间的流逝或空间的转换。\",\n\n \"I\": 2,\n \"B\": 3,\n \"M\": 1,\n \"P\": 2,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 4,\n \"N\": 0,\n \"F\": 4,\n \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4748098750,
+    "load_duration": 3060000,
+    "prompt_eval_count": 2035,
+    "prompt_eval_duration": 1879074000,
+    "eval_count": 150,
+    "eval_duration": 2839604000
+  },
+  "format_retry": 0
+}

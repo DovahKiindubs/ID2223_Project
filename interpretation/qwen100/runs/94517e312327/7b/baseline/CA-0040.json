@@ -1,0 +1,41 @@
+{
+  "work": "CA-0040",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "8be1e86755719927b3be8d7d15ce537fc15d7802f5fe9286472204965a554396",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这件作品《Where We Come From》由艺术家Emily Jacir创作于2001年，展示了一系列的框架照片和绘画。中心是一幅大型的彩色抽象画，周围是各种较小的、带有文字标签的艺术品。这幅作品可能探讨了身份、记忆和文化传承的主题。",
+    "I": 3,
+    "B": 2,
+    "M": 3,
+    "P": 1,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:13:40.034218Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这件作品《Where We Come From》由艺术家Emily Jacir创作于2001年，展示了一系列的框架照片和绘画。中心是一幅大型的彩色抽象画，周围是各种较小的、带有文字标签的艺术品。这幅作品可能探讨了身份、记忆和文化传承的主题。\",\n\n \"I\": 3,\n \"B\": 2,\n \"M\": 3,\n \"P\": 1,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 4,\n \"N\": 0,\n \"F\": 3,\n \"S\": 2\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3205861083,
+    "load_duration": 2201542,
+    "prompt_eval_count": 2026,
+    "prompt_eval_duration": 76567000,
+    "eval_count": 158,
+    "eval_duration": 3089679000
+  },
+  "format_retry": 0
+}

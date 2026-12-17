@@ -1,0 +1,44 @@
+{
+  "work": "CA-1271",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "ac52a140a4966d58a5eb3510cece53ed91fec67f7e5e6f273f891fb76aeac406",
+  "source_ids": [
+    "v2_pollution",
+    "feminist_art",
+    "v2_affect3"
+  ],
+  "answer": {
+    "interpretation": "身份与再现",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:46:44.707613Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"身份与再现\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2440483334,
+    "load_duration": 3394209,
+    "prompt_eval_count": 2369,
+    "prompt_eval_duration": 1391579000,
+    "eval_count": 98,
+    "eval_duration": 1015902000
+  }
+}

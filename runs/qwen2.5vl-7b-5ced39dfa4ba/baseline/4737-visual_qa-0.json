@@ -1,0 +1,28 @@
+{
+  "id": "4737-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "what is his face is made of?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": null,
+  "answer": "fruit",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:07.260228Z",
+    "message": {
+      "role": "assistant",
+      "content": "fruit"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 134329167,
+    "load_duration": 5373875,
+    "prompt_eval_count": 1241,
+    "prompt_eval_duration": 86594000,
+    "eval_count": 2,
+    "eval_duration": 17838000
+  }
+}

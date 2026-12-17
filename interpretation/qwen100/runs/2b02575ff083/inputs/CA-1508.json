@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Shangri-La",
+    "artist": "Patty Chang",
+    "year": "2005"
+  },
+  "query": "Shangri-La Patty Chang",
+  "image_sha256": "224db953a0313f1f5813df34e5a63924ba5959b524fc1d00862a3ec7d6d23923",
+  "retrieved": []
+}

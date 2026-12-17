@@ -1,0 +1,28 @@
+{
+  "id": "11038-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Regatta at Sainte-Adresse",
+    "question": "what was the other painting conceived to make a pair with?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c9607b3f9658c8c9d4f2e609cc689412ef9daeaf88a5c09b64e8cff125c354b5",
+  "source": null,
+  "answer": "Regatta at Sainte-Adresse",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:19.658224Z",
+    "message": {
+      "role": "assistant",
+      "content": "Regatta at Sainte-Adresse"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 130565334,
+    "load_duration": 3248209,
+    "prompt_eval_count": 1203,
+    "prompt_eval_duration": 45490000,
+    "eval_count": 8,
+    "eval_duration": 64033000
+  }
+}

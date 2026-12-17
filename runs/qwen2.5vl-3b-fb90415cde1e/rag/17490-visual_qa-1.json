@@ -1,0 +1,35 @@
+{
+  "id": "17490-visual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Singing Butler",
+    "question": "who are the people in the center doing?",
+    "catalog_evidence": {
+      "creator": [
+        "Jack Vettriano"
+      ],
+      "inception": [
+        "1992"
+      ]
+    }
+  },
+  "image_sha256": "f0e13c6a9d97781ae9750c7ed4e2723d7b1fbc1571bb1be9379158e109c52aea",
+  "source": "https://www.wikidata.org/wiki/Q7764407",
+  "answer": "dancing",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:51.165119Z",
+    "message": {
+      "role": "assistant",
+      "content": "dancing"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 74895292,
+    "load_duration": 1368125,
+    "prompt_eval_count": 1201,
+    "prompt_eval_duration": 46236000,
+    "eval_count": 3,
+    "eval_duration": 18755000
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Difficult to Birth",
+    "artist": "Feng Qianyu",
+    "year": "2002",
+    "visual_description": "The image is a collage of various photographs arranged in a grid pattern. The background is predominantly red, with black strips separating the rows. The photographs depict urban and natural scenes, including buildings, vehicles, and landscapes. The arrangement is visually striking, creating a dynamic and textured visual effect."
+  },
+  "image_sha256": "378ac73abd0cb0eb02971f9f906fb785bffc7ecc043cec0438f597c7a3a63bc3",
+  "retrieved": [
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "status": "source_checked",
+      "similarity": 0.171607
+    },
+    {
+      "id": "environmental_art",
+      "title": "Environmental art: natural and urban environments, social and political issues",
+      "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+      "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+      "status": "source_checked",
+      "similarity": 0.138959
+    },
+    {
+      "id": "v2_pollution",
+      "title": "Air pollution and pathways of exposure",
+      "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+      "source": "https://www.who.int/health-topics/air-pollution",
+      "status": "source_checked",
+      "similarity": 0.087188
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:54.28404Z",
+    "message": {
+      "role": "assistant",
+      "content": "The image is a collage of various photographs arranged in a grid pattern. The background is predominantly red, with black strips separating the rows. The photographs depict urban and natural scenes, including buildings, vehicles, and landscapes. The arrangement is visually striking, creating a dynamic and textured visual effect."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1672117667,
+    "load_duration": 3930417,
+    "prompt_eval_count": 1095,
+    "prompt_eval_duration": 1089575000,
+    "eval_count": 58,
+    "eval_duration": 555293000
+  }
+}

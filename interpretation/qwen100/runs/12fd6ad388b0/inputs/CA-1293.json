@@ -1,0 +1,66 @@
+{
+  "fields": {
+    "title": "Ice · 96 Central China",
+    "artist": "Wang Jin",
+    "year": "1996"
+  },
+  "query": "Ice · 96 Central China Wang Jin",
+  "image_sha256": "69bc39e42053cf22e4977c1dabb8f402760b45d6a6e029eb6dc23f9f1b43f1a1",
+  "retrieved": [
+    {
+      "id": "public-art",
+      "title": "Public art / 公共场地、纪念与可接近性",
+      "text": "公共艺术的关键条件之一是作品进入公众共同使用的空间。纪念、抗议、装饰和商业展示都可能发生在那里。可以比较谁能接近它、谁管理场地、观众能否改变作品，以及在拆除或搬迁后还剩下什么。围观者出现在照片中，本身不能说明他们参与了创作。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/public-art",
+      "score": 8.033,
+      "trace": {
+        "visible_features": [
+          "crowd",
+          "outdoor_barrier"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "body-art",
+      "title": "Body art / 身体作为材料及行动的记录",
+      "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+      "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "body_action"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "performance",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "body_action"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "body-art",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

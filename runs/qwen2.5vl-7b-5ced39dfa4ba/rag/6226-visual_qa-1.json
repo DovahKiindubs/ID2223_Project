@@ -1,0 +1,60 @@
+{
+  "id": "6226-visual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Charles I with M. de St Antoine",
+    "question": "how many people are in the image?",
+    "catalog_evidence": {
+      "creator": [
+        "Anthony van Dyck"
+      ],
+      "inception": [
+        "1636"
+      ],
+      "collection": [
+        "Royal Collection"
+      ],
+      "location": [
+        "Windsor Castle"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Baroque"
+      ],
+      "genre": [
+        "equestrian portrait"
+      ],
+      "depicts": [
+        "equestrianism",
+        "horse",
+        "man",
+        "Charles I of England"
+      ],
+      "main subject": [
+        "Charles I of England"
+      ]
+    }
+  },
+  "image_sha256": "8ae70e64540a2d58ddd5780c36c775c2fb7497a9f6e4157542826d1841695896",
+  "source": "https://www.wikidata.org/wiki/Q3937482",
+  "answer": "2",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:27.095517Z",
+    "message": {
+      "role": "assistant",
+      "content": "2"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 148898667,
+    "load_duration": 4068750,
+    "prompt_eval_count": 1292,
+    "prompt_eval_duration": 105374000,
+    "eval_count": 2,
+    "eval_duration": 18308000
+  }
+}

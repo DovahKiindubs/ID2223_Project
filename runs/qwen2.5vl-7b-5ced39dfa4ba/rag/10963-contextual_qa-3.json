@@ -1,0 +1,62 @@
+{
+  "id": "10963-contextual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "who acquired the painting?",
+    "catalog_evidence": {
+      "creator": [
+        "Carl Bloch"
+      ],
+      "inception": [
+        "1866"
+      ],
+      "collection": [
+        "National Gallery of Denmark"
+      ],
+      "location": [
+        "National Gallery of Denmark"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "osteria",
+        "man",
+        "woman",
+        "cat",
+        "tablecloth",
+        "sitting",
+        "red wine",
+        "fork",
+        "knife",
+        "Moritz G. Melchior",
+        "Carl Bloch",
+        "bread"
+      ]
+    }
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": "https://www.wikidata.org/wiki/Q16965482",
+  "answer": "Moritz G. Melchior",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:10.438682Z",
+    "message": {
+      "role": "assistant",
+      "content": "Moritz G. Melchior"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 250794833,
+    "load_duration": 3517333,
+    "prompt_eval_count": 1279,
+    "prompt_eval_duration": 109301000,
+    "eval_count": 8,
+    "eval_duration": 122330000
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "The Elevated Wetlands",
+    "artist": "Noel Harding",
+    "year": "1997"
+  },
+  "query": "The Elevated Wetlands Noel Harding",
+  "image_sha256": "a79edd12f4e4a4b9169eabf1a045d0bf9d2e15fb048c6a5cad0333a22ea86b9a",
+  "retrieved": [
+    {
+      "id": "environmental_art",
+      "title": "Environmental art: natural and urban environments, social and political issues",
+      "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+      "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+      "score": 7.3526,
+      "trace": {
+        "visible_features": [
+          "plant_matter",
+          "raised_container"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "outdoor_ground"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "land_art",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "arte_povera",
+      "title": "Arte povera: everyday materials, materiality and commercial value",
+      "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "plant_matter"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

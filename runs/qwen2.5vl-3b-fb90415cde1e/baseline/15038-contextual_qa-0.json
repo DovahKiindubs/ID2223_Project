@@ -1,0 +1,28 @@
+{
+  "id": "15038-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": null,
+  "answer": "Henri Matisse",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:57.421092Z",
+    "message": {
+      "role": "assistant",
+      "content": "Henri Matisse"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 108610417,
+    "load_duration": 3363834,
+    "prompt_eval_count": 1174,
+    "prompt_eval_duration": 45326000,
+    "eval_count": 6,
+    "eval_duration": 45938000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "7569-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Mistress and Maid",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7041f5a3377d713a7086ab00dc58533acbba5955f2905a3045b7cc828cad6603",
+  "source": null,
+  "answer": "Jan Vermeer",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:21.554656Z",
+    "message": {
+      "role": "assistant",
+      "content": "Jan Vermeer"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 92239500,
+    "load_duration": 3011417,
+    "prompt_eval_count": 1317,
+    "prompt_eval_duration": 45527000,
+    "eval_count": 4,
+    "eval_duration": 27920000
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "work": "CA-3137",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "40ae6389a403670f23b1bb087002240a4c1a01a4fc6d73b402608787947e106c",
+  "source_ids": [
+    "v2_form",
+    "v2_conscious",
+    "v2_trauma2"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a wooden boat sculpture titled \"The Mahogany Pavilion (Mobile Architecture nº1)\" by Simon Starling, set in a dense, tropical forest. The sculpture is mounted on a metal stand with three thin poles, and the boat itself has a red and white striped top and a wooden base. The lush green foliage surrounding the sculpture enhances its natural setting. The artwork appears to be a mobile architecture, suggesting a connection to themes of nature, environment, and possibly the relationship between human-made structures and the natural world.",
+    "I": 2,
+    "B": 2,
+    "M": 2,
+    "P": 0,
+    "C": 0,
+    "G": 2,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 2,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 4
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:10:48.123978Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"interpretation\": \"The image depicts a wooden boat sculpture titled \\\"The Mahogany Pavilion (Mobile Architecture nº1)\\\" by Simon Starling, set in a dense, tropical forest. The sculpture is mounted on a metal stand with three thin poles, and the boat itself has a red and white striped top and a wooden base. The lush green foliage surrounding the sculpture enhances its natural setting. The artwork appears to be a mobile architecture, suggesting a connection to themes of nature, environment, and possibly the relationship between human-made structures and the natural world.\",\n\n\"I\": 2,\n\"B\": 2,\n\"M\": 2,\n\"P\": 0,\n\"C\": 0,\n\"G\": 2,\n\"V\": 0,\n\"A\": 0,\n\"T\": 0,\n\"E\": 2,\n\"O\": 4,\n\"N\": 0,\n\"F\": 4,\n\"S\": 4}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4055556916,
+    "load_duration": 6540375,
+    "prompt_eval_count": 2611,
+    "prompt_eval_duration": 300552000,
+    "eval_count": 186,
+    "eval_duration": 3660857000
+  },
+  "format_retry": 0
+}

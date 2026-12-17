@@ -1,0 +1,61 @@
+{
+  "id": "17490-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Singing Butler",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Jack Vettriano"
+      ],
+      "inception": [
+        "1992"
+      ]
+    }
+  },
+  "image_sha256": "f0e13c6a9d97781ae9750c7ed4e2723d7b1fbc1571bb1be9379158e109c52aea",
+  "source": "https://www.wikidata.org/wiki/Q7764407",
+  "answer": "1992",
+  "raw": {
+    "created_at": 1797441347,
+    "id": "resp_03AaJ_2lv_rBgIawAAAAB9aFaGAQE-hExxy9EZfACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1992"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2l64rBgIawAAAAB9aFaGAQGRLKAcbgCK9gCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 332,
+      "output_tokens": 2,
+      "total_tokens": 334,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

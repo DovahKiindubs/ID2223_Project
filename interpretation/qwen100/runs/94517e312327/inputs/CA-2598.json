@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Serie Venecia 19",
+    "artist": "Ángel Ferrant",
+    "year": "1960",
+    "visual_description": "A black metal sculpture features a bird with a dotted pattern, wings spread wide, and a long tail. The bird is perched on a vertical rod with a hook at the bottom. The background is plain white."
+  },
+  "image_sha256": "779624efb2be2ba6fb03e9010c436929a2526bb0189279b95b75984edf4d0f3a",
+  "retrieved": [
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.085129
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.079751
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.068372
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:58.098448Z",
+    "message": {
+      "role": "assistant",
+      "content": "A black metal sculpture features a bird with a dotted pattern, wings spread wide, and a long tail. The bird is perched on a vertical rod with a hook at the bottom. The background is plain white."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1716914292,
+    "load_duration": 4787708,
+    "prompt_eval_count": 1202,
+    "prompt_eval_duration": 1233803000,
+    "eval_count": 44,
+    "eval_duration": 442737000
+  }
+}

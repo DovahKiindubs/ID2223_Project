@@ -1,0 +1,41 @@
+{
+  "work": "CA-0577",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "fa4624e629b212e042ba9123e7d197b5e07ec896ce37d1a7578f5d9d877b2128",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这件作品由Ana Mendieta创作于1981年，展示了一个在湿沙中留下的脚印。投影仪悬挂在上方，音箱安装在墙边，前方有一张木制长凳。这件作品通过展示自然的痕迹，可能探讨了女性的",
+    "I": 2,
+    "B": 3,
+    "M": 2,
+    "P": 1,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:00:38.672324Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"interpretation\": \"这件作品由Ana Mendieta创作于1981年，展示了一个在湿沙中留下的脚印。投影仪悬挂在上方，音箱安装在墙边，前方有一张木制长凳。这件作品通过展示自然的痕迹，可能探讨了女性的\",\"I\": 2, \"B\": 3, \"M\": 2, \"P\": 1, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 4, \"N\": 0, \"F\": 3, \"S\": 2}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3028872041,
+    "load_duration": 2533791,
+    "prompt_eval_count": 2045,
+    "prompt_eval_duration": 28653000,
+    "eval_count": 150,
+    "eval_duration": 2983941000
+  },
+  "format_retry": 1
+}

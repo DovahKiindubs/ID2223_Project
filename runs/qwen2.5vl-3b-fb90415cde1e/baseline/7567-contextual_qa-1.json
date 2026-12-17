@@ -1,0 +1,28 @@
+{
+  "id": "7567-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Man Writing a Letter",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "bf6f2ab6135a739b5892c13a7850340a246bc351065f41667cfb3074d905dea6",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:39.760449Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 84172166,
+    "load_duration": 4387333,
+    "prompt_eval_count": 1166,
+    "prompt_eval_duration": 46453000,
+    "eval_count": 2,
+    "eval_duration": 9590000
+  }
+}

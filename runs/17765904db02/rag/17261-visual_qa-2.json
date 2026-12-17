@@ -1,0 +1,78 @@
+{
+  "id": "17261-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Son of Man",
+    "question": "what has the man in front of his head?",
+    "catalog_evidence": {
+      "creator": [
+        "René Magritte"
+      ],
+      "inception": [
+        "1964"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "surrealism"
+      ],
+      "depicts": [
+        "man",
+        "overcoat",
+        "bowler hat",
+        "wall",
+        "sea",
+        "sky",
+        "cloud",
+        "necktie"
+      ]
+    }
+  },
+  "image_sha256": "6d7785a64250457200646f166e4580fe6c14247f45e90a965ddc50ed461e6217",
+  "source": "https://www.wikidata.org/wiki/Q1151384",
+  "answer": "a green apple",
+  "raw": {
+    "created_at": 1797441706,
+    "id": "resp_03AaJ_39iCrBU75QAAAAB9aFaGAQKsiPVG5aDmQwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "a green apple"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_39rVrBU75QAAAAB9aFaGAQJcpnLU2a7CSgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 391,
+      "output_tokens": 3,
+      "total_tokens": 394,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "17261-contextual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Son of Man",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "René Magritte"
+      ],
+      "inception": [
+        "1964"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "surrealism"
+      ],
+      "depicts": [
+        "man",
+        "overcoat",
+        "bowler hat",
+        "wall",
+        "sea",
+        "sky",
+        "cloud",
+        "necktie"
+      ]
+    }
+  },
+  "image_sha256": "6d7785a64250457200646f166e4580fe6c14247f45e90a965ddc50ed461e6217",
+  "source": "https://www.wikidata.org/wiki/Q1151384",
+  "answer": "René Magritte",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:30.229513Z",
+    "message": {
+      "role": "assistant",
+      "content": "René Magritte"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 178187875,
+    "load_duration": 1631834,
+    "prompt_eval_count": 1237,
+    "prompt_eval_duration": 97285000,
+    "eval_count": 5,
+    "eval_duration": 69637000
+  }
+}

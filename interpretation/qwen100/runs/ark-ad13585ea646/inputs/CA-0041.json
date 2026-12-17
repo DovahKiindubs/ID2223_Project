@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "The Repair from Occident to Extra-Occidental Cultures",
+    "artist": "Kader Attia",
+    "year": "2012"
+  },
+  "query": "The Repair from Occident to Extra-Occidental Cultures Kader Attia",
+  "image_sha256": "2dec8c4c4a858ed54c5d372e59478def9d1f15898207fd34addc66caf18baccb",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "repeated_units"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "assemblage",
+      "title": "Assemblage / 现成部件的拼装与原有用途",
+      "text": "拼装把彼此异质的实体放在同一结构中。部件原先的用途可能仍然可辨，例如招牌字母还保留商业字体，家居物件仍指向日常使用。新组合可以让这些用途相互冲突。分析时应分别指出旧功能、物件在新结构中的位置，以及组合是否允许触摸、进入或操作。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/assemblage",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "display_shelf"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "display_shelf"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

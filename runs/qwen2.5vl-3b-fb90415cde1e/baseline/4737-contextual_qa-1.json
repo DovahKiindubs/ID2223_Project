@@ -1,0 +1,28 @@
+{
+  "id": "4737-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": null,
+  "answer": "1550",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:48.161084Z",
+    "message": {
+      "role": "assistant",
+      "content": "1550"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 111286166,
+    "load_duration": 5616375,
+    "prompt_eval_count": 1239,
+    "prompt_eval_duration": 46486000,
+    "eval_count": 5,
+    "eval_duration": 37040000
+  }
+}

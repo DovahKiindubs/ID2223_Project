@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "The Elevated Wetlands",
+    "artist": "Noel Harding",
+    "year": "1997",
+    "visual_description": "Concrete structures resembling animal shapes, possibly bears, are situated in a grassy area with trees and a lamppost in the background."
+  },
+  "image_sha256": "a79edd12f4e4a4b9169eabf1a045d0bf9d2e15fb048c6a5cad0333a22ea86b9a",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.09609
+    },
+    {
+      "id": "v2_precarity",
+      "title": "Non-standard employment and income security",
+      "text": "The ILO distinguishes temporary work, on-call work, employment through multiple parties and dependent self-employment. These arrangements pose different questions about income security. For a project on precarity, useful evidence includes who can cancel a shift, who bears the loss of earnings, and how far ahead a worker can plan. A contractual category alone cannot establish the degree of insecurity.",
+      "source": "https://www.ilo.org/topics-and-sectors/non-standard-forms-employment",
+      "status": "source_checked",
+      "similarity": 0.081141
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.075583
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:41.379945Z",
+    "message": {
+      "role": "assistant",
+      "content": "Concrete structures resembling animal shapes, possibly bears, are situated in a grassy area with trees and a lamppost in the background."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1433688250,
+    "load_duration": 4873708,
+    "prompt_eval_count": 1105,
+    "prompt_eval_duration": 1131606000,
+    "eval_count": 28,
+    "eval_duration": 274169000
+  }
+}

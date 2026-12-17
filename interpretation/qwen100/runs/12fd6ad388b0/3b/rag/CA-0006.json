@@ -1,0 +1,43 @@
+{
+  "work": "CA-0006",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "3f736d78cd28de3f2a35337cb27c0e75b1c4908d98b0bce34705934c39a1e3f8",
+  "source_ids": [
+    "archive",
+    "documentary-photography",
+    "testimony_witnessing"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T23:17:38.072034Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1138842042,
+    "load_duration": 3004459,
+    "prompt_eval_count": 2311,
+    "prompt_eval_duration": 164938000,
+    "eval_count": 88,
+    "eval_duration": 947067000
+  }
+}

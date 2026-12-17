@@ -1,0 +1,62 @@
+{
+  "id": "10963-visual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "what are they drinking?",
+    "catalog_evidence": {
+      "creator": [
+        "Carl Bloch"
+      ],
+      "inception": [
+        "1866"
+      ],
+      "collection": [
+        "National Gallery of Denmark"
+      ],
+      "location": [
+        "National Gallery of Denmark"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "osteria",
+        "man",
+        "woman",
+        "cat",
+        "tablecloth",
+        "sitting",
+        "red wine",
+        "fork",
+        "knife",
+        "Moritz G. Melchior",
+        "Carl Bloch",
+        "bread"
+      ]
+    }
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": "https://www.wikidata.org/wiki/Q16965482",
+  "answer": "red wine",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:39.00753Z",
+    "message": {
+      "role": "assistant",
+      "content": "red wine"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 101470917,
+    "load_duration": 3478792,
+    "prompt_eval_count": 1279,
+    "prompt_eval_duration": 60911000,
+    "eval_count": 3,
+    "eval_duration": 19472000
+  }
+}

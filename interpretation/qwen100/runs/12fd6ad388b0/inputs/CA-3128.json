@@ -1,0 +1,70 @@
+{
+  "fields": {
+    "title": "Piscina",
+    "artist": "Jorge Macchi",
+    "year": "2009"
+  },
+  "query": "Piscina Jorge Macchi",
+  "image_sha256": "3cecafce79ebbf481c94f6108a14bde6a95385f801a7d080fe3c3a9609db2238",
+  "retrieved": [
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "score": 8.0037,
+      "trace": {
+        "visible_features": [
+          "outdoor_ground",
+          "water_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "site-specific",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 8.0037,
+      "trace": {
+        "visible_features": [
+          "outdoor_ground",
+          "water_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "land_art",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "op-art",
+      "title": "Op art / 光学图形、重复与感知",
+      "text": "光学艺术以规则几何、对比和排列方式产生视觉效应。方向在转角处改变、条纹间距渐变或相邻边界错位，都可能使平面看起来凹凸或移动。应指出哪一处重复被打断、视点怎样影响这种经验。形式相似只构成比较依据，不能凭条纹认定某件作品属于特定运动。",
+      "source": "https://www.tate.org.uk/art/art-terms/o/op-art",
+      "score": 3.7759,
+      "trace": {
+        "visible_features": [
+          "geometric_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "abstract-art",
+          "relation": "inverse_related"
+        }
+      }
+    }
+  ]
+}

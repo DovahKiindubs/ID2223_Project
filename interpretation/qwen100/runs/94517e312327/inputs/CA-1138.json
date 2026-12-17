@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",
+    "artist": "Richard Avedon",
+    "year": "1980, printed 1985",
+    "visual_description": "A man stands with arms crossed, wearing a dirty t-shirt and jeans. His hair is wet and messy. The background is plain white."
+  },
+  "image_sha256": "6f5740f336e3fe399308f8af7f57a9d20c9f772f0233ffb611e371f69ee2e196",
+  "retrieved": [
+    {
+      "id": "v2_disp2",
+      "title": "Displacement within national borders",
+      "text": "UNHCR describes internal displacement as forced flight from home while remaining within one's country. Conflict, persecution and disasters are among its causes. Both the involuntary character of departure and the border crossed matter. Evidence of uprooting can support a displacement interpretation even when a person's legal status is unknown.",
+      "source": "https://www.unhcr.org/about-unhcr/who-we-protect/internally-displaced-people",
+      "status": "source_checked",
+      "similarity": 0.101953
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.084039
+    },
+    {
+      "id": "labor_capital",
+      "title": "Marxian analysis: labor, commodity, production, surplus value and class",
+      "text": "In Marx's account, capitalist production advances money to obtain profit, rather than merely exchanging useful objects. His analysis distinguishes workers' labor power from the labor performed and explains surplus value through work beyond that required to reproduce the value of wages. This is an influential theoretical explanation, not a neutral consensus definition of all economic value. An artwork about production, exchange or labor should be related to a documented mechanism rather than read as a critique of capitalism solely because it is sold.",
+      "source": "https://plato.stanford.edu/entries/marx/",
+      "status": "source_checked",
+      "similarity": 0.077463
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:51.049149Z",
+    "message": {
+      "role": "assistant",
+      "content": "A man stands with arms crossed, wearing a dirty t-shirt and jeans. His hair is wet and messy. The background is plain white."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1401815833,
+    "load_duration": 3211708,
+    "prompt_eval_count": 1099,
+    "prompt_eval_duration": 1111053000,
+    "eval_count": 29,
+    "eval_duration": 267396000
+  }
+}

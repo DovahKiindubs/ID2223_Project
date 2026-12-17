@@ -1,0 +1,28 @@
+{
+  "id": "10383-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Return of the Dove to the Ark",
+    "question": "what is the girl on the left holding?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "aa8260bd91198358261bf660654a588f80a7ec8efa03fc56957f595c01b0b02f",
+  "source": null,
+  "answer": "nothing",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:10.570635Z",
+    "message": {
+      "role": "assistant",
+      "content": "nothing"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 121344542,
+    "load_duration": 2939542,
+    "prompt_eval_count": 1203,
+    "prompt_eval_duration": 82376000,
+    "eval_count": 2,
+    "eval_duration": 17965000
+  }
+}

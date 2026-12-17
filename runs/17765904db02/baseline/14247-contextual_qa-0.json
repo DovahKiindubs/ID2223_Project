@@ -1,0 +1,54 @@
+{
+  "id": "14247-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": null,
+  "answer": "George William Joy",
+  "raw": {
+    "created_at": 1797441693,
+    "id": "resp_03AaJ_36QfrBdslwAAAAB9aFaGAQL26K-QvR6twwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "George William Joy"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_36bMrBdslwAAAAB9aFaGAQLQMHi8ovR48wCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 511,
+      "output_tokens": 3,
+      "total_tokens": 514,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

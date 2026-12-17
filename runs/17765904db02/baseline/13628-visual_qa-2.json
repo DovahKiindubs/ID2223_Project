@@ -1,0 +1,54 @@
+{
+  "id": "13628-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Inger on the Beach",
+    "question": "where is she standing?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "a8c796bc7be31d40fe72fe9f6f69a364982f074ca811d1aff42d8a3b8039e9f4",
+  "source": null,
+  "answer": "On rocks",
+  "raw": {
+    "created_at": 1797441577,
+    "id": "resp_03AaJ_3d9LrBgHQQAAAAB9aFaGAQJXEhp0ekXnSwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "On rocks"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3eILrBgHQQAAAAB9aFaGAQKhaWT_zEAfPACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 555,
+      "output_tokens": 2,
+      "total_tokens": 557,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

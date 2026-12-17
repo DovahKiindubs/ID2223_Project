@@ -1,0 +1,43 @@
+{
+  "fields": {
+    "title": "Glass Doors",
+    "artist": "Monir Shahroudy Farmanfarmaian",
+    "year": "1982"
+  },
+  "query": "Glass Doors Monir Shahroudy Farmanfarmaian",
+  "image_sha256": "8f4195e12b40fa029e638aad38965276beec4e15abbac47f5f0d22706fe32bdd",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "wall_pattern"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "op-art",
+      "title": "Op art / 光学图形、重复与感知",
+      "text": "光学艺术以规则几何、对比和排列方式产生视觉效应。方向在转角处改变、条纹间距渐变或相邻边界错位，都可能使平面看起来凹凸或移动。应指出哪一处重复被打断、视点怎样影响这种经验。形式相似只构成比较依据，不能凭条纹认定某件作品属于特定运动。",
+      "source": "https://www.tate.org.uk/art/art-terms/o/op-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "wall_pattern"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

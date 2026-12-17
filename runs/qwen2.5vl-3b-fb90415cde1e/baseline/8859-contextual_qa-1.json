@@ -1,0 +1,28 @@
+{
+  "id": "8859-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "1790",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:43.233409Z",
+    "message": {
+      "role": "assistant",
+      "content": "1790"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 102902917,
+    "load_duration": 3535709,
+    "prompt_eval_count": 1207,
+    "prompt_eval_duration": 46356000,
+    "eval_count": 5,
+    "eval_duration": 36946000
+  }
+}

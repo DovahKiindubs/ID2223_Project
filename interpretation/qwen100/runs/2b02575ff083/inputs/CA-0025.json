@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "From the Freud Museum",
+    "artist": "Susan Hiller",
+    "year": "1991"
+  },
+  "query": "From the Freud Museum Susan Hiller",
+  "image_sha256": "ccf2afee0911d5cab1c6614fa385b50afcd5931226ac0fe66f604cf08bb3cd56",
+  "retrieved": [
+    {
+      "id": "v2_capital",
+      "title": "Cultural capital and recognition in institutions",
+      "text": "In Bourdieu's sociology, cultural knowledge acquired through family and education can confer advantages when institutions recognize it. OpenStax describes how implicit expectations in schools reward familiarity with particular codes. An analogous question in a museum is whose prior knowledge an exhibition assumes. An expensive object alone does not show how learned cultural competencies translate into unequal access.",
+      "source": "https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education",
+      "status": "source_checked",
+      "similarity": 0.125594
+    },
+    {
+      "id": "v2_ext4",
+      "title": "Extinction, species loss and geological scale",
+      "text": "Extinction concerns the loss of a species. The Natural History Museum characterizes a mass extinction as a geologically rapid episode in which an exceptionally large fraction of species disappears globally. This scale matters in art about biodiversity. A locally absent plant, an endangered species and a species extinct worldwide mark different kinds of loss.",
+      "source": "https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html",
+      "status": "source_checked",
+      "similarity": 0.119379
+    },
+    {
+      "id": "v2_hk",
+      "title": "Hong Kong visual culture across media",
+      "text": "M+ in Hong Kong brings visual art, design, architecture, moving image and Hong Kong visual culture into a common collecting remit for the twentieth and twenty-first centuries. This institutional framing is useful when a collection juxtaposes a design object and a moving-image installation. Their placement in the same museum does not erase the differences in how they were produced or viewed.",
+      "source": "https://www.mplus.org.hk/en/about/",
+      "status": "source_checked",
+      "similarity": 0.115084
+    }
+  ]
+}

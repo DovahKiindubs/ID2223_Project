@@ -1,0 +1,28 @@
+{
+  "id": "7748-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "where is the painting now?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": null,
+  "answer": "Rijksmuseum, Amsterdam",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:44.841195Z",
+    "message": {
+      "role": "assistant",
+      "content": "Rijksmuseum, Amsterdam"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 131003000,
+    "load_duration": 3355667,
+    "prompt_eval_count": 1242,
+    "prompt_eval_duration": 46371000,
+    "eval_count": 8,
+    "eval_duration": 64531000
+  }
+}

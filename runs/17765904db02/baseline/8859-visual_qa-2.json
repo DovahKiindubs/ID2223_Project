@@ -1,0 +1,54 @@
+{
+  "id": "8859-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "what is the color of her dress?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "White",
+  "raw": {
+    "created_at": 1797441553,
+    "id": "resp_03AaJ_3YClrBUtNAAAAAB9aFaGAQJ8BGbxI3ugPACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "White"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3YNfrBUtNAAAAAB9aFaGAQLxWAowW52zUwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 1,
+      "total_tokens": 654,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

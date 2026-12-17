@@ -1,0 +1,41 @@
+{
+  "work": "CA-2598",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "779624efb2be2ba6fb03e9010c436929a2526bb0189279b95b75984edf4d0f3a",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这件作品由黑色金属构成，描绘了一只带有圆点图案的鸟，翅膀展开，尾巴长而弯曲。鸟栖息在一根垂直的杆子上，杆子底部有一个钩子。作品的背景是纯白色的。这件作品可能通过其形式和象征意义探讨",
+    "I": 2,
+    "B": 3,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:02:56.876883Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"interpretation\": \"这件作品由黑色金属构成，描绘了一只带有圆点图案的鸟，翅膀展开，尾巴长而弯曲。鸟栖息在一根垂直的杆子上，杆子底部有一个钩子。作品的背景是纯白色的。这件作品可能通过其形式和象征意义探讨\",\"I\": 2,\"B\": 3,\"M\": 0,\"P\": 0,\"C\": 0,\"G\": 0,\"V\": 0,\"A\": 0,\"T\": 0,\"E\": 0,\"O\": 4,\"N\": 0,\"F\": 4,\"S\": 0}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2870038000,
+    "load_duration": 3138000,
+    "prompt_eval_count": 2136,
+    "prompt_eval_duration": 30098000,
+    "eval_count": 138,
+    "eval_duration": 2807211000
+  },
+  "format_retry": 1
+}

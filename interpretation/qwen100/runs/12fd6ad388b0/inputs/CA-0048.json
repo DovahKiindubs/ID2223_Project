@@ -1,0 +1,64 @@
+{
+  "fields": {
+    "title": "Tatlin's Whisper #6",
+    "artist": "Tania Bruguera",
+    "year": "2009"
+  },
+  "query": "Tatlin's Whisper #6 Tania Bruguera",
+  "image_sha256": "2f9b89553e68abcf53798b7f21972accb54b86acc43b730f88b5ad89102e7230",
+  "retrieved": [
+    {
+      "id": "public-art",
+      "title": "Public art / 公共场地、纪念与可接近性",
+      "text": "公共艺术的关键条件之一是作品进入公众共同使用的空间。纪念、抗议、装饰和商业展示都可能发生在那里。可以比较谁能接近它、谁管理场地、观众能否改变作品，以及在拆除或搬迁后还剩下什么。围观者出现在照片中，本身不能说明他们参与了创作。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/public-art",
+      "score": 6.6845,
+      "trace": {
+        "visible_features": [
+          "crowd",
+          "stage_podium"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "social_practice",
+      "title": "Socially engaged practice: community, collaboration, care and pedagogy",
+      "text": "Socially engaged practice involves people and communities through collaboration, debate or social interaction. Participation can be the material of the work, with the collaborative process as important as, or more important than, a resulting object. Projects may connect to education, activism or efforts to improve local conditions. Such work often requires sustained relationships with a community. Neither a group photograph nor the artist's stated good intentions demonstrates the quality of participation.",
+      "source": "https://www.tate.org.uk/art/art-terms/s/socially-engaged-practice",
+      "score": 6.6845,
+      "trace": {
+        "visible_features": [
+          "crowd",
+          "stage_podium"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "sound-art",
+      "title": "Sound art / 声音作为空间材料",
+      "text": "声音能把一间空房组织成几个不同的聆听位置。检查声源是否分散布置，以及听者靠近单个声源时是否会从整体中分辨出不同部分。录音的内容、扩声设备的排列和听者的移动是三种不同证据。看见话筒能确认拾音装置的存在，能否听见反馈还取决于信号如何被送回现场。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sound-art",
+      "score": 3.7759,
+      "trace": {
+        "visible_features": [
+          "microphone"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "interactive-art",
+          "relation": "inverse_compare"
+        }
+      }
+    }
+  ]
+}

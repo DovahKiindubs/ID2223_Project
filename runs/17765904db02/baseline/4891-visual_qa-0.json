@@ -1,0 +1,54 @@
+{
+  "id": "4891-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "what is he doing?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": null,
+  "answer": "Writing",
+  "raw": {
+    "created_at": 1797441689,
+    "id": "resp_03AaJ_35TDrBXwAAAAAAB9aFaGAQKFrO0yZ26JBACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Writing"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_35dFrBXwAAAAAAB9aFaGAQI4pLFuefQbVgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 505,
+      "output_tokens": 1,
+      "total_tokens": 506,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

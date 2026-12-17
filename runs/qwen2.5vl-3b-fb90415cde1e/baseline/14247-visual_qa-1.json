@@ -1,0 +1,28 @@
+{
+  "id": "14247-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "what is the color of the man's umbrella?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:17.900785Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 78442042,
+    "load_duration": 4159875,
+    "prompt_eval_count": 1189,
+    "prompt_eval_duration": 46774000,
+    "eval_count": 2,
+    "eval_duration": 9522000
+  }
+}

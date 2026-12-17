@@ -1,0 +1,49 @@
+{
+  "fields": {
+    "title": "GTX",
+    "artist": "Hans-Jürgen Lannoch, Helga Lannoch",
+    "year": "1976"
+  },
+  "query": "GTX Hans-Jürgen Lannoch, Helga Lannoch",
+  "image_sha256": "52ea4b3fa1b91e5228c86485ab77b9fa61e0abdc9524acf7113c259adbe36d61",
+  "retrieved": [
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "curved_shell"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "v2_form",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "curved_shell"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "sculpture",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

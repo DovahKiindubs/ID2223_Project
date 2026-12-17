@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "title": "Difficult to Birth",
+    "artist": "Feng Qianyu",
+    "year": "2002"
+  },
+  "query": "Difficult to Birth Feng Qianyu",
+  "image_sha256": "378ac73abd0cb0eb02971f9f906fb785bffc7ecc043cec0438f597c7a3a63bc3",
+  "retrieved": [
+    {
+      "id": "collage",
+      "title": "Collage / 拼贴：剪取、接缝与重新组合",
+      "text": "拼贴把已有纸片、照片、布料等贴到同一承载面。可以沿边缘追踪来源之间的错接：一种印刷尺度忽然变大，一段文字被遮盖，或一条图案穿过不同图像。它们之间的新关系往往比识别单个片段更重要。还应分清真正附着的材料与绘画模拟的胶贴效果。",
+      "source": "https://www.tate.org.uk/art/art-terms/c/collage",
+      "score": 7.6401,
+      "trace": {
+        "visible_features": [
+          "print_fragments",
+          "woven_grid"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 5.6809,
+      "trace": {
+        "visible_features": [
+          "repeated_units"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "difficult"
+        ],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "photomontage",
+      "title": "Photomontage / 摄影蒙太奇与图文编辑",
+      "text": "摄影蒙太奇将分别拍摄的图像剪接到同一图面，使彼此没有共同现场的对象形成新的视觉关系。达达主义和后来的政治图像曾利用这种办法制造反差。区分“照片记录过某件事”和“编排在此表达某种立场”，需检查裁切、尺度冲突、文字覆盖与接缝。政治意图必须有具体线索。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+      "score": 4.4294,
+      "trace": {
+        "visible_features": [
+          "print_fragments"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "collage",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

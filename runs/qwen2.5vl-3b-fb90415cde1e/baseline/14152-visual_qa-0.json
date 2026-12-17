@@ -1,0 +1,28 @@
+{
+  "id": "14152-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "August Blue",
+    "question": "how many people are in the image?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "e1a1f60fb77dac51839b405ccdd8c23f536cd1a420ad61c14866df2b7a933448",
+  "source": null,
+  "answer": "4",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:51.746972Z",
+    "message": {
+      "role": "assistant",
+      "content": "4"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 72647708,
+    "load_duration": 2746291,
+    "prompt_eval_count": 1210,
+    "prompt_eval_duration": 45226000,
+    "eval_count": 2,
+    "eval_duration": 9587000
+  }
+}

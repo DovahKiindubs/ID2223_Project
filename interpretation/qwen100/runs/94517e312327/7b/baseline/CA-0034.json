@@ -1,0 +1,41 @@
+{
+  "work": "CA-0034",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "b7ff29355e1eebc97db80b8607785fa494190af3bfd389ae1f239820b9f58849",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "This image depicts a group of four individuals seated on stools, with their backs exposed. One person is applying white tape to the back of a woman, while others are observing. The scene suggests a performance or an artistic intervention, possibly related to body art or social commentary. The focus on the backs and the act of applying tape could symbolize vulnerability, control, or a form of body modification. The presence of multiple observers might indicate a public or shared experience, possibly exploring themes of consent, power dynamics, or societal norms.",
+    "I": 3,
+    "B": 4,
+    "M": 2,
+    "P": 3,
+    "C": 1,
+    "G": 0,
+    "V": 2,
+    "A": 1,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 1,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:05:36.570084Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"This image depicts a group of four individuals seated on stools, with their backs exposed. One person is applying white tape to the back of a woman, while others are observing. The scene suggests a performance or an artistic intervention, possibly related to body art or social commentary. The focus on the backs and the act of applying tape could symbolize vulnerability, control, or a form of body modification. The presence of multiple observers might indicate a public or shared experience, possibly exploring themes of consent, power dynamics, or societal norms.\",\n\n\"I\": 3, \"B\": 4, \"M\": 2, \"P\": 3, \"C\": 1, \"G\": 0, \"V\": 2, \"A\": 1, \"T\": 0, \"E\": 0, \"O\": 4, \"N\": 1, \"F\": 3, \"S\": 2\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4116342500,
+    "load_duration": 2536875,
+    "prompt_eval_count": 2009,
+    "prompt_eval_duration": 68595000,
+    "eval_count": 198,
+    "eval_duration": 3997348000
+  },
+  "format_retry": 0
+}

@@ -1,0 +1,267 @@
+﻿id,work,title,kind,question,reference,baseline,baseline_em,baseline_f1,rag,rag_em,rag_f1
+8859-contextual_qa-0,8859,Comtesse de la Châtre,contextual_qa,who is the author of this painting?,Élisabeth Vigée Le Brun,Jean-Baptiste Greuze,0,0.0,Élisabeth Louise Vigée Le Brun,0,0.8888888888888888
+8859-contextual_qa-1,8859,Comtesse de la Châtre,contextual_qa,when this painting was depicted?,1789,1790,0,0.0,1789,1,1.0
+8859-contextual_qa-2,8859,Comtesse de la Châtre,contextual_qa,where this painting is located?,Metropolitan Museum,Musée du Louvre,0,0.0,Metropolitan Museum of Art,0,0.6666666666666666
+8859-contextual_qa-3,8859,Comtesse de la Châtre,contextual_qa,who was  Élisabeth Vigée Le Brun?,French painter,Élisabeth Vigée Le Brun,0,0.0,Élisabeth Vigée Le Brun,0,0.0
+8859-visual_qa-0,8859,Comtesse de la Châtre,visual_qa,what is she wearing on her head?,hat,hat,1,1.0,hat,1,1.0
+8859-visual_qa-1,8859,Comtesse de la Châtre,visual_qa,what is she holding?,book,book,1,1.0,book,1,1.0
+8859-visual_qa-2,8859,Comtesse de la Châtre,visual_qa,what is the color of her dress?,white,white,1,1.0,white,1,1.0
+8859-visual_qa-3,8859,Comtesse de la Châtre,visual_qa,what is the color of her book?,red,red,1,1.0,red,1,1.0
+8859-visual_qa-4,8859,Comtesse de la Châtre,visual_qa,what is she doing?,reading,reading,1,1.0,reading,1,1.0
+6226-contextual_qa-0,6226,Charles I with M. de St Antoine,contextual_qa,who is the author of this painting?,van Dyck,Peter Paul Rubens,0,0.0,Anthony van Dyck,0,0.8
+6226-contextual_qa-1,6226,Charles I with M. de St Antoine,contextual_qa,when this painting was depicted?,1633,1633,1,1.0,1636,0,0.0
+6226-contextual_qa-2,6226,Charles I with M. de St Antoine,contextual_qa,who is the man painted in this equestrian portrait?,Charles I,Charles I,1,1.0,Charles I of England,0,0.6666666666666666
+6226-visual_qa-0,6226,Charles I with M. de St Antoine,visual_qa,what is the animal in the figure?,horse,horse,1,1.0,horse,1,1.0
+6226-visual_qa-1,6226,Charles I with M. de St Antoine,visual_qa,how many people are in the image?,two,2,0,0.0,2,0,0.0
+6226-visual_qa-2,6226,Charles I with M. de St Antoine,visual_qa,what is the man on the horse holding?,stick,a scepter,0,0.0,shield,0,0.0
+6226-visual_qa-3,6226,Charles I with M. de St Antoine,visual_qa,what is the color of the horse?,white,White,1,1.0,white,1,1.0
+6226-visual_qa-4,6226,Charles I with M. de St Antoine,visual_qa,what is the dress color of the man standing on the ground?,red,red,1,1.0,red,1,1.0
+12728-contextual_qa-0,12728,Bathers at Asnières,contextual_qa,who is the author of this painting?,Georges Pierre Seurat,Seurat,0,0.5,Georges Seurat,0,0.8
+12728-contextual_qa-1,12728,Bathers at Asnières,contextual_qa,when this painting was depicted?,1884,1884,1,1.0,1884,1,1.0
+12728-contextual_qa-2,12728,Bathers at Asnières,contextual_qa,how old was Seurat when he completed this painting?,twenty-four,30,0,0.0,1884,0,0.0
+12728-contextual_qa-3,12728,Bathers at Asnières,contextual_qa,where is the painting located?,National Gallery,"Louvre Museum, Paris",0,0.0,National Gallery,1,1.0
+12728-contextual_qa-4,12728,Bathers at Asnières,contextual_qa,how do the jury replies when he applied the painting?,rejected it,Unknown,0,0.0,unknown,0,0.0
+12728-visual_qa-0,12728,Bathers at Asnières,visual_qa,how many people are in the water?,two,3,0,0.0,3,0,0.0
+12728-visual_qa-1,12728,Bathers at Asnières,visual_qa,what is the animal on the ground?,dog,dog,1,1.0,dog,1,1.0
+12728-visual_qa-2,12728,Bathers at Asnières,visual_qa,are there any boats on the water?,yes,yes,1,1.0,yes,1,1.0
+12728-visual_qa-3,12728,Bathers at Asnières,visual_qa,is there a man lying down?,yes,yes,1,1.0,yes,1,1.0
+14152-contextual_qa-0,14152,August Blue,contextual_qa,who is the author of this painting?,Henry Scott Tuke,Auguste Renoir,0,0.0,Henry Scott Tuke,1,1.0
+14152-contextual_qa-1,14152,August Blue,contextual_qa,when this painting was depicted?,1894,unknown,0,0.0,1890s,0,0.0
+14152-contextual_qa-2,14152,August Blue,contextual_qa,what is the style of this painting?,impressionistic,Impressionism,0,0.0,Newlyn School,0,0.0
+14152-contextual_qa-3,14152,August Blue,contextual_qa,where was the painting exhibited?,Royal Academy,London,0,0.0,Tate,0,0.0
+14152-visual_qa-0,14152,August Blue,visual_qa,how many people are in the image?,four,4,0,0.0,4,0,0.0
+14152-visual_qa-1,14152,August Blue,visual_qa,where are the people on ?,boat,sea,0,0.0,boat,1,1.0
+14152-visual_qa-2,14152,August Blue,visual_qa,what is the color of the boat?,brown,gray,0,0.0,gray,0,0.0
+14152-visual_qa-3,14152,August Blue,visual_qa,are the boys without clothes?,yes,yes,1,1.0,yes,1,1.0
+13639-contextual_qa-0,13639,La Parisienne (Hidalgo painting),contextual_qa,who is the author of this painting?, Félix Resurrección Hidalgo,Renoir,0,0.0,Félix Resurrección Hidalgo,1,1.0
+13639-contextual_qa-1,13639,La Parisienne (Hidalgo painting),contextual_qa,when this painting was depicted?,1889,1884,0,0.0,1889,1,1.0
+13639-contextual_qa-2,13639,La Parisienne (Hidalgo painting),contextual_qa,what is he style of this painting?,impressionist,Impressionism,0,0.0,Impressionism,0,0.0
+13639-visual_qa-0,13639,La Parisienne (Hidalgo painting),visual_qa,what is the color of the woman's dress?,white,white,1,1.0,white,1,1.0
+13639-visual_qa-1,13639,La Parisienne (Hidalgo painting),visual_qa,what is she holding?,umbrella,umbrella,1,1.0,umbrella,1,1.0
+13639-visual_qa-2,13639,La Parisienne (Hidalgo painting),visual_qa,what is the color of the umbrella?,red,red,1,1.0,red,1,1.0
+13639-visual_qa-3,13639,La Parisienne (Hidalgo painting),visual_qa,what is she wearing in her head?,hat,hat,1,1.0,hat,1,1.0
+13639-visual_qa-4,13639,La Parisienne (Hidalgo painting),visual_qa,what is the color of the hat,black,black,1,1.0,black,1,1.0
+12855-contextual_qa-0,12855,Around the Piano,contextual_qa,who is the author of this painting?,Henri Fantin-Latour,Ferdinand Hodler,0,0.0,Henri Fantin-Latour,1,1.0
+12855-contextual_qa-1,12855,Around the Piano,contextual_qa,when this painting was depicted?,1885,unknown,0,0.0,1885,1,1.0
+12855-contextual_qa-2,12855,Around the Piano,contextual_qa,who bought this painting?,Adolphe Jullien,unknown,0,0.0,Musée d'Orsay,0,0.0
+12855-contextual_qa-3,12855,Around the Piano,contextual_qa,who is playing the piano in this painting?,Emmanuel Chabrier,unknown,0,0.0,Emmanuel Chabrier,1,1.0
+12855-contextual_qa-4,12855,Around the Piano,contextual_qa,where is the painting currently kept?,Musée d'Orsay,Musée d'Orsay,1,1.0,Musée d'Orsay,1,1.0
+12855-visual_qa-0,12855,Around the Piano,visual_qa,what is the sitting man playing?,piano,piano,1,1.0,piano,1,1.0
+12855-visual_qa-1,12855,Around the Piano,visual_qa,what is the dress color of the sitting man?,brown,brown,1,1.0,brown,1,1.0
+12855-visual_qa-2,12855,Around the Piano,visual_qa,how many people are sitting?,two,2,0,0.0,2,0,0.0
+12855-visual_qa-3,12855,Around the Piano,visual_qa,is there a man wearing a hat?,yes,yes,1,1.0,yes,1,1.0
+12855-visual_qa-4,12855,Around the Piano,visual_qa,what is the sitting man doing?,playing,playing piano,0,0.6666666666666666,playing piano,0,0.6666666666666666
+14154-contextual_qa-0,14154,Dogs Playing Poker,contextual_qa,who is the author of this painting?,Cassius Marcellus Coolidge,John W. Golden,0,0.0,Cassius Marcellus Coolidge,1,1.0
+14154-contextual_qa-1,14154,Dogs Playing Poker,contextual_qa,when this painting was depicted?,1894,unknown,0,0.0,1903,0,0.0
+14154-contextual_qa-2,14154,Dogs Playing Poker,contextual_qa,who commissioned this painting?,Brown & Bigelow,unknown,0,0.0,Cassius Marcellus Coolidge,0,0.0
+14154-contextual_qa-3,14154,Dogs Playing Poker,contextual_qa,why was this painting commissioned?,to advertise cigars,Dogs Playing Poker,0,0.0,Cassius Marcellus Coolidge,0,0.0
+14154-visual_qa-0,14154,Dogs Playing Poker,visual_qa,who is sitting on the chairs?,dogs,Dogs,1,1.0,Dogs,1,1.0
+14154-visual_qa-1,14154,Dogs Playing Poker,visual_qa,what the dogs are doing?,playing,playing poker,0,0.6666666666666666,playing poker,0,0.6666666666666666
+14154-visual_qa-2,14154,Dogs Playing Poker,visual_qa,what is the color of the table?,green,green,1,1.0,green,1,1.0
+14154-visual_qa-3,14154,Dogs Playing Poker,visual_qa,what is hanging on the wall?,painting,sailboat,0,0.0,sailboat,0,0.0
+14154-visual_qa-4,14154,Dogs Playing Poker,visual_qa,are there any people ?,no,unknown,0,0.0,unknown,0,0.0
+9449-contextual_qa-0,9449,"Portrait of Caroline Murat, Queen of Naples",contextual_qa,who is the author of this painting?,Neoclassical artist Jean-Auguste-Dominique Ingres,Giovanni Boldini,0,0.0,Jean-Auguste-Dominique Ingres,0,0.8
+9449-contextual_qa-1,9449,"Portrait of Caroline Murat, Queen of Naples",contextual_qa,when this painting was depicted?,1814,1815,0,0.0,1814,1,1.0
+9449-contextual_qa-2,9449,"Portrait of Caroline Murat, Queen of Naples",contextual_qa,who was Caroline Murat?,sister of Napoleon,Queen of Naples,0,0.3333333333333333,Caroline Bonaparte,0,0.0
+9449-contextual_qa-3,9449,"Portrait of Caroline Murat, Queen of Naples",contextual_qa,when the painting was rediscovered?,1987,1930,0,0.0,1814,0,0.0
+9449-contextual_qa-4,9449,"Portrait of Caroline Murat, Queen of Naples",contextual_qa,where is the painting now?,in a private collection in New York,Musée du Louvre,0,0.0,Musée du Louvre,0,0.0
+9449-visual_qa-0,9449,"Portrait of Caroline Murat, Queen of Naples",visual_qa,what is the color of her dress?,black,black,1,1.0,black,1,1.0
+9449-visual_qa-1,9449,"Portrait of Caroline Murat, Queen of Naples",visual_qa,what is the color of the table cloth?,green,green,1,1.0,black,0,0.0
+9449-visual_qa-2,9449,"Portrait of Caroline Murat, Queen of Naples",visual_qa,what is she wearing on her head?,hat,hat,1,1.0,hat,1,1.0
+10778-contextual_qa-0,10778,Olympia (Manet),contextual_qa,who is the author of this painting?,Edouard Monet,Edouard Manet,0,0.5,Édouard Manet,0,0.5
+10778-contextual_qa-1,10778,Olympia (Manet),contextual_qa,when this painting was depicted?,1863,1863,1,1.0,1863,1,1.0
+10778-contextual_qa-2,10778,Olympia (Manet),contextual_qa,where is the painting on display?, Musée d'Orsay,Louvre Museum,0,0.0,Musée d'Orsay,1,1.0
+10778-contextual_qa-3,10778,Olympia (Manet),contextual_qa,how the model in the picture was identified as?,a prostitute,Olympia,0,0.0,Victorine Meurent,0,0.0
+10778-visual_qa-0,10778,Olympia (Manet),visual_qa,what is the skin color of the woman in the background?,brown,black,0,0.0,black,0,0.0
+10778-visual_qa-1,10778,Olympia (Manet),visual_qa,what is the woman in the background holding?,flowers,embroidered cloth,0,0.0,embroidered cloth,0,0.0
+10778-visual_qa-2,10778,Olympia (Manet),visual_qa,is the woman in the foreground wearing clothes?,no,no,1,1.0,no,1,1.0
+10778-visual_qa-3,10778,Olympia (Manet),visual_qa,what the woman in the foreground is wearing on her feet?,sandals,slippers,0,0.0,slippers,0,0.0
+10778-visual_qa-4,10778,Olympia (Manet),visual_qa,what is the color of the bed?,white,white,1,1.0,white,1,1.0
+10383-contextual_qa-0,10383,The Return of the Dove to the Ark,contextual_qa,who is the author of this painting?,Millais,John Everett Millais,0,0.5,John Everett Millais,0,0.5
+10383-contextual_qa-1,10383,The Return of the Dove to the Ark,contextual_qa,when this painting was depicted?,1851,unknown,0,0.0,1851,1,1.0
+10383-contextual_qa-2,10383,The Return of the Dove to the Ark,contextual_qa,what the painting portrays?,a scene from the Bible,The Return of the Dove to the Ark,0,0.0,The Return of the Dove to the Ark,0,0.0
+10383-contextual_qa-3,10383,The Return of the Dove to the Ark,contextual_qa,what is the figure Millais wants to include originally in the painting ?,Noah,Dove,0,0.0,Noah's Ark,0,0.5
+10383-visual_qa-0,10383,The Return of the Dove to the Ark,visual_qa,what is the color of the dress of the girl on the left?,green,green,1,1.0,green,1,1.0
+10383-visual_qa-1,10383,The Return of the Dove to the Ark,visual_qa,what is the girl on the left holding?,pigeon,Dove,0,0.0,dove,0,0.0
+10383-visual_qa-2,10383,The Return of the Dove to the Ark,visual_qa,what is the girls on the right kissing,pigeon,Dove,0,0.0,dove,0,0.0
+10383-visual_qa-3,10383,The Return of the Dove to the Ark,visual_qa,how many people are in the figure?,two,2,0,0.0,2,0,0.0
+10383-visual_qa-4,10383,The Return of the Dove to the Ark,visual_qa,what is the color of the dress of the woman on the right?,white,white,1,1.0,white,1,1.0
+7569-contextual_qa-0,7569,Mistress and Maid,contextual_qa,who is the author of this painting?,Johannes Vermeer,Jan Vermeer,0,0.5,Johannes Vermeer,1,1.0
+7569-contextual_qa-1,7569,Mistress and Maid,contextual_qa,when this painting was depicted?,1660,unknown,0,0.0,1666,0,0.0
+7569-contextual_qa-2,7569,Mistress and Maid,contextual_qa,where is the painting now?,Frick Collection,"Museum of Fine Arts, Boston",0,0.0,The Frick Collection,1,1.0
+7569-contextual_qa-3,7569,Mistress and Maid,contextual_qa,hown is this work also known as?,Jan,Mistress and Maid,0,0.0,Mistress and Maid,0,0.0
+7569-contextual_qa-4,7569,Mistress and Maid,contextual_qa,what Vermeer was known for?,his domestic scenes,Mistress and Maid,0,0.0,Dutch Golden Age painting,0,0.0
+7569-visual_qa-0,7569,Mistress and Maid,visual_qa,what is the dress color of the woman on the right?,yellow,yellow,1,1.0,yellow,1,1.0
+7569-visual_qa-1,7569,Mistress and Maid,visual_qa,what is the man on the right holding?,paper,paper,1,1.0,paper,1,1.0
+7569-visual_qa-2,7569,Mistress and Maid,visual_qa,how many people are in the figure?,two,2,0,0.0,2,0,0.0
+7569-visual_qa-3,7569,Mistress and Maid,visual_qa,what the girl on the left is wearing on her neck?,necklace,collar,0,0.0,collar,0,0.0
+7569-visual_qa-4,7569,Mistress and Maid,visual_qa,what is the color of the table cloth?,blue,blue,1,1.0,blue,1,1.0
+13628-contextual_qa-0,13628,Inger on the Beach,contextual_qa,who is the author of this painting?,Edvard Munch,Edvard Munch,1,1.0,Edvard Munch,1,1.0
+13628-contextual_qa-1,13628,Inger on the Beach,contextual_qa,when this painting was depicted?,1889,1884,0,0.0,1889,1,1.0
+13628-contextual_qa-2,13628,Inger on the Beach,contextual_qa,who is the protrayed in this painting?, Munch's youngest sister Inger,Inger Nordbo,0,0.2857142857142857,Inger Munch,0,0.5714285714285714
+13628-contextual_qa-3,13628,Inger on the Beach,contextual_qa,where thisn painting was created?,at Åsgårdstrand,Sweden,0,0.0,Rasmus Meyer,0,0.0
+13628-visual_qa-0,13628,Inger on the Beach,visual_qa,what is the color of her dress?,white,white,1,1.0,white,1,1.0
+13628-visual_qa-1,13628,Inger on the Beach,visual_qa,what is she holding?,hat,a shell,0,0.0,hat,1,1.0
+13628-visual_qa-2,13628,Inger on the Beach,visual_qa,where is she standing?,rocks,unknown,0,0.0,unknown,0,0.0
+13628-visual_qa-3,13628,Inger on the Beach,visual_qa,what is the color of the hat?,yellow,Yellow,1,1.0,brown,0,0.0
+17490-contextual_qa-0,17490,The Singing Butler,contextual_qa,who is the author of this painting?,Jack Vettriano,John LaFarge,0,0.0,Jack Vettriano,1,1.0
+17490-contextual_qa-1,17490,The Singing Butler,contextual_qa,when this painting was depicted?,1992,unknown,0,0.0,1992,1,1.0
+17490-contextual_qa-2,17490,The Singing Butler,contextual_qa,how Vettriano has described the painting as?,"an ""uplifting fantasy""",The Singing Butler,0,0.0,The Singing Butler,0,0.0
+17490-contextual_qa-3,17490,The Singing Butler,contextual_qa,what The Singing Butler has been criticised for?,"its uneven finishing, inconsistent lighting and treatment of wind, and for the odd position of the dancers",sexism,0,0.0,The Singing Butler has been criticised for its depiction of a penguin in a suit.,0,0.2222222222222222
+17490-visual_qa-0,17490,The Singing Butler,visual_qa,how many umbrellas are in the image?,two,3,0,0.0,3,0,0.0
+17490-visual_qa-1,17490,The Singing Butler,visual_qa,who are the people in the center doing?,dancing,dancing,1,1.0,dancing,1,1.0
+17490-visual_qa-2,17490,The Singing Butler,visual_qa,what is the dress color of the woman in the center?,red,red,1,1.0,red,1,1.0
+4737-contextual_qa-0,4737,Vertumnus (painting),contextual_qa,who is the author of this painting?,Giuseppe Arcimboldo,Jan van Huysum,0,0.0,Giuseppe Arcimboldo,1,1.0
+4737-contextual_qa-1,4737,Vertumnus (painting),contextual_qa,when this painting was depicted?,1590,1550,0,0.0,1591,0,0.0
+4737-contextual_qa-2,4737,Vertumnus (painting),contextual_qa,who is portrayed in this painting?,the Holy Roman Emperor Rudolf II,Vertumnus,0,0.0,Emperor Rudolf II,0,0.75
+4737-contextual_qa-3,4737,Vertumnus (painting),contextual_qa,how the Emperor Rudolf II is re-imagined as?,Vertumnus,Vertumnus,1,1.0,fruit,0,0.0
+4737-contextual_qa-4,4737,Vertumnus (painting),contextual_qa,where this painting is ?,at Skokloster Castle in Sweden,unknown,0,0.0,Skokloster Castle,0,0.5714285714285714
+4737-visual_qa-0,4737,Vertumnus (painting),visual_qa,what is his face is made of?,fruit,Fruit and vegetables,0,0.5,fruit,1,1.0
+4737-visual_qa-1,4737,Vertumnus (painting),visual_qa,what is his nose made of?,pear,corn,0,0.0,corn,0,0.0
+4737-visual_qa-2,4737,Vertumnus (painting),visual_qa,are there any flowers ?,yes,yes,1,1.0,yes,1,1.0
+4737-visual_qa-3,4737,Vertumnus (painting),visual_qa,are there any grapes in the picture?,yes,yes,1,1.0,yes,1,1.0
+11065-contextual_qa-0,11065,Medea (Sandys painting),contextual_qa,who is the author of this painting?,Frederick Sandys,John Collier,0,0.0,Frederick Sandys,1,1.0
+11065-contextual_qa-1,11065,Medea (Sandys painting),contextual_qa,when this painting was depicted?,1868,1879,0,0.0,1868,1,1.0
+11065-contextual_qa-2,11065,Medea (Sandys painting),contextual_qa,where this painting was submitted to?,the Royal Academy of Arts,Venice,0,0.0,Birmingham Museum and Art Gallery,0,0.0
+11065-contextual_qa-3,11065,Medea (Sandys painting),contextual_qa,who is Medea modelled on?,Keomi Gray,Dolores del Río,0,0.0,Frederick Sandys,0,0.0
+11065-contextual_qa-4,11065,Medea (Sandys painting),contextual_qa,why the painting was rejected?,for internal politics and jealousies rather than artistic reasons,rejected,0,0.0,Anura,0,0.0
+11065-visual_qa-0,11065,Medea (Sandys painting),visual_qa,what is she wearing on her neck?,necklace,necklace,1,1.0,necklace,1,1.0
+11065-visual_qa-1,11065,Medea (Sandys painting),visual_qa,what is the color of the necklace?,red,Red,1,1.0,red,1,1.0
+11065-visual_qa-2,11065,Medea (Sandys painting),visual_qa,what is she holding?,glass,bowl,0,0.0,bowl,0,0.0
+11065-visual_qa-3,11065,Medea (Sandys painting),visual_qa,what animal is on the table?,frog,Toad,0,0.0,Anura,0,0.0
+11065-visual_qa-4,11065,Medea (Sandys painting),visual_qa,what is on the left in the background?,trees,ship,0,0.0,Anura,0,0.0
+14057-contextual_qa-0,14057,Le Lit (Toulouse-Lautrec),contextual_qa,who is the author of this painting?,Toulouse-Lautrec,Berthe Morisot,0,0.0,Henri de Toulouse-Lautrec,0,0.6666666666666666
+14057-contextual_qa-1,14057,Le Lit (Toulouse-Lautrec),contextual_qa,when this painting was depicted?,1892,unknown,0,0.0,1890s,0,0.0
+14057-contextual_qa-2,14057,Le Lit (Toulouse-Lautrec),contextual_qa,what Toulouse-Lautrec became fascinated by?,the nightlife in Paris,sleeping women,0,0.0,Lesbianism,0,0.0
+14057-contextual_qa-3,14057,Le Lit (Toulouse-Lautrec),contextual_qa,what Toulouse-Lautrec spent time for?,painting everyday scenes,Le Lit,0,0.0,Lesbianism,0,0.0
+14057-contextual_qa-4,14057,Le Lit (Toulouse-Lautrec),contextual_qa,what the painting is often interpreted depicting as?,a lesbian liaison,Sleeping,0,0.0,lesbianism,0,0.0
+14057-visual_qa-0,14057,Le Lit (Toulouse-Lautrec),visual_qa,where they are lying?,bed,bed,1,1.0,bed,1,1.0
+14057-visual_qa-1,14057,Le Lit (Toulouse-Lautrec),visual_qa,how many people are in the image?,teo,2,0,0.0,2,0,0.0
+17261-contextual_qa-0,17261,The Son of Man,contextual_qa,who is the author of this painting?,René Magritte,Salvador Dalí,0,0.0,René Magritte,1,1.0
+17261-contextual_qa-1,17261,The Son of Man,contextual_qa,when this painting was depicted?,1964,1923,0,0.0,1964,1,1.0
+17261-contextual_qa-2,17261,The Son of Man,contextual_qa,what Magritte painted this painting as?,a self-portrait,The Son of Man,0,0.0,The Son of Man,0,0.0
+17261-visual_qa-0,17261,The Son of Man,visual_qa,is the man wearing a tie?,yes,yes,1,1.0,yes,1,1.0
+17261-visual_qa-1,17261,The Son of Man,visual_qa,what is the color of the tie?,red,red,1,1.0,red,1,1.0
+17261-visual_qa-2,17261,The Son of Man,visual_qa,what has the man in front of his head?,apple,apple,1,1.0,apple,1,1.0
+17261-visual_qa-3,17261,The Son of Man,visual_qa,what is the color of the apple?,green,green,1,1.0,green,1,1.0
+17261-visual_qa-4,17261,The Son of Man,visual_qa,what is the man wearing on the head?,hat,hat,1,1.0,bowler hat,0,0.6666666666666666
+3764-contextual_qa-0,3764,Venus of Urbino,contextual_qa,who is the author of this painting?,Titian,Raphael,0,0.0,Titian,1,1.0
+3764-contextual_qa-1,3764,Venus of Urbino,contextual_qa,when this painting was depicted?,1538,1538,1,1.0,1538,1,1.0
+3764-contextual_qa-2,3764,Venus of Urbino,contextual_qa,where is the painting now?,in the Galleria degli Uffizi,"Uffizi Gallery, Florence",0,0.2857142857142857,Uffizi Gallery,0,0.3333333333333333
+3764-contextual_qa-3,3764,Venus of Urbino,contextual_qa,what os unusual and unique in Titian?,The detailed depiction of the interior setting,"Titian's ""Venus of Urbino"" is unique for its use of chiaroscuro, which creates a dramatic contrast between light and dark areas, and its depiction of the nude female form in a realistic and sensuous manner.",0,0.10526315789473684,Titian,0,0.0
+3764-contextual_qa-4,3764,Venus of Urbino,contextual_qa,what the figure's pose is based on?,Dresden Venus,Venus of Urbino,0,0.4,Titian,0,0.0
+3764-visual_qa-0,3764,Venus of Urbino,visual_qa,what is the animal on the bed ?,dog,dog,1,1.0,dog,1,1.0
+3764-visual_qa-1,3764,Venus of Urbino,visual_qa,is the woman in the foreground wearing clothes?,no,no,1,1.0,no,1,1.0
+3764-visual_qa-2,3764,Venus of Urbino,visual_qa,what is the woman in the foreground holding?,flowers,flowers,1,1.0,bouquet,0,0.0
+3764-visual_qa-3,3764,Venus of Urbino,visual_qa,is the woman laying on the bed?,yes,yes,1,1.0,yes,1,1.0
+3764-visual_qa-4,3764,Venus of Urbino,visual_qa,how many people are in the image?,three,2,0,0.0,2,0,0.0
+9621-contextual_qa-0,9621,Still Life - Balsam Apples and Vegetables,contextual_qa,who is the author of this painting?,James Peale,Jan van Huysum,0,0.0,James Peale,1,1.0
+9621-contextual_qa-1,9621,Still Life - Balsam Apples and Vegetables,contextual_qa,when this painting was depicted?,1820,unknown,0,0.0,1810s (qualified date),0,0.0
+9621-contextual_qa-2,9621,Still Life - Balsam Apples and Vegetables,contextual_qa,where this work is currently displayed?,Metropolitan Museum of Art,"Museum of Fine Arts, Boston",0,0.4444444444444444,Metropolitan Museum of Art,1,1.0
+9621-contextual_qa-3,9621,Still Life - Balsam Apples and Vegetables,contextual_qa,what the painting was created to allow for?,an accurate representation of a physical object,still life,0,0.0,still life,0,0.0
+9621-contextual_qa-4,9621,Still Life - Balsam Apples and Vegetables,contextual_qa,what school is similar to this painting,Spanish,Baroque,0,0.0,American School,0,0.0
+9621-visual_qa-0,9621,Still Life - Balsam Apples and Vegetables,visual_qa,how many tomatoes are in the image?,two,3,0,0.0,3,0,0.0
+9621-visual_qa-1,9621,Still Life - Balsam Apples and Vegetables,visual_qa,what is the color of the tomatoes?,red ,red,1,1.0,red,1,1.0
+9621-visual_qa-2,9621,Still Life - Balsam Apples and Vegetables,visual_qa,is there a cabbage?,yes,yes,1,1.0,yes,1,1.0
+9621-visual_qa-3,9621,Still Life - Balsam Apples and Vegetables,visual_qa,are there any chili peppers?,yes,unknown,0,0.0,unknown,0,0.0
+11466-contextual_qa-0,11466,Boating (Édouard Manet),contextual_qa,who is the author of this painting?,Édouard Manet,Edouard Manet,1,1.0,Édouard Manet,1,1.0
+11466-contextual_qa-1,11466,Boating (Édouard Manet),contextual_qa,when this painting was depicted?,1876,1884,0,0.0,1874,0,0.0
+11466-contextual_qa-2,11466,Boating (Édouard Manet),contextual_qa,why Manet uses a delicate touch ?,to exploit the broad planes of color and strong diagonals of Japanese prints,Boating,0,0.0,realism,0,0.0
+11466-contextual_qa-3,11466,Boating (Édouard Manet),contextual_qa,what is the collection this painting is in?,collection of the Metropolitan Museum of Art,The Metropolitan Museum of Art,0,0.8,Metropolitan Museum of Art,0,0.8
+11466-visual_qa-0,11466,Boating (Édouard Manet),visual_qa,where they are sitting?,boat,boat,1,1.0,Seine,0,0.0
+11466-visual_qa-1,11466,Boating (Édouard Manet),visual_qa,how many people are on the boat?,two,2,0,0.0,2,0,0.0
+11466-visual_qa-2,11466,Boating (Édouard Manet),visual_qa,what is the dress color of the man?,white,white,1,1.0,white,1,1.0
+11466-visual_qa-3,11466,Boating (Édouard Manet),visual_qa,what is in the background?,sea,water,0,0.0,Seine,0,0.0
+11466-visual_qa-4,11466,Boating (Édouard Manet),visual_qa,what is the color of the boat?,brown,brown,1,1.0,brown,1,1.0
+14247-contextual_qa-0,14247,The Bayswater Omnibus,contextual_qa,who is the author of this painting?,George William Joy,John Everett Millais,0,0.0,George W. Joy,0,0.6666666666666666
+14247-contextual_qa-1,14247,The Bayswater Omnibus,contextual_qa,when this painting was depicted?,1895,unknown,0,0.0,1895,1,1.0
+14247-contextual_qa-2,14247,The Bayswater Omnibus,contextual_qa,what Joy done when he was warking on this painting?,borrowed a bus from the company,John Everett Millais,0,0.0,George W. Joy,0,0.0
+14247-contextual_qa-3,14247,The Bayswater Omnibus,contextual_qa,what was the early omnibus?," a horse-drawn carriage drawn along a set route, picking up and dropping off passengers as it went",The Bayswater Omnibus,0,0.0,The Bayswater Omnibus,0,0.0
+14247-contextual_qa-4,14247,The Bayswater Omnibus,contextual_qa,who mainly used this form of transport?,the middle classes,people,0,0.0,unknown,0,0.0
+14247-visual_qa-0,14247,The Bayswater Omnibus,visual_qa,what is the man reading?,newspaper,map,0,0.0,map,0,0.0
+14247-visual_qa-1,14247,The Bayswater Omnibus,visual_qa,what is the color of the man's umbrella?,black,unknown,0,0.0,unknown,0,0.0
+14247-visual_qa-2,14247,The Bayswater Omnibus,visual_qa,what is the man wearing at his neck?,bow tie,bow tie,1,1.0,bow tie,1,1.0
+14247-visual_qa-3,14247,The Bayswater Omnibus,visual_qa,what is the color of the woman's umbrella?,orange,orange,1,1.0,unknown,0,0.0
+14247-visual_qa-4,14247,The Bayswater Omnibus,visual_qa,is there a bag?,yes,unknown,0,0.0,unknown,0,0.0
+7748-contextual_qa-0,7748,A Woman Peeling Apples,contextual_qa,who is the author of this painting?,Pieter de Hooch,Jan Vermeer,0,0.0,Pieter de Hooch,1,1.0
+7748-contextual_qa-1,7748,A Woman Peeling Apples,contextual_qa,when this painting was depicted?,1663,unknown,0,0.0,1663,1,1.0
+7748-contextual_qa-2,7748,A Woman Peeling Apples,contextual_qa,who historians attribute this painting to?,Johannes Vermeer,Jan Steen,0,0.0,Pieter de Hooch,0,0.0
+7748-contextual_qa-3,7748,A Woman Peeling Apples,contextual_qa,where is the painting now?,in the Wallace collection,"Rijksmuseum, Amsterdam",0,0.0,Wallace Collection,0,0.8
+7748-visual_qa-0,7748,A Woman Peeling Apples,visual_qa,what is behind the child?,fireplace,fireplace,1,1.0,fireplace,1,1.0
+7748-visual_qa-1,7748,A Woman Peeling Apples,visual_qa,is the fireplace lighting?,yes,yes,1,1.0,yes,1,1.0
+7748-visual_qa-2,7748,A Woman Peeling Apples,visual_qa,what is inside the basket?,apples,apples,1,1.0,apples,1,1.0
+7748-visual_qa-3,7748,A Woman Peeling Apples,visual_qa,is the woman sitting?,yes,yes,1,1.0,yes,1,1.0
+7748-visual_qa-4,7748,A Woman Peeling Apples,visual_qa,what is in the top left of the image?,window,fireplace,0,0.0,fireplace,0,0.0
+10963-contextual_qa-0,10963,In a Roman Osteria,contextual_qa,who is the author of this painting?,Carl Bloch,Giovanni Segantini,0,0.0,Carl Bloch,1,1.0
+10963-contextual_qa-1,10963,In a Roman Osteria,contextual_qa,when this painting was depicted?,1866,1870,0,0.0,1866,1,1.0
+10963-contextual_qa-2,10963,In a Roman Osteria,contextual_qa,who commissioned ths painting?, the merchant Moritz G. Melchior,unknown,0,0.0,Moritz G. Melchior,0,0.8571428571428571
+10963-contextual_qa-3,10963,In a Roman Osteria,contextual_qa,who acquired the painting?,the National Gallery of Denmark,unknown,0,0.0,National Gallery of Denmark,1,1.0
+10963-contextual_qa-4,10963,In a Roman Osteria,contextual_qa,where is Moritz G. Melchior?,in the background of the painting,unknown,0,0.0,Carl Bloch,0,0.0
+10963-visual_qa-0,10963,In a Roman Osteria,visual_qa,what is the animal near the woman?,cat,cat,1,1.0,cat,1,1.0
+10963-visual_qa-1,10963,In a Roman Osteria,visual_qa,what are they drinking?,wine,wine,1,1.0,red wine,0,0.6666666666666666
+10963-visual_qa-2,10963,In a Roman Osteria,visual_qa,what is hanging on the wall?,hat,hat,1,1.0,cat,0,0.0
+10963-visual_qa-3,10963,In a Roman Osteria,visual_qa,what is the color of the man belt?,red,red,1,1.0,red,1,1.0
+10963-visual_qa-4,10963,In a Roman Osteria,visual_qa,are the men in the background elegant?,yes,unknown,0,0.0,unknown,0,0.0
+16497-contextual_qa-0,16497,The Persistence of Memory,contextual_qa,who is the author of this painting?,Salvador Dalí,Salvador Dalí,1,1.0,Salvador Dalí,1,1.0
+16497-contextual_qa-1,16497,The Persistence of Memory,contextual_qa,when this painting was depicted?,1931,1931,1,1.0,1931,1,1.0
+16497-contextual_qa-2,16497,The Persistence of Memory,contextual_qa,what this painting epitomizes?,Dalí's theory of softness and hardness,The Persistence of Memory epitomizes the surreal and dreamlike qualities of the Surrealist movement.,0,0.2222222222222222,Surrealism,0,0.0
+16497-contextual_qa-3,16497,The Persistence of Memory,contextual_qa,what are the soft watches?,an unconscious symbol of the relativity of space and time,The Persistence of Memory,0,0.18181818181818182,ant,0,0.0
+16497-contextual_qa-4,16497,The Persistence of Memory,contextual_qa,In which collection is this painting located?,at Museum of Modern Art (MoMA),Museum of Modern Art,0,0.8,Museum of Modern Art,0,0.8
+16497-visual_qa-0,16497,The Persistence of Memory,visual_qa,how many clocks are in the figure?,four,2,0,0.0,2,0,0.0
+16497-visual_qa-1,16497,The Persistence of Memory,visual_qa,is there a tree?,yes,yes,1,1.0,yes,1,1.0
+16497-visual_qa-2,16497,The Persistence of Memory,visual_qa,what is the color of the sand,brown,yellow,0,0.0,yellow,0,0.0
+16497-visual_qa-3,16497,The Persistence of Memory,visual_qa,are we at the beach?,yes,unknown,0,0.0,no,0,0.0
+16497-visual_qa-4,16497,The Persistence of Memory,visual_qa,what is in the background on the left?,mountain,sea,0,0.0,cliff,0,0.0
+7567-contextual_qa-0,7567,Man Writing a Letter,contextual_qa,who is the author of this painting?,Gabriël Metsu,Jan Lievens,0,0.0,Gabriel Metsu,1,1.0
+7567-contextual_qa-1,7567,Man Writing a Letter,contextual_qa,when this painting was depicted?,1660,unknown,0,0.0,1665,0,0.0
+7567-contextual_qa-2,7567,Man Writing a Letter,contextual_qa,what collection this painting ca be seen in?,National Gallery of Ireland,Rijksmuseum,0,0.0,National Gallery of Ireland,1,1.0
+7567-contextual_qa-3,7567,Man Writing a Letter,contextual_qa,what this painting is assumed to be pair with?,Woman Reading a Letter,The Artist's Wife Writing a Letter,0,0.25,The Hague,0,0.0
+3795-contextual_qa-0,3795,Portrait of Bia de' Medici,contextual_qa,who is the author of this painting?,Agnolo Bronzino,Giovanni Cariani,0,0.0,Bronzino,0,0.6666666666666666
+3795-contextual_qa-1,3795,Portrait of Bia de' Medici,contextual_qa,when this painting was depicted?,1542,1550,0,0.0,1540s,0,0.0
+3795-contextual_qa-2,3795,Portrait of Bia de' Medici,contextual_qa,who other author portrays Bia de' Medici?,Pontormo,Raffaellino del Garbo,0,0.0,Bronzino,0,0.0
+3795-contextual_qa-3,3795,Portrait of Bia de' Medici,contextual_qa,who is portrayed in this painting?,Bia de' Medici,Bia de' Medici,1,1.0,Bia de' Medici,1,1.0
+3795-contextual_qa-4,3795,Portrait of Bia de' Medici,contextual_qa,where is this painting now?,in the Uffizi in Florence,National Gallery of Art,0,0.0,Uffizi Gallery,0,0.3333333333333333
+3795-visual_qa-0,3795,Portrait of Bia de' Medici,visual_qa,is she young?,yes,yes,1,1.0,yes,1,1.0
+3795-visual_qa-1,3795,Portrait of Bia de' Medici,visual_qa,what is she wearing around her neck?,necklace,pearl necklace,0,0.6666666666666666,pearl necklace,0,0.6666666666666666
+3795-visual_qa-2,3795,Portrait of Bia de' Medici,visual_qa,is she sitting?,yes,yes,1,1.0,yes,1,1.0
+3795-visual_qa-3,3795,Portrait of Bia de' Medici,visual_qa,where is she sitting on?,chair,stool,0,0.0,stool,0,0.0
+3795-visual_qa-4,3795,Portrait of Bia de' Medici,visual_qa,what is the color of her hair?,blonde,Brown,0,0.0,brown,0,0.0
+15038-contextual_qa-0,15038,The Conversation (painting),contextual_qa,who is the author of this painting?,Henri Matisse,Henri Matisse,1,1.0,Henri Matisse,1,1.0
+15038-contextual_qa-1,15038,The Conversation (painting),contextual_qa,when this painting was depicted?,1909,unknown,0,0.0,1900s,0,0.0
+15038-contextual_qa-2,15038,The Conversation (painting),contextual_qa,who is depicted in this painting?,the artist and his wife,The Conversation,0,0.0,Amélie Parayre,0,0.0
+15038-contextual_qa-3,15038,The Conversation (painting),contextual_qa,what collection this painting is in?,collection of the Hermitage Museum,The Museum of Modern Art,0,0.5,Hermitage Museum,0,0.6666666666666666
+15038-contextual_qa-4,15038,The Conversation (painting),contextual_qa,who acquired this painting?, the Russian collector Sergei Shchukin,The Museum of Modern Art,0,0.0,Hermitage Museum,0,0.0
+15038-visual_qa-0,15038,The Conversation (painting),visual_qa,what is the color of the walls of the room?,blue,blue,1,1.0,blue,1,1.0
+15038-visual_qa-1,15038,The Conversation (painting),visual_qa,what is the fantasy of the man dress?,stripes,unknown,0,0.0,pyjamas,0,0.0
+15038-visual_qa-2,15038,The Conversation (painting),visual_qa,what is out of the window?,garden,Tree,0,0.0,tree,0,0.0
+15038-visual_qa-3,15038,The Conversation (painting),visual_qa,is the woman sitting?,yes,yes,1,1.0,yes,1,1.0
+15038-visual_qa-4,15038,The Conversation (painting),visual_qa,where is the woman sitting?,chair,chair,1,1.0,chair,1,1.0
+9694-contextual_qa-0,9694,The Artist in His Museum,contextual_qa,who is the author of this painting?,Charles Willson Peale,John Vanderlyn,0,0.0,Charles Willson Peale,1,1.0
+9694-contextual_qa-1,9694,The Artist in His Museum,contextual_qa,when this painting was depicted?,1822,unknown,0,0.0,1822,1,1.0
+9694-contextual_qa-2,9694,The Artist in His Museum,contextual_qa,what the behaviour of animals served as?,"a model for a moral, productive, and socially harmonious society",model,0,0.2222222222222222,study,0,0.0
+9694-contextual_qa-3,9694,The Artist in His Museum,contextual_qa,what was collected by Peale?,birds and other animals,birds,0,0.4,birds,0,0.4
+9694-contextual_qa-4,9694,The Artist in His Museum,contextual_qa,what collection this painting is in?,Pennsylvania Academy of the Fine Arts,The Metropolitan Museum of Art,0,0.2222222222222222,Pennsylvania Academy of the Fine Arts,1,1.0
+9694-visual_qa-0,9694,The Artist in His Museum,visual_qa,what is the color of the curtain?,red,red,1,1.0,red,1,1.0
+9694-visual_qa-1,9694,The Artist in His Museum,visual_qa,is the man bald?,yes,yes,1,1.0,yes,1,1.0
+9694-visual_qa-2,9694,The Artist in His Museum,visual_qa,what is near the man under the table?,bones,bone,0,0.0,painting,0,0.0
+9694-visual_qa-3,9694,The Artist in His Museum,visual_qa,what is on the table,palette,painting,0,0.0,paint,0,0.0
+9694-visual_qa-4,9694,The Artist in His Museum,visual_qa,what is the color of the table cloth?,green,green,1,1.0,green,1,1.0
+11038-contextual_qa-0,11038,Regatta at Sainte-Adresse (Monet),contextual_qa,who is the author of this painting?,Claude Monet,Claude Monet,1,1.0,Claude Monet,1,1.0
+11038-contextual_qa-1,11038,Regatta at Sainte-Adresse (Monet),contextual_qa,when this painting was depicted?,1867,1873,0,0.0,1867,1,1.0
+11038-contextual_qa-2,11038,Regatta at Sainte-Adresse (Monet),contextual_qa,who is the owner of this painitng?,the Metropolitan Museum of Art,Claude Monet,0,0.0,Claude Monet,0,0.0
+11038-contextual_qa-3,11038,Regatta at Sainte-Adresse (Monet),contextual_qa,what was the other painting conceived to make a pair with?,The Beach in Sainte-Adresse,Regatta at Sainte-Adresse,0,0.5,Regatta at Sainte-Adresse,0,0.5
+11038-contextual_qa-4,11038,Regatta at Sainte-Adresse (Monet),contextual_qa,who spent the summer of 1867 with  Monet?,his father and aunt Sophie Lecadre,Claude Monet,0,0.0,Claude Monet,0,0.0
+11038-visual_qa-0,11038,Regatta at Sainte-Adresse (Monet),visual_qa,are there any people in the water?,no,unknown,0,0.0,unknown,0,0.0
+11038-visual_qa-1,11038,Regatta at Sainte-Adresse (Monet),visual_qa,are we at the beach?,yes,yes,1,1.0,yes,1,1.0
+11038-visual_qa-2,11038,Regatta at Sainte-Adresse (Monet),visual_qa,is there a boat on the beach?,yes,yes,1,1.0,yes,1,1.0
+11038-visual_qa-3,11038,Regatta at Sainte-Adresse (Monet),visual_qa,what is the color of the boat on the beach,blue,blue,1,1.0,blue,1,1.0
+11038-visual_qa-4,11038,Regatta at Sainte-Adresse (Monet),visual_qa,are there any boats on the water?,yes,yes,1,1.0,yes,1,1.0
+4891-contextual_qa-0,4891,"Saint Jerome Writing (Caravaggio, Valletta)",contextual_qa,who is the author of this painting?,Caravaggio,Caravaggio,1,1.0,Caravaggio,1,1.0
+4891-contextual_qa-1,4891,"Saint Jerome Writing (Caravaggio, Valletta)",contextual_qa,when this painting was depicted?,1600,1605,0,0.0,1600s,0,0.0
+4891-contextual_qa-2,4891,"Saint Jerome Writing (Caravaggio, Valletta)",contextual_qa,who were the protectors of Caravaggio?,Colonna family,Caravaggio,0,0.0,Heritage Malta,0,0.0
+4891-contextual_qa-3,4891,"Saint Jerome Writing (Caravaggio, Valletta)",contextual_qa,where Caravaggio had spent the previous months before arriving in Malta?,Naples,Rome,0,0.0,1600s,0,0.0
+4891-visual_qa-0,4891,"Saint Jerome Writing (Caravaggio, Valletta)",visual_qa,what is he doing?,writing,writing,1,1.0,writing,1,1.0
+4891-visual_qa-1,4891,"Saint Jerome Writing (Caravaggio, Valletta)",visual_qa,what is on the table?,skull,skull,1,1.0,skull,1,1.0
+4891-visual_qa-2,4891,"Saint Jerome Writing (Caravaggio, Valletta)",visual_qa,what is hanging on the wall?,hat,mirror,0,0.0,mirror,0,0.0
+4891-visual_qa-3,4891,"Saint Jerome Writing (Caravaggio, Valletta)",visual_qa,where is he sitting?,bed,at a table,0,0.0,St. John's Co-Cathedral,0,0.0
+4891-visual_qa-4,4891,"Saint Jerome Writing (Caravaggio, Valletta)",visual_qa,what is the color of the blanket?,red,red,1,1.0,red,1,1.0

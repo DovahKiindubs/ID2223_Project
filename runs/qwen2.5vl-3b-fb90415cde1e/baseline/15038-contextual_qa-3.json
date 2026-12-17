@@ -1,0 +1,28 @@
+{
+  "id": "15038-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "what collection this painting is in?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": null,
+  "answer": "The Museum of Modern Art",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:02.135819Z",
+    "message": {
+      "role": "assistant",
+      "content": "The Museum of Modern Art"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 108738583,
+    "load_duration": 2902458,
+    "prompt_eval_count": 1173,
+    "prompt_eval_duration": 45991000,
+    "eval_count": 6,
+    "eval_duration": 45790000
+  }
+}

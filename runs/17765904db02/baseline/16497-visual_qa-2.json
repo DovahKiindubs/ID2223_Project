@@ -1,0 +1,54 @@
+{
+  "id": "16497-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Persistence of Memory",
+    "question": "what is the color of the sand",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "476e77f105a4af3ef179a78a4b94f7c1cc54ee3a9fffe98676ba1b8caffae8c9",
+  "source": null,
+  "answer": "Brown",
+  "raw": {
+    "created_at": 1797441604,
+    "id": "resp_03AaJ_3kbxrBWqKwAAAAB9aFaGAQKd1-kZ732orACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Brown"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3kmqrBWqKwAAAAB9aFaGAQJA2ylW637UZACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 313,
+      "output_tokens": 1,
+      "total_tokens": 314,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

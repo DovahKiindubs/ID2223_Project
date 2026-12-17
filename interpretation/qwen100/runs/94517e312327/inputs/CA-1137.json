@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Untitled (Shanty)",
+    "artist": "Alice Aycock",
+    "year": "1978",
+    "visual_description": "A wooden sculpture resembling a small house or cabin is suspended in a circular frame. The structure features a pitched roof, an open door, and a small window. The base is supported by a wooden frame, and the entire setup is suspended from the ceiling by black cables."
+  },
+  "image_sha256": "8ae8850a83458630ec96974e25c90be22e8f9f2e11125f310aa9acfcdc3e9c2e",
+  "retrieved": [
+    {
+      "id": "v2_exile3",
+      "title": "Exile, banishment and continued absence",
+      "text": "Exile can involve formal banishment or a prolonged absence from a homeland under compelling circumstances. Its legal consequences have differed across historical settings. An account of a prohibited or dangerous return supports a different reading from an account of voluntary travel. A map showing departure, by itself, leaves that distinction open.",
+      "source": "https://en.wikipedia.org/wiki/Exile",
+      "status": "source_checked",
+      "similarity": 0.083207
+    },
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.080724
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.079751
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:49.632218Z",
+    "message": {
+      "role": "assistant",
+      "content": "A wooden sculpture resembling a small house or cabin is suspended in a circular frame. The structure features a pitched roof, an open door, and a small window. The base is supported by a wooden frame, and the entire setup is suspended from the ceiling by black cables."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1684075833,
+    "load_duration": 3733083,
+    "prompt_eval_count": 1111,
+    "prompt_eval_duration": 1134774000,
+    "eval_count": 55,
+    "eval_duration": 521030999
+  }
+}

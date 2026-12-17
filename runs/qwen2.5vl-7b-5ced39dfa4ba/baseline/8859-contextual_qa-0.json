@@ -1,0 +1,28 @@
+{
+  "id": "8859-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "Jacques-Louis David",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:55.74415Z",
+    "message": {
+      "role": "assistant",
+      "content": "Jacques-Louis David"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 192958417,
+    "load_duration": 3108292,
+    "prompt_eval_count": 1209,
+    "prompt_eval_duration": 82424000,
+    "eval_count": 6,
+    "eval_duration": 87402000
+  }
+}

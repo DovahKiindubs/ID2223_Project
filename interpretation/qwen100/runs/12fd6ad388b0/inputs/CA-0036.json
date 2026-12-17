@@ -1,0 +1,75 @@
+{
+  "fields": {
+    "title": "Wheatfield - A Confrontation",
+    "artist": "Agnes Denes",
+    "year": "1982"
+  },
+  "query": "Wheatfield - A Confrontation Agnes Denes",
+  "image_sha256": "883804a753e7e1d0cd6771a1e3bc0c36afc6c33bdfef24591ad2f731044778c6",
+  "retrieved": [
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 13.5916,
+      "trace": {
+        "visible_features": [
+          "city_skyline",
+          "field_crop"
+        ],
+        "catalog_features": [
+          "field_crop",
+          "urban_land_use"
+        ],
+        "catalog_source": "https://en.wikipedia.org/wiki/Wheatfield_%E2%80%94_A_Confrontation",
+        "query_terms": [],
+        "graph_path": {
+          "via": "land_art",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "score": 10.3082,
+      "trace": {
+        "visible_features": [
+          "field_crop"
+        ],
+        "catalog_features": [
+          "field_crop",
+          "urban_land_use"
+        ],
+        "catalog_source": "https://en.wikipedia.org/wiki/Wheatfield_%E2%80%94_A_Confrontation",
+        "query_terms": [],
+        "graph_path": {
+          "via": "site-specific",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "environmental_art",
+      "title": "Environmental art: natural and urban environments, social and political issues",
+      "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+      "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+      "score": 9.0082,
+      "trace": {
+        "visible_features": [
+          "field_crop"
+        ],
+        "catalog_features": [
+          "field_crop",
+          "urban_land_use"
+        ],
+        "catalog_source": "https://en.wikipedia.org/wiki/Wheatfield_%E2%80%94_A_Confrontation",
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

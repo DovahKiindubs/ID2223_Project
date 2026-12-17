@@ -1,0 +1,62 @@
+{
+  "fields": {
+    "title": "Réserve de Suisses morts",
+    "artist": "Christian Boltanski",
+    "year": "1991"
+  },
+  "query": "Réserve de Suisses morts Christian Boltanski",
+  "image_sha256": "049157453d498e0fb4e7ced9678b8cd6a7e5064ddde0938a67b7543ddbd7bccf",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "repeated_units"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "readymade",
+      "title": "Readymade / 现成品、选择与展示情境",
+      "text": "现成品把选择、命名和重新安置日用品变成创作决定。原功能有时清晰可见，但展台、标题和制作归属改变了观众被邀请做的事。需要检查物件是直接取用、重新加工还是专门仿制；三者外观可能近似，对作者身份、劳动和制度条件的含义却不同。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/readymade",
+      "score": 3.6617,
+      "trace": {
+        "visible_features": [
+          "boxes"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "conceptual_art",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "exhibition_room"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

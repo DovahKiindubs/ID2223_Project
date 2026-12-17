@@ -1,0 +1,53 @@
+{
+  "id": "7748-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "what is behind the child?",
+    "catalog_evidence": {
+      "creator": [
+        "Pieter de Hooch"
+      ],
+      "inception": [
+        "1663",
+        "1660s"
+      ],
+      "collection": [
+        "Wallace Collection"
+      ],
+      "location": [
+        "Wallace Collection"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "woman",
+        "apple"
+      ]
+    }
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": "https://www.wikidata.org/wiki/Q6025982",
+  "answer": "fireplace",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:07.321134Z",
+    "message": {
+      "role": "assistant",
+      "content": "fireplace"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 93941792,
+    "load_duration": 3199917,
+    "prompt_eval_count": 1312,
+    "prompt_eval_duration": 55064000,
+    "eval_count": 3,
+    "eval_duration": 18701000
+  }
+}

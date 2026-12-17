@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Groc",
+    "artist": "Antoni Llena",
+    "year": "1980"
+  },
+  "query": "Groc Antoni Llena",
+  "image_sha256": "26945666b886f54c86e3b7161b54c8a85155ce2190d27707c25a930ce3d7bd9d",
+  "retrieved": []
+}

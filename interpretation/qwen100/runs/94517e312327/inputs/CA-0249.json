@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Badge of Honor",
+    "artist": "Pepón Osorio",
+    "year": "1995",
+    "visual_description": "Two men sit side by side against a plain background. The older man has short, curly hair and a mustache, while the younger man has short, curly hair. Both are smiling."
+  },
+  "image_sha256": "b02ec4222483583b851752b1ed6397f2d74627214d27fe5359d846109e6897bc",
+  "retrieved": [
+    {
+      "id": "v2_disp2",
+      "title": "Displacement within national borders",
+      "text": "UNHCR describes internal displacement as forced flight from home while remaining within one's country. Conflict, persecution and disasters are among its causes. Both the involuntary character of departure and the border crossed matter. Evidence of uprooting can support a displacement interpretation even when a person's legal status is unknown.",
+      "source": "https://www.unhcr.org/about-unhcr/who-we-protect/internally-displaced-people",
+      "status": "source_checked",
+      "similarity": 0.154175
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.099765
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.095282
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:39.91691Z",
+    "message": {
+      "role": "assistant",
+      "content": "Two men sit side by side against a plain background. The older man has short, curly hair and a mustache, while the younger man has short, curly hair. Both are smiling."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1558215917,
+    "load_duration": 2462208,
+    "prompt_eval_count": 1105,
+    "prompt_eval_duration": 1118096000,
+    "eval_count": 39,
+    "eval_duration": 413089000
+  }
+}

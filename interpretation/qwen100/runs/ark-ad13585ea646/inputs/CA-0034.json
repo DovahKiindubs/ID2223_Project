@@ -1,0 +1,67 @@
+{
+  "fields": {
+    "title": "160 cm Line Tattooed on 4 People",
+    "artist": "Santiago Sierra",
+    "year": "2000"
+  },
+  "query": "160 cm Line Tattooed on 4 People Santiago Sierra",
+  "image_sha256": "b7ff29355e1eebc97db80b8607785fa494190af3bfd389ae1f239820b9f58849",
+  "retrieved": [
+    {
+      "id": "body-art",
+      "title": "Body art / 身体作为材料及行动的记录",
+      "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+      "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+      "score": 12.2608,
+      "trace": {
+        "visible_features": [
+          "bare_back",
+          "body_action",
+          "body_row"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "performance",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "score": 4.9763,
+      "trace": {
+        "visible_features": [
+          "body_action"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "body-art",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "identity_politics",
+      "title": "Identity politics: race, gender, belonging and representation",
+      "text": "Tate places identity politics in an anti-authoritarian political and cultural movement concerned with identity, repression, inequality and injustice, often through marginalized experiences. Its artistic context includes Black civil rights, second-wave feminism and gay and lesbian liberation. Debates concerned what art should be made, for whom, and how a less Western-centered art history could be written. This is a historical account of a movement, not evidence that every depiction of an identifiable person addresses identity politics.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/identity-politics",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "body_row"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

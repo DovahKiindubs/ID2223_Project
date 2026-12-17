@@ -1,0 +1,39 @@
+{
+  "work": "CA-1062",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "c85944aa590ee7a9de7a4f492185e21ce2d3dc32381780e3f465c3cf5824853e",
+  "source_ids": [],
+  "answer": {
+    "I": 3,
+    "B": 3,
+    "M": 2,
+    "P": 2,
+    "C": 1,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 2,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:38:22.849115Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"I\": 3, \"B\": 3, \"M\": 2, \"P\": 2, \"C\": 1, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 3, \"N\": 2, \"F\": 3, \"S\": 2}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3613047834,
+    "load_duration": 1847500,
+    "prompt_eval_count": 1938,
+    "prompt_eval_duration": 2022585000,
+    "eval_count": 85,
+    "eval_duration": 1565179000
+  }
+}

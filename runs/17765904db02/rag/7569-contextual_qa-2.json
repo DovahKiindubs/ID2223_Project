@@ -1,0 +1,81 @@
+{
+  "id": "7569-contextual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Mistress and Maid",
+    "question": "where is the painting now?",
+    "catalog_evidence": {
+      "creator": [
+        "Johannes Vermeer"
+      ],
+      "inception": [
+        "1666"
+      ],
+      "collection": [
+        "The Frick Collection"
+      ],
+      "location": [
+        "The Frick Collection"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Dutch Golden Age painting"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "woman",
+        "domestic worker"
+      ]
+    }
+  },
+  "image_sha256": "7041f5a3377d713a7086ab00dc58533acbba5955f2905a3045b7cc828cad6603",
+  "source": "https://www.wikidata.org/wiki/Q3739396",
+  "answer": "The Frick Collection",
+  "raw": {
+    "created_at": 1797441375,
+    "id": "resp_03AaJ_2shcrBVCLwAAAAB9aFaGAQJYQzKcNP3WNACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "The Frick Collection"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2stqrBVCLwAAAAB9aFaGAQJoGtaZHPp_VACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 773,
+      "output_tokens": 4,
+      "total_tokens": 777,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "4891-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Caravaggio"
+      ],
+      "inception": [
+        "1600s (qualified date)"
+      ],
+      "collection": [
+        "Heritage Malta"
+      ],
+      "location": [
+        "St. John's Co-Cathedral"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Baroque"
+      ],
+      "genre": [
+        "religious art"
+      ],
+      "depicts": [
+        "Jerome",
+        "writing"
+      ],
+      "main subject": [
+        "Jerome"
+      ]
+    }
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": "https://www.wikidata.org/wiki/Q510799",
+  "answer": "1600s",
+  "raw": {
+    "created_at": 1797441832,
+    "id": "resp_03AaJ_4cP5rBXV1AAAAAB9aFaGAQL25dPRDj_PlgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1600s"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4cZurBXV1AAAAAB9aFaGAQKOG2vnz28zWQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 592,
+      "output_tokens": 3,
+      "total_tokens": 595,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

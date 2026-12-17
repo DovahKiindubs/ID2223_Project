@@ -1,0 +1,51 @@
+{
+  "id": "14247-contextual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "George W. Joy"
+      ],
+      "inception": [
+        "1895"
+      ],
+      "collection": [
+        "London Museum"
+      ],
+      "location": [
+        "London Museum"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "Omnibus"
+      ]
+    }
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": "https://www.wikidata.org/wiki/Q30716130",
+  "answer": "George W. Joy",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:15.135338Z",
+    "message": {
+      "role": "assistant",
+      "content": "George W. Joy"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 114575458,
+    "load_duration": 3641625,
+    "prompt_eval_count": 1245,
+    "prompt_eval_duration": 53441000,
+    "eval_count": 5,
+    "eval_duration": 37168000
+  }
+}

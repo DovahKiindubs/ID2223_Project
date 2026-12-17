@@ -1,0 +1,28 @@
+{
+  "id": "11065-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "what is the color of the necklace?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "Red",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:35.506901Z",
+    "message": {
+      "role": "assistant",
+      "content": "Red"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 81112208,
+    "load_duration": 4123083,
+    "prompt_eval_count": 1277,
+    "prompt_eval_duration": 45356000,
+    "eval_count": 2,
+    "eval_duration": 9690000
+  }
+}

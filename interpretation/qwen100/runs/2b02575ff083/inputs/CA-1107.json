@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Houston, Texas",
+    "artist": "Garry Winogrand",
+    "year": "1977"
+  },
+  "query": "Houston, Texas Garry Winogrand",
+  "image_sha256": "8582e56c3e31c5209ad5307e7eab0f6600b07d94bd2ebc26e537f239c8e7715a",
+  "retrieved": []
+}

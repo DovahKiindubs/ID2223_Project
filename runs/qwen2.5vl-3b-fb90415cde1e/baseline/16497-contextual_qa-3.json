@@ -1,0 +1,28 @@
+{
+  "id": "16497-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Persistence of Memory",
+    "question": "what are the soft watches?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "476e77f105a4af3ef179a78a4b94f7c1cc54ee3a9fffe98676ba1b8caffae8c9",
+  "source": null,
+  "answer": "The Persistence of Memory",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:21.905725Z",
+    "message": {
+      "role": "assistant",
+      "content": "The Persistence of Memory"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 69715834,
+    "load_duration": 1195875,
+    "prompt_eval_count": 1194,
+    "prompt_eval_duration": 23131000,
+    "eval_count": 5,
+    "eval_duration": 37011000
+  }
+}

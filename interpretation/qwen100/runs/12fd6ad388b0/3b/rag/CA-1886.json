@@ -1,0 +1,43 @@
+{
+  "work": "CA-1886",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "f5b7975001de4c0d748a180aa8e116316c63069e821867b96e1975764957bfe6",
+  "source_ids": [
+    "installation",
+    "conceptual_art",
+    "video"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T23:19:47.814685Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1290376333,
+    "load_duration": 4075916,
+    "prompt_eval_count": 2311,
+    "prompt_eval_duration": 173472000,
+    "eval_count": 88,
+    "eval_duration": 1084438000
+  }
+}

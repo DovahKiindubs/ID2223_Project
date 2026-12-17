@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Ochún",
+    "artist": "Ana Mendieta",
+    "year": "1981",
+    "visual_description": "Dark room with a screen displaying a footprint in wet sand. Projector above, speakers on wall. Wooden bench in front."
+  },
+  "image_sha256": "fa4624e629b212e042ba9123e7d197b5e07ec896ce37d1a7578f5d9d877b2128",
+  "retrieved": [
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.094954
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.08442
+    },
+    {
+      "id": "internet_art",
+      "title": "Internet and software art: network, browser, interface and virtuality",
+      "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+      "status": "source_checked",
+      "similarity": 0.083455
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:21.663274Z",
+    "message": {
+      "role": "assistant",
+      "content": "Dark room with a screen displaying a footprint in wet sand. Projector above, speakers on wall. Wooden bench in front."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1371369167,
+    "load_duration": 1435083,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1106561000,
+    "eval_count": 27,
+    "eval_duration": 251475000
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "work": "CA-0051",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "bdd82ffbc1e64569196b762e92d49132e08acae93a72b3229a59f7f27653c582",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a golden horse sculpture with water spouting from its mouth, surrounded by children playing. The background includes buildings, trees, and a clear sky.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:43:39.242041Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a golden horse sculpture with water spouting from its mouth, surrounded by children playing. The background includes buildings, trees, and a clear sky.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1281696459,
+    "load_duration": 2307000,
+    "prompt_eval_count": 2009,
+    "prompt_eval_duration": 30168000,
+    "eval_count": 129,
+    "eval_duration": 1223137000
+  }
+}

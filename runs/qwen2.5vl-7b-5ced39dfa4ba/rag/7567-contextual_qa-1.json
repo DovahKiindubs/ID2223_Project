@@ -1,0 +1,58 @@
+{
+  "id": "7567-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Man Writing a Letter",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Gabriel Metsu"
+      ],
+      "inception": [
+        "1665"
+      ],
+      "collection": [
+        "National Gallery of Ireland"
+      ],
+      "location": [
+        "National Gallery of Ireland"
+      ],
+      "material": [
+        "oil paint",
+        "panel"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "man",
+        "letter",
+        "chair",
+        "painting",
+        "window",
+        "tablecloth",
+        "globe",
+        "hat"
+      ]
+    }
+  },
+  "image_sha256": "bf6f2ab6135a739b5892c13a7850340a246bc351065f41667cfb3074d905dea6",
+  "source": "https://www.wikidata.org/wiki/Q948277",
+  "answer": "1665",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:26.775593Z",
+    "message": {
+      "role": "assistant",
+      "content": "1665"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 194363375,
+    "load_duration": 3419750,
+    "prompt_eval_count": 1250,
+    "prompt_eval_duration": 101036000,
+    "eval_count": 5,
+    "eval_duration": 69694000
+  }
+}

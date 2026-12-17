@@ -1,0 +1,40 @@
+{
+  "work": "CA-0210",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "6f92e68820808512381281e2633f81f169e94923a90b63902a02f3c8126d86da",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这幅画作通过蝴蝶和报纸拼贴的结合，探讨了身份与再现的主题。蝴蝶可能象征着个体在社会中的位置，而报纸拼贴则可能代表了社会信息和历史记录。",
+    "I": 2,
+    "B": 0,
+    "M": 2,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:58.391107Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这幅画作通过蝴蝶和报纸拼贴的结合，探讨了身份与再现的主题。蝴蝶可能象征着个体在社会中的位置，而报纸拼贴则可能代表了社会信息和历史记录。\", \"I\": 2, \"B\": 0, \"M\": 2, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2718346875,
+    "load_duration": 4056584,
+    "prompt_eval_count": 2050,
+    "prompt_eval_duration": 1312584000,
+    "eval_count": 139,
+    "eval_duration": 1373696000
+  }
+}

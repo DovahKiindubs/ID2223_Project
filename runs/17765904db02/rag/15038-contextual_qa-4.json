@@ -1,0 +1,91 @@
+{
+  "id": "15038-contextual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "who acquired this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "Henri Matisse"
+      ],
+      "inception": [
+        "1900s (qualified date)"
+      ],
+      "collection": [
+        "Hermitage Museum"
+      ],
+      "location": [
+        "General Staff Building, Saint Petersburg"
+      ],
+      "material": [
+        "distemper",
+        "canvas"
+      ],
+      "movement": [
+        "Fauvism",
+        "modernism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "conversation",
+        "male",
+        "female",
+        "pyjamas",
+        "tree",
+        "trunk",
+        "Amélie Parayre",
+        "Henri Matisse"
+      ],
+      "main subject": [
+        "conversation"
+      ]
+    }
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": "https://www.wikidata.org/wiki/Q7727514",
+  "answer": "Sergei Shchukin",
+  "raw": {
+    "created_at": 1797441532,
+    "id": "resp_03AaJ_3TGrrBUNEQAAAAB9aFaGAQFYMOeaFL61pwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Sergei Shchukin"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3TRBrBUNEQAAAAB9aFaGAQENjRomhXBQawCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 493,
+      "output_tokens": 6,
+      "total_tokens": 499,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

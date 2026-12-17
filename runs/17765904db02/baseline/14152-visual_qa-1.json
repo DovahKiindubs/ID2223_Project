@@ -1,0 +1,54 @@
+{
+  "id": "14152-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "August Blue",
+    "question": "where are the people on ?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "e1a1f60fb77dac51839b405ccdd8c23f536cd1a420ad61c14866df2b7a933448",
+  "source": null,
+  "answer": "boat",
+  "raw": {
+    "created_at": 1797441458,
+    "id": "resp_03AaJ_3A-xrBVWKgAAAAB9aFaGAQKYmGa9bdWw1wCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "boat"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3BKFrBVWKgAAAAB9aFaGAQIr7rvlC2ah7gCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 506,
+      "output_tokens": 1,
+      "total_tokens": 507,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

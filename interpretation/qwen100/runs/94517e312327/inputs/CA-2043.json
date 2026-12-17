@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Sculpturing a Peace Monument",
+    "artist": "Total Refusal – Digital Disarmament (Michael Stumpf, Leonhard Müllner und Robin Klengel)",
+    "year": "2018",
+    "visual_description": "A player in a snowy urban environment aims a gun at a barricade. Nearby, a sign reads \"Cera Supply.\" The player's health and ammo are displayed."
+  },
+  "image_sha256": "99cf5c2748fb0cd7ba66c19fd77870ecf64d4d23d8b7c336674d9bd13da1b0d0",
+  "retrieved": [
+    {
+      "id": "environmental_art",
+      "title": "Environmental art: natural and urban environments, social and political issues",
+      "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+      "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+      "status": "source_checked",
+      "similarity": 0.179271
+    },
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "status": "source_checked",
+      "similarity": 0.139932
+    },
+    {
+      "id": "activist_art",
+      "title": "Activist art: resistance, political action and community agency",
+      "text": "Activist art aims to intervene in political or social arrangements rather than only depict them. Tate describes artists addressing cultural power structures and working with individuals or communities, often in public settings. Its relation to action distinguishes it from an image that merely illustrates a political topic. Evidence of an intervention, its participants and the situation it addresses is important when evaluating activist claims.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/activist-art",
+      "status": "source_checked",
+      "similarity": 0.06953
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:29.076249Z",
+    "message": {
+      "role": "assistant",
+      "content": "A player in a snowy urban environment aims a gun at a barricade. Nearby, a sign reads \"Cera Supply.\" The player's health and ammo are displayed."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1571425167,
+    "load_duration": 4882375,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1188059000,
+    "eval_count": 35,
+    "eval_duration": 347138000
+  }
+}

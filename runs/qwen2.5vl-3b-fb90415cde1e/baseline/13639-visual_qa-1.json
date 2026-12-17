@@ -1,0 +1,28 @@
+{
+  "id": "13639-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "La Parisienne",
+    "question": "what is she holding?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "6f77afec5672654ec5230b78b907065f953d90d244d7d94e729609a99d672b8e",
+  "source": null,
+  "answer": "umbrella",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:43.633139Z",
+    "message": {
+      "role": "assistant",
+      "content": "umbrella"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 83606333,
+    "load_duration": 2699666,
+    "prompt_eval_count": 1178,
+    "prompt_eval_duration": 45323000,
+    "eval_count": 3,
+    "eval_duration": 20143000
+  }
+}

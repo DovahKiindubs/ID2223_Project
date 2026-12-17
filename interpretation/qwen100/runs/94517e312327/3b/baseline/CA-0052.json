@@ -1,0 +1,40 @@
+{
+  "work": "CA-0052",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "90c33d6675f81fbbb490b39d464e3056ac9afea0fbc01a896ecddce77a33ceff",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a golden statue of a seated figure, possibly a Buddha, on a pedestal. The statue casts a shadow on the wall behind it. To the right of the statue, there is a small yellow television displaying a figure. A camera on a tripod is set up, facing the television, suggesting that the television is being recorded or monitored. The warm lighting creates a contemplative atmosphere.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:44:55.927813Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a golden statue of a seated figure, possibly a Buddha, on a pedestal. The statue casts a shadow on the wall behind it. To the right of the statue, there is a small yellow television displaying a figure. A camera on a tripod is set up, facing the television, suggesting that the television is being recorded or monitored. The warm lighting creates a contemplative atmosphere.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2930706417,
+    "load_duration": 3147209,
+    "prompt_eval_count": 2022,
+    "prompt_eval_duration": 1195778000,
+    "eval_count": 176,
+    "eval_duration": 1711429000
+  }
+}

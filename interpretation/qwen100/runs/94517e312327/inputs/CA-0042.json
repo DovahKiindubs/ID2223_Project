@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Atrabiliarios",
+    "artist": "Doris Salcedo",
+    "year": "1992",
+    "visual_description": "A minimalist room with white walls and floor. Several cardboard boxes are stacked in various configurations, some leaning against the wall. Artwork hangs on the wall, featuring abstract shapes."
+  },
+  "image_sha256": "002e5fc7bb211467042d419433c9bd72d645a0d3788ac4aff7537da0ac282a64",
+  "retrieved": [
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.120774
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.08026
+    },
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.061388
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:03.01846Z",
+    "message": {
+      "role": "assistant",
+      "content": "A minimalist room with white walls and floor. Several cardboard boxes are stacked in various configurations, some leaning against the wall. Artwork hangs on the wall, featuring abstract shapes."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1584871875,
+    "load_duration": 2274250,
+    "prompt_eval_count": 1130,
+    "prompt_eval_duration": 1218090000,
+    "eval_count": 36,
+    "eval_duration": 346215000
+  }
+}

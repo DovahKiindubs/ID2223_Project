@@ -1,0 +1,54 @@
+{
+  "id": "8859-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "Élisabeth Louise Vigée Le Brun",
+  "raw": {
+    "created_at": 1797441650,
+    "id": "resp_03AaJ_3v1urBXUEgAAAAB9aFaGAQHtNU6LhjVXiQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Élisabeth Louise Vigée Le Brun"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3wBDrBXUEgAAAAB9aFaGAQHxfZmuq_bAQACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 8,
+      "total_tokens": 661,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

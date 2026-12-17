@@ -1,0 +1,67 @@
+{
+  "fields": {
+    "title": "Bataille Monument",
+    "artist": "Thomas Hirschhorn",
+    "year": "2002"
+  },
+  "query": "Bataille Monument Thomas Hirschhorn",
+  "image_sha256": "bdd82ffbc1e64569196b762e92d49132e08acae93a72b3229a59f7f27653c582",
+  "retrieved": [
+    {
+      "id": "public-art",
+      "title": "Public art / 公共场地、纪念与可接近性",
+      "text": "公共艺术的关键条件之一是作品进入公众共同使用的空间。纪念、抗议、装饰和商业展示都可能发生在那里。可以比较谁能接近它、谁管理场地、观众能否改变作品，以及在拆除或搬迁后还剩下什么。围观者出现在照片中，本身不能说明他们参与了创作。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/public-art",
+      "score": 4.3391,
+      "trace": {
+        "visible_features": [
+          "streetside_structure"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "monument"
+        ],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "interactive-art",
+      "title": "Interactive art / 观众输入与系统响应",
+      "text": "交互作品把观看者的行动变成作品发生变化的一项条件。可以逐步检查输入、检测、响应和观众是否能感知响应：触摸、发声或移动进入装置后，究竟改变了什么？有身体在场只说明有人观看。人机交互和人与人的协商可以同时出现，但需要各自的证据。",
+      "source": "https://www.tate.org.uk/art/art-terms/i/interactive-art",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "viewer_present"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "relational_aesthetics",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "relational_aesthetics",
+      "title": "Relational aesthetics: human relations, facilitation and interaction",
+      "text": "Nicolas Bourriaud developed relational aesthetics in the 1990s to describe practices beginning from human relationships and their social setting. The artist may act as a facilitator and the encounter among participants may be part of the work. The concept concerns the organization of social relations, not only an object shown to a group of people. Tate presents this as Bourriaud's account; it should not be treated as a universally accepted claim that participation automatically empowers viewers.",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relational-aesthetics",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "viewer_present"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "interactive-art",
+          "relation": "compare"
+        }
+      }
+    }
+  ]
+}

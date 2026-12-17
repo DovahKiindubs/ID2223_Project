@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Untitled (Vessel)",
+    "artist": "Magdalene Anyango N. Odundo",
+    "year": "1997",
+    "visual_description": "A metallic, textured vase with a bulbous body and a narrow neck. The surface has a reflective, shiny quality. The vase is placed against a plain background."
+  },
+  "image_sha256": "4483d3f6995e124b3cc052d43aab39e924dc60ba275797b6aad19d4a9ea466fb",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.093673
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.089464
+    },
+    {
+      "id": "v2_pollution",
+      "title": "Air pollution and pathways of exposure",
+      "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+      "source": "https://www.who.int/health-topics/air-pollution",
+      "status": "source_checked",
+      "similarity": 0.081137
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:35.243125Z",
+    "message": {
+      "role": "assistant",
+      "content": "A metallic, textured vase with a bulbous body and a narrow neck. The surface has a reflective, shiny quality. The vase is placed against a plain background."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1519526875,
+    "load_duration": 2373834,
+    "prompt_eval_count": 1099,
+    "prompt_eval_duration": 1132905000,
+    "eval_count": 34,
+    "eval_duration": 358425000
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Lace Curtain for Mayor Daley",
+    "artist": "Barnett Newman",
+    "year": "1968",
+    "visual_description": "A rectangular metal frame with a grid of vertical and horizontal wires. The frame has two circular metal hooks at the top corners. The background is plain white."
+  },
+  "image_sha256": "597d2bd8beee5eeaedeaa6ae25c920f91123b0539248d16c00a9ab8eb3c9ddcb",
+  "retrieved": [
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.14556
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:13.952411Z",
+    "message": {
+      "role": "assistant",
+      "content": "A rectangular metal frame with a grid of vertical and horizontal wires. The frame has two circular metal hooks at the top corners. The background is plain white."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1491913167,
+    "load_duration": 3444042,
+    "prompt_eval_count": 1119,
+    "prompt_eval_duration": 1139973000,
+    "eval_count": 32,
+    "eval_duration": 316302000
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "work": "CA-3082",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "f8921df6bb0e3ebad7a43f335107d9cea5b72d9a4b026db3ebfc12bff4d4bdd8",
+  "source_ids": [
+    "site-specific",
+    "land_art",
+    "sculpture"
+  ],
+  "answer": {
+    "I": 2,
+    "B": 2,
+    "M": 2,
+    "P": 2,
+    "C": 2,
+    "G": 2,
+    "V": 2,
+    "A": 2,
+    "T": 2,
+    "E": 2,
+    "O": 2,
+    "N": 2,
+    "F": 2,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T23:33:03.584751Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"I\": 2, \"B\": 2, \"M\": 2, \"P\": 2, \"C\": 2, \"G\": 2, \"V\": 2, \"A\": 2, \"T\": 2, \"E\": 2, \"O\": 2, \"N\": 2, \"F\": 2, \"S\": 2}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1958900083,
+    "load_duration": 3701625,
+    "prompt_eval_count": 2286,
+    "prompt_eval_duration": 374086000,
+    "eval_count": 85,
+    "eval_duration": 1557614000
+  }
+}

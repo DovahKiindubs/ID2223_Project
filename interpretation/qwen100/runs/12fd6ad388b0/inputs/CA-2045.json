@@ -1,0 +1,70 @@
+{
+  "fields": {
+    "title": "Liquid Views",
+    "artist": "Monika Fleischmann, Wolfgang Strauss, Christian-A. Bohn",
+    "year": "1993"
+  },
+  "query": "Liquid Views Monika Fleischmann, Wolfgang Strauss, Christian-A. Bohn",
+  "image_sha256": "ac25fe33f71396f54c7338c5489d90775de3bde649c27bbb906b45b4a36727c5",
+  "retrieved": [
+    {
+      "id": "interactive-art",
+      "title": "Interactive art / 观众输入与系统响应",
+      "text": "交互作品把观看者的行动变成作品发生变化的一项条件。可以逐步检查输入、检测、响应和观众是否能感知响应：触摸、发声或移动进入装置后，究竟改变了什么？有身体在场只说明有人观看。人机交互和人与人的协商可以同时出现，但需要各自的证据。",
+      "source": "https://www.tate.org.uk/art/art-terms/i/interactive-art",
+      "score": 12.2608,
+      "trace": {
+        "visible_features": [
+          "screen_face",
+          "touch_surface",
+          "viewer_present"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "relational_aesthetics",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "relational_aesthetics",
+      "title": "Relational aesthetics: human relations, facilitation and interaction",
+      "text": "Nicolas Bourriaud developed relational aesthetics in the 1990s to describe practices beginning from human relationships and their social setting. The artist may act as a facilitator and the encounter among participants may be part of the work. The concept concerns the organization of social relations, not only an object shown to a group of people. Tate presents this as Bourriaud's account; it should not be treated as a universally accepted claim that participation automatically empowers viewers.",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relational-aesthetics",
+      "score": 4.9763,
+      "trace": {
+        "visible_features": [
+          "viewer_present"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "interactive-art",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "v2_cyber2",
+      "title": "Cybernetics, feedback and control",
+      "text": "Cybernetics examines communication and control across living and technical systems. In a feedback loop the consequences of an action return as information affecting subsequent actions. A viewer-responsive installation can be examined by identifying what is sensed, what changes, and whether that change enters the next cycle. A prerecorded loop repeats without necessarily receiving feedback.",
+      "source": "https://asc-cybernetics.org/definitions/",
+      "score": 4.9763,
+      "trace": {
+        "visible_features": [
+          "touch_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "interactive-art",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

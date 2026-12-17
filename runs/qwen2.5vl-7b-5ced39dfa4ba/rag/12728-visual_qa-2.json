@@ -1,0 +1,55 @@
+{
+  "id": "12728-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Bathers at Asnières",
+    "question": "are there any boats on the water?",
+    "catalog_evidence": {
+      "creator": [
+        "Georges Seurat"
+      ],
+      "inception": [
+        "1884"
+      ],
+      "collection": [
+        "National Gallery"
+      ],
+      "location": [
+        "Post-Impressionism: French Painting 1850–1900 - room 44"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Neo-impressionism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "bathing",
+        "Asnières-sur-Seine"
+      ]
+    }
+  },
+  "image_sha256": "f0fa6baa9b604127c94c30df23691aafdc2ef3a06a375f5971b8e4336414b259",
+  "source": "https://www.wikidata.org/wiki/Q1090837",
+  "answer": "yes",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:22.890741Z",
+    "message": {
+      "role": "assistant",
+      "content": "yes"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 148626458,
+    "load_duration": 2849667,
+    "prompt_eval_count": 1309,
+    "prompt_eval_duration": 107865000,
+    "eval_count": 2,
+    "eval_duration": 18275000
+  }
+}

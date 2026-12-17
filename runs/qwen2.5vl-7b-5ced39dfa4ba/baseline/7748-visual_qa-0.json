@@ -1,0 +1,28 @@
+{
+  "id": "7748-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "what is behind the child?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": null,
+  "answer": "fireplace",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:48.745314Z",
+    "message": {
+      "role": "assistant",
+      "content": "fireplace"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 145121583,
+    "load_duration": 2936083,
+    "prompt_eval_count": 1242,
+    "prompt_eval_duration": 84864000,
+    "eval_count": 3,
+    "eval_duration": 35522000
+  }
+}

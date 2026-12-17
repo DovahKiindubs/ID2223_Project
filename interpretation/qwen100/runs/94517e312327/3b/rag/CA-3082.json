@@ -1,0 +1,42 @@
+{
+  "work": "CA-3082",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "f8921df6bb0e3ebad7a43f335107d9cea5b72d9a4b026db3ebfc12bff4d4bdd8",
+  "source_ids": [
+    "v2_exile3"
+  ],
+  "answer": {
+    "interpretation": "身份与再现",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:50.057994Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"身份与再现\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1166679208,
+    "load_duration": 3705291,
+    "prompt_eval_count": 2134,
+    "prompt_eval_duration": 76146000,
+    "eval_count": 98,
+    "eval_duration": 1059272999
+  }
+}

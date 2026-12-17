@@ -1,0 +1,28 @@
+{
+  "id": "12855-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:29.687939Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 68673250,
+    "load_duration": 1613833,
+    "prompt_eval_count": 1182,
+    "prompt_eval_duration": 46396000,
+    "eval_count": 2,
+    "eval_duration": 9670000
+  }
+}

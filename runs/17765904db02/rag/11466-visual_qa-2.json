@@ -1,0 +1,91 @@
+{
+  "id": "11466-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "what is the dress color of the man?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1874"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "realism",
+        "Impressionism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "man",
+        "boat",
+        "Seine",
+        "Argenteuil",
+        "woman",
+        "sailboat",
+        "sail",
+        "rope",
+        "straw hat",
+        "headdress",
+        "tiller"
+      ]
+    }
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": "https://www.wikidata.org/wiki/Q15290965",
+  "answer": "White",
+  "raw": {
+    "created_at": 1797441760,
+    "id": "resp_03AaJ_4KtCrBgKUQAAAAB9aFaGAQLt4OQ8NN4QxACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "White"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4K4irBgKUQAAAAB9aFaGAQKxOIITzG9o2wCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 671,
+      "output_tokens": 1,
+      "total_tokens": 672,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

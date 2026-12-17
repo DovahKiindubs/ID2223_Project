@@ -1,0 +1,54 @@
+{
+  "id": "15038-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": null,
+  "answer": "1908–1912",
+  "raw": {
+    "created_at": 1797441360,
+    "id": "resp_03AaJ_2o8trBX5ZwAAAAB9aFaGAQJ27io6p05zLACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1908–1912"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2pHPrBX5ZwAAAAB9aFaGAQI0fTTeLivynQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 373,
+      "output_tokens": 5,
+      "total_tokens": 378,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

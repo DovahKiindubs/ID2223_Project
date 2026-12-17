@@ -1,0 +1,54 @@
+{
+  "id": "14057-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Le Lit",
+    "question": "where they are lying?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "801a92fcf06e9c93be8d690696527af4ff439e649da5eb12d17bb2f41f156655",
+  "source": null,
+  "answer": "In bed",
+  "raw": {
+    "created_at": 1797441634,
+    "id": "resp_03AaJ_3r2RrBVfLAAAAAB9aFaGAQHwYOCwWq9gswCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "In bed"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3sCRrBVfLAAAAAB9aFaGAQH1lZzz1RqhJQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 552,
+      "output_tokens": 2,
+      "total_tokens": 554,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

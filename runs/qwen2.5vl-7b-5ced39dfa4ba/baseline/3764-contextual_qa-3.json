@@ -1,0 +1,28 @@
+{
+  "id": "3764-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Venus of Urbino",
+    "question": "what os unusual and unique in Titian?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "22bf2c3323b058a3369a79a826dc979aaa9790b99d021855e3a0b03dca14e4c6",
+  "source": null,
+  "answer": "Venus of Urbino",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:05.197226Z",
+    "message": {
+      "role": "assistant",
+      "content": "Venus of Urbino"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 192352084,
+    "load_duration": 3006250,
+    "prompt_eval_count": 1187,
+    "prompt_eval_duration": 82619000,
+    "eval_count": 6,
+    "eval_duration": 86899000
+  }
+}

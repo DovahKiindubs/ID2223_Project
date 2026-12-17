@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "Desire, Despair",
+    "artist": "Jack Pierson",
+    "year": "1996"
+  },
+  "query": "Desire, Despair Jack Pierson",
+  "image_sha256": "c85944aa590ee7a9de7a4f492185e21ce2d3dc32381780e3f465c3cf5824853e",
+  "retrieved": [
+    {
+      "id": "relief",
+      "title": "Relief / 从平面浮起：表面、厚度与阴影",
+      "text": "浮雕从一个基面向外伸出，凸出的体积与底面之间保持联系。侧光和阴影可让微小折角形成强烈的明暗差。沿边缘看它是否真的离开墙面，可以区别印刷的深度错觉与材料本身的厚度；换一个视点时阴影和轮廓也可能变化。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relief",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "wall_object"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "overlaid_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "photomontage",
+      "title": "Photomontage / 摄影蒙太奇与图文编辑",
+      "text": "摄影蒙太奇将分别拍摄的图像剪接到同一图面，使彼此没有共同现场的对象形成新的视觉关系。达达主义和后来的政治图像曾利用这种办法制造反差。区分“照片记录过某件事”和“编排在此表达某种立场”，需检查裁切、尺度冲突、文字覆盖与接缝。政治意图必须有具体线索。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "overlaid_words"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

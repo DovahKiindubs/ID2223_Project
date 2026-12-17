@@ -1,0 +1,28 @@
+{
+  "id": "7748-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "what is in the top left of the image?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": null,
+  "answer": "mantle",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:52:53.471033Z",
+    "message": {
+      "role": "assistant",
+      "content": "mantle"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1639702333,
+    "load_duration": 3152750,
+    "prompt_eval_count": 1246,
+    "prompt_eval_duration": 1577872000,
+    "eval_count": 3,
+    "eval_duration": 35269000
+  }
+}

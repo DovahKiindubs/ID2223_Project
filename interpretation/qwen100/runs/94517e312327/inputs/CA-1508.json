@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Shangri-La",
+    "artist": "Patty Chang",
+    "year": "2005",
+    "visual_description": "A truck with a large, white, geometric sculpture on its back drives on a road. Billboards with Chinese text and images are visible on the left side. The background features green hills and a cloudy sky."
+  },
+  "image_sha256": "224db953a0313f1f5813df34e5a63924ba5959b524fc1d00862a3ec7d6d23923",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.148276
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.118822
+    },
+    {
+      "id": "appropriation",
+      "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+      "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+      "status": "source_checked",
+      "similarity": 0.077474
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:04.181891Z",
+    "message": {
+      "role": "assistant",
+      "content": "A truck with a large, white, geometric sculpture on its back drives on a road. Billboards with Chinese text and images are visible on the left side. The background features green hills and a cloudy sky."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1608222750,
+    "load_duration": 2599625,
+    "prompt_eval_count": 1119,
+    "prompt_eval_duration": 1147850000,
+    "eval_count": 43,
+    "eval_duration": 426999000
+  }
+}

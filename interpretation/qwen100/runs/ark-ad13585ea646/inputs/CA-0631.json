@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "Les Grands Ensembles (The Housing Projects)",
+    "artist": "Pierre Huyghe",
+    "year": "1994/2001"
+  },
+  "query": "Les Grands Ensembles (The Housing Projects) Pierre Huyghe",
+  "image_sha256": "3687e33f1f8fd633da893bc84be6ca0239f551ebd4062d302a13f74640337399",
+  "retrieved": [
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "light_array"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "kinetic-art",
+      "title": "Kinetic art / 运动机构、空气与时间变化",
+      "text": "动态艺术使实际运动参与作品的外观和持续时间。动力可以来自电机，也可以来自空气流动；转轴、吊点和部件之间的间隙提示它们可能怎样移动。静态照片只能显示一个状态，不能单凭形状确认运动频率、是否由观众触发，或是否存在闭环控制。视觉错觉造成的运动感是另一个机制。",
+      "source": "https://www.tate.org.uk/art/art-terms/k/kinetic-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "light_array"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "frame_sequence"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

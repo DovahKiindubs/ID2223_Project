@@ -1,0 +1,28 @@
+{
+  "id": "11466-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "why Manet uses a delicate touch ?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": null,
+  "answer": "Impressionism",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:10.632473Z",
+    "message": {
+      "role": "assistant",
+      "content": "Impressionism"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 156547292,
+    "load_duration": 3097500,
+    "prompt_eval_count": 1166,
+    "prompt_eval_duration": 82419000,
+    "eval_count": 4,
+    "eval_duration": 52404000
+  }
+}

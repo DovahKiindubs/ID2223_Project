@@ -1,0 +1,28 @@
+{
+  "id": "11065-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "why the painting was rejected?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:29.251832Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 129720791,
+    "load_duration": 4182625,
+    "prompt_eval_count": 1275,
+    "prompt_eval_duration": 85040000,
+    "eval_count": 2,
+    "eval_duration": 17776000
+  }
+}

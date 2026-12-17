@@ -1,0 +1,43 @@
+{
+  "work": "CA-0250",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "a79edd12f4e4a4b9169eabf1a045d0bf9d2e15fb048c6a5cad0333a22ea86b9a",
+  "source_ids": [
+    "environmental_art",
+    "site-specific",
+    "arte_povera"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T23:20:00.183489Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2266041541,
+    "load_duration": 2928708,
+    "prompt_eval_count": 2272,
+    "prompt_eval_duration": 1297894000,
+    "eval_count": 88,
+    "eval_duration": 942934000
+  }
+}

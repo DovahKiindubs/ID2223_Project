@@ -1,0 +1,54 @@
+{
+  "id": "14247-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "is there a bag?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": null,
+  "answer": "Yes",
+  "raw": {
+    "created_at": 1797441323,
+    "id": "resp_03AaJ_2f2mrBXrgAAAAAB9aFaGAQK4v9vveqT2oACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yes"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2gCYrBXrgAAAAAB9aFaGAQJ7-NP2PJliNQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 508,
+      "output_tokens": 1,
+      "total_tokens": 509,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

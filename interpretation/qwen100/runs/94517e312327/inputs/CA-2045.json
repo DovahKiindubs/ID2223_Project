@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Liquid Views",
+    "artist": "Monika Fleischmann, Wolfgang Strauss, Christian-A. Bohn",
+    "year": "1993",
+    "visual_description": "A person leans over a laptop, their hands on the screen. A large, colorful projection of a face and hands dominates the background, creating a surreal, immersive experience."
+  },
+  "image_sha256": "ac25fe33f71396f54c7338c5489d90775de3bde649c27bbb906b45b4a36727c5",
+  "retrieved": [
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.107213
+    },
+    {
+      "id": "v2_trauma2",
+      "title": "Trauma and its aftermath",
+      "text": "In psychology, trauma refers to an overwhelming experience with enduring effects on a person's sense of safety or functioning. In a work of testimony, distinguish the narrated event from its aftermath, such as an account of recurring distress. A violent scene can document what happened while leaving the psychological effects on a particular person unknown.",
+      "source": "https://dictionary.apa.org/trauma",
+      "status": "source_checked",
+      "similarity": 0.09802
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.09746
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:30.627682Z",
+    "message": {
+      "role": "assistant",
+      "content": "A person leans over a laptop, their hands on the screen. A large, colorful projection of a face and hands dominates the background, creating a surreal, immersive experience."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1518122917,
+    "load_duration": 3516417,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1136423000,
+    "eval_count": 35,
+    "eval_duration": 357174000
+  }
+}

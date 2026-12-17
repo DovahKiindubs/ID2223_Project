@@ -1,0 +1,28 @@
+{
+  "id": "12855-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "how many people are sitting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "2",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:17.97894Z",
+    "message": {
+      "role": "assistant",
+      "content": "2"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 68494958,
+    "load_duration": 1768916,
+    "prompt_eval_count": 1182,
+    "prompt_eval_duration": 46179000,
+    "eval_count": 2,
+    "eval_duration": 9631000
+  }
+}

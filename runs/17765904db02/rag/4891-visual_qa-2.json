@@ -1,0 +1,84 @@
+{
+  "id": "4891-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "what is hanging on the wall?",
+    "catalog_evidence": {
+      "creator": [
+        "Caravaggio"
+      ],
+      "inception": [
+        "1600s (qualified date)"
+      ],
+      "collection": [
+        "Heritage Malta"
+      ],
+      "location": [
+        "St. John's Co-Cathedral"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Baroque"
+      ],
+      "genre": [
+        "religious art"
+      ],
+      "depicts": [
+        "Jerome",
+        "writing"
+      ],
+      "main subject": [
+        "Jerome"
+      ]
+    }
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": "https://www.wikidata.org/wiki/Q510799",
+  "answer": "A red hat",
+  "raw": {
+    "created_at": 1797441470,
+    "id": "resp_03AaJ_3DwGrBU6GAAAAAB9aFaGAQGyftgm01bTbgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "A red hat"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3D6nrBU6GAAAAAB9aFaGAQFJ5qW3gb4lQACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 593,
+      "output_tokens": 3,
+      "total_tokens": 596,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

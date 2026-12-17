@@ -1,0 +1,45 @@
+{
+  "work": "CA-2692",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "1a7282a5e994a40b7cce70f9d8ad747ead7ae437ef4605e7329d62156163fb10",
+  "source_ids": [
+    "v2_conscious",
+    "installation",
+    "v2_censor"
+  ],
+  "answer": {
+    "interpretation": "这件作品展示了一个黑色的鞋形物体放置在浅色木制的底座上。底座呈方形，顶部平坦，有四条腿。背景是浅色的墙壁和深色的地板。这件作品可能与身体经验有关，因为鞋形物体可能代表某种身体部位或",
+    "I": 0,
+    "B": 2,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 2,
+    "N": 0,
+    "F": 2,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:15:39.224197Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"interpretation\": \"这件作品展示了一个黑色的鞋形物体放置在浅色木制的底座上。底座呈方形，顶部平坦，有四条腿。背景是浅色的墙壁和深色的地板。这件作品可能与身体经验有关，因为鞋形物体可能代表某种身体部位或\",\"I\": 0, \"B\": 2, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 2, \"N\": 0, \"F\": 2, \"S\": 2}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3287845291,
+    "load_duration": 3945791,
+    "prompt_eval_count": 2318,
+    "prompt_eval_duration": 31657000,
+    "eval_count": 154,
+    "eval_duration": 3228422000
+  },
+  "format_retry": 1
+}

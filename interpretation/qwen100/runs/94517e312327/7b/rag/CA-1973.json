@@ -1,0 +1,45 @@
+{
+  "work": "CA-1973",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "52ea4b3fa1b91e5228c86485ab77b9fa61e0abdc9524acf7113c259adbe36d61",
+  "source_ids": [
+    "v2_form",
+    "performance",
+    "conceptual_art"
+  ],
+  "answer": {
+    "interpretation": "这件作品是一件抽象的金属雕塑，放置在白色的底座上，背景简洁。雕塑表面光滑，曲线流畅，反射出银色的光泽。这件作品没有明显的身份或再现的主题，也没有明显的身体与经验的主题。它更多地与形",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:05:22.223703Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"interpretation\": \"这件作品是一件抽象的金属雕塑，放置在白色的底座上，背景简洁。雕塑表面光滑，曲线流畅，反射出银色的光泽。这件作品没有明显的身份或再现的主题，也没有明显的身体与经验的主题。它更多地与形\",\n\"I\": 0,\n\"B\": 0,\n\"M\": 0,\n\"P\": 0,\n\"C\": 0,\n\"G\": 0,\n\"V\": 0,\n\"A\": 0,\n\"T\": 0,\n\"E\": 0,\n\"O\": 4,\n\"N\": 0,\n\"F\": 4,\n\"S\": 0}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2738739625,
+    "load_duration": 2362375,
+    "prompt_eval_count": 2370,
+    "prompt_eval_duration": 31010000,
+    "eval_count": 134,
+    "eval_duration": 2686537000
+  },
+  "format_retry": 1
+}

@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "Light Sentence",
+    "artist": "Mona Hatoum",
+    "year": "1992"
+  },
+  "query": "Light Sentence Mona Hatoum",
+  "image_sha256": "7af90a5c50df92571888b8213136aaf0ef2b63822fa5d7b8510967e053fb92f6",
+  "retrieved": [
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.17299
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "status": "source_checked",
+      "similarity": 0.148989
+    }
+  ]
+}

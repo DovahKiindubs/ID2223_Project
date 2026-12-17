@@ -1,0 +1,43 @@
+{
+  "work": "CA-0842",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "b8b1adeaaa9b0656965c41cfed8e8ed8e1852105cae740b3ac2482c2def54a2d",
+  "source_ids": [
+    "video",
+    "appropriation",
+    "v2_consume"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 0,
+    "F": 3,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T23:31:36.558549Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 3, \"N\": 0, \"F\": 3, \"S\": 0}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3766529666,
+    "load_duration": 1458833,
+    "prompt_eval_count": 2259,
+    "prompt_eval_duration": 2165216000,
+    "eval_count": 85,
+    "eval_duration": 1585881000
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "10778-visual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "what is the color of the bed?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1863"
+      ],
+      "collection": [
+        "Musée d'Orsay"
+      ],
+      "location": [
+        "Musée d'Orsay"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "French Realism"
+      ],
+      "genre": [
+        "nude"
+      ],
+      "depicts": [
+        "Victorine Meurent",
+        "Laure"
+      ]
+    }
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": "https://www.wikidata.org/wiki/Q737062",
+  "answer": "white",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:41.162402Z",
+    "message": {
+      "role": "assistant",
+      "content": "white"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 85531083,
+    "load_duration": 2936417,
+    "prompt_eval_count": 1293,
+    "prompt_eval_duration": 57070000,
+    "eval_count": 2,
+    "eval_duration": 9637000
+  }
+}

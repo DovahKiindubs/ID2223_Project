@@ -1,0 +1,4 @@
+{
+  "runner_sha256": "04fb22976fcd62fd38647bdc6944d5f0c7691aeb244511babd0efe131d6e08a1",
+  "change": "Accept optional type=json_object format marker"
+}

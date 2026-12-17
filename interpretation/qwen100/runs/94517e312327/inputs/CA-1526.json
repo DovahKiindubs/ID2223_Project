@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Four Malay Stories",
+    "artist": "Ming Wong",
+    "year": "2005",
+    "visual_description": "Four black-and-white images show a man speaking, a man playing a saxophone, a woman speaking, and a woman playing a violin."
+  },
+  "image_sha256": "270c08de3ca65f78acc6433a5867ce8fe4d8f4d2fdf4092e05817f03d708ba93",
+  "retrieved": [
+    {
+      "id": "testimony_witnessing",
+      "title": "Testimony and witnessing: knowledge, credibility and epistemic injustice",
+      "text": "Testimony is a major route through which people learn about history and one another, but its epistemic role raises questions about trust, justification and credibility. Scholarship also examines injustice when a speaker receives less credibility than they deserve. Eyewitness evidence, moral testimony and aesthetic testimony pose different issues. A work that presents a voice or document should therefore be examined for who is speaking, under what conditions and with what claim to knowledge, rather than assumed to provide unmediated truth.",
+      "source": "https://plato.stanford.edu/entries/testimony-episprob/",
+      "status": "source_checked",
+      "similarity": 0.103714
+    },
+    {
+      "id": "v2_capital",
+      "title": "Cultural capital and recognition in institutions",
+      "text": "In Bourdieu's sociology, cultural knowledge acquired through family and education can confer advantages when institutions recognize it. OpenStax describes how implicit expectations in schools reward familiarity with particular codes. An analogous question in a museum is whose prior knowledge an exhibition assumes. An expensive object alone does not show how learned cultural competencies translate into unequal access.",
+      "source": "https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education",
+      "status": "source_checked",
+      "similarity": 0.073127
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.070452
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:07.226256Z",
+    "message": {
+      "role": "assistant",
+      "content": "Four black-and-white images show a man speaking, a man playing a saxophone, a woman speaking, and a woman playing a violin."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1427835583,
+    "load_duration": 2779041,
+    "prompt_eval_count": 1099,
+    "prompt_eval_duration": 1124877000,
+    "eval_count": 29,
+    "eval_duration": 280957000
+  }
+}

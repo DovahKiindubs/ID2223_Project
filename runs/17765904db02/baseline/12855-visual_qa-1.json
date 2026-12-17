@@ -1,0 +1,54 @@
+{
+  "id": "12855-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "what is the dress color of the sitting man?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "Brown",
+  "raw": {
+    "created_at": 1797441336,
+    "id": "resp_03AaJ_2jGVrBgICAAAAAB9aFaGAQG0ejS3iN5Z4gCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Brown"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2jQYrBgICAAAAAB9aFaGAQGYHBr_O3-bDQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 342,
+      "output_tokens": 1,
+      "total_tokens": 343,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

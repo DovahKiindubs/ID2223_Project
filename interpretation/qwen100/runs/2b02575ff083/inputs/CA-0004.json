@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Wall Drawings",
+    "artist": "Sol LeWitt",
+    "year": "1968"
+  },
+  "query": "Wall Drawings Sol LeWitt",
+  "image_sha256": "810d05842d74a2cf10ebbe47a29c489b8531b98d2e683b65e31226b039cc75e8",
+  "retrieved": [
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.164465
+    }
+  ]
+}

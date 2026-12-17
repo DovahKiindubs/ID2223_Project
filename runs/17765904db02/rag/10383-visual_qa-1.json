@@ -1,0 +1,94 @@
+{
+  "id": "10383-visual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Return of the Dove to the Ark",
+    "question": "what is the girl on the left holding?",
+    "catalog_evidence": {
+      "creator": [
+        "John Everett Millais"
+      ],
+      "inception": [
+        "1851"
+      ],
+      "collection": [
+        "Ashmolean Museum"
+      ],
+      "location": [
+        "Ashmolean Museum"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Pre-Raphaelite Brotherhood"
+      ],
+      "genre": [
+        "religious art"
+      ],
+      "depicts": [
+        "Noah's Ark",
+        "woman",
+        "standing",
+        "dress",
+        "blond hair",
+        "waist-length hair",
+        "ponytail",
+        "dove",
+        "olive branch",
+        "kiss",
+        "turtledove",
+        "straw"
+      ],
+      "main subject": [
+        "Wives aboard Noah's Ark"
+      ]
+    }
+  },
+  "image_sha256": "aa8260bd91198358261bf660654a588f80a7ec8efa03fc56957f595c01b0b02f",
+  "source": "https://www.wikidata.org/wiki/Q465894",
+  "answer": "a dove",
+  "raw": {
+    "created_at": 1797441474,
+    "id": "resp_03AaJ_3E13rBgezgAAAAB9aFaGAQGMRGyZyYVH5gCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "a dove"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3FBKrBgezgAAAAB9aFaGAQEork3-fdpbrgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 690,
+      "output_tokens": 2,
+      "total_tokens": 692,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

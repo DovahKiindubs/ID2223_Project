@@ -1,0 +1,75 @@
+{
+  "work": "CA-1339",
+  "arm": "rag",
+  "model": "deepseek-v4-1-flash-261017",
+  "image_sha256": "c83465f47bf17ca0e91f002b19f283396a01482f65e5a7c441fc56929115dd49",
+  "source_ids": [
+    "feminist_art",
+    "sculpture",
+    "body-art"
+  ],
+  "format_retry": 0,
+  "answer": {
+    "I": 3,
+    "B": 3,
+    "M": 2,
+    "P": 2,
+    "C": 1,
+    "G": 0,
+    "V": 1,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 1,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "created_at": 1797464251,
+    "id": "resp_03AaKBN9tGrBUs5wAAAAB9aFaGAQGuvNby-eYbmwCMaxxityUPPeU",
+    "max_output_tokens": 256,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"I\": 3, \"B\": 3, \"M\": 2, \"P\": 2, \"C\": 1, \"G\": 0, \"V\": 1, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 3, \"N\": 1, \"F\": 3, \"S\": 2}"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaKBN95MrBUs5wAAAAB9aFaGAQERq2ytA8_tTwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 1542,
+      "output_tokens": 84,
+      "total_tokens": 1626,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "text": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "store": false
+  }
+}

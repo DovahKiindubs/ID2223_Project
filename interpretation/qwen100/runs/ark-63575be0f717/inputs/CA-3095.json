@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "De lama lâmina (video)",
+    "artist": "Matthew Barney",
+    "year": "2004"
+  },
+  "query": "De lama lâmina (video) Matthew Barney",
+  "image_sha256": "406803376d1d2a4f299bab2fe791660bc0afca17ef19262ce2c08347d6f17468",
+  "retrieved": [
+    {
+      "id": "documentary-photography",
+      "title": "Documentary photography / 纪实照片、选取与观看距离",
+      "text": "纪实摄影记录人物、地点和事件，也可通过选取被忽视的处境介入公共讨论。画面中谁位于中央、什么被裁出边框、照片是否以相同机位组成序列，都会改变证据的用途。拍摄地点和日期有助于定位一次观看，但作者立场、事件前因和现场人物的想法需要其他材料印证。",
+      "source": "https://www.tate.org.uk/art/art-terms/d/documentary-photography",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "street_scene"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "arte_povera",
+      "title": "Arte povera: everyday materials, materiality and commercial value",
+      "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "plant_matter"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "environmental_art",
+      "title": "Environmental art: natural and urban environments, social and political issues",
+      "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+      "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "plant_matter"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Dollah Jawa",
+    "artist": "Faizal Hamdan",
+    "year": "2016",
+    "visual_description": "A black-and-white photograph shows four men. One sits in a chair, another stands to his left, and two others stand to his right. The seated man wears a traditional outfit with a sword, while the standing men wear formal attire."
+  },
+  "image_sha256": "125a5f466a7383df1be0102892407112bcbc8e2342fbdf3e4c59fcbf831e704e",
+  "retrieved": [
+    {
+      "id": "labor_capital",
+      "title": "Marxian analysis: labor, commodity, production, surplus value and class",
+      "text": "In Marx's account, capitalist production advances money to obtain profit, rather than merely exchanging useful objects. His analysis distinguishes workers' labor power from the labor performed and explains surplus value through work beyond that required to reproduce the value of wages. This is an influential theoretical explanation, not a neutral consensus definition of all economic value. An artwork about production, exchange or labor should be related to a documented mechanism rather than read as a critique of capitalism solely because it is sold.",
+      "source": "https://plato.stanford.edu/entries/marx/",
+      "status": "source_checked",
+      "similarity": 0.086296
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.085691
+    },
+    {
+      "id": "v2_police",
+      "title": "Policing mobility under South African pass laws",
+      "text": "South African pass laws made identification and employment documents instruments for regulating Black residents' movement. Under apartheid a missing pass could lead to arrest. Organized resistance included refusal to carry passes. This history explains how a photograph, register or official stamp can acquire coercive force through police enforcement. Connecting a particular document to that system requires its place, date and function.",
+      "source": "https://sahistory.org.za/article/pass-laws-south-africa-1800-1994",
+      "status": "source_checked",
+      "similarity": 0.072056
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:47.535804Z",
+    "message": {
+      "role": "assistant",
+      "content": "A black-and-white photograph shows four men. One sits in a chair, another stands to his left, and two others stand to his right. The seated man wears a traditional outfit with a sword, while the standing men wear formal attire."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1615140500,
+    "load_duration": 3737917,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1122627000,
+    "eval_count": 49,
+    "eval_duration": 461990000
+  }
+}

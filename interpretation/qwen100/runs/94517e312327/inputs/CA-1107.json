@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Houston, Texas",
+    "artist": "Garry Winogrand",
+    "year": "1977",
+    "visual_description": "A group of dancers in mid-air, performing a synchronized routine. They wear dark outfits with some text visible. The background shows an indoor arena with a scoreboard and seating."
+  },
+  "image_sha256": "8582e56c3e31c5209ad5307e7eab0f6600b07d94bd2ebc26e537f239c8e7715a",
+  "retrieved": [
+    {
+      "id": "v2_pollution",
+      "title": "Air pollution and pathways of exposure",
+      "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+      "source": "https://www.who.int/health-topics/air-pollution",
+      "status": "source_checked",
+      "similarity": 0.272934
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.060525
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.053415
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:47.929056Z",
+    "message": {
+      "role": "assistant",
+      "content": "A group of dancers in mid-air, performing a synchronized routine. They wear dark outfits with some text visible. The background shows an indoor arena with a scoreboard and seating."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1469554875,
+    "load_duration": 3661458,
+    "prompt_eval_count": 1099,
+    "prompt_eval_duration": 1108057000,
+    "eval_count": 35,
+    "eval_duration": 336188000
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Difficult to Birth",
+    "artist": "Feng Qianyu",
+    "year": "2002"
+  },
+  "query": "Difficult to Birth Feng Qianyu",
+  "image_sha256": "378ac73abd0cb0eb02971f9f906fb785bffc7ecc043cec0438f597c7a3a63bc3",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.137192
+    }
+  ]
+}

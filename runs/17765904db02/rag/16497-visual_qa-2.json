@@ -1,0 +1,86 @@
+{
+  "id": "16497-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Persistence of Memory",
+    "question": "what is the color of the sand",
+    "catalog_evidence": {
+      "creator": [
+        "Salvador Dalí"
+      ],
+      "inception": [
+        "1931"
+      ],
+      "collection": [
+        "Museum of Modern Art"
+      ],
+      "location": [
+        "Museum of Modern Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "surrealism"
+      ],
+      "genre": [
+        "landscape painting",
+        "still life"
+      ],
+      "depicts": [
+        "watch",
+        "ant",
+        "cliff"
+      ],
+      "country of origin": [
+        "Spain"
+      ]
+    }
+  },
+  "image_sha256": "476e77f105a4af3ef179a78a4b94f7c1cc54ee3a9fffe98676ba1b8caffae8c9",
+  "source": "https://www.wikidata.org/wiki/Q25729",
+  "answer": "Brown",
+  "raw": {
+    "created_at": 1797441297,
+    "id": "resp_03AaJ_2ZfFrBUNKQAAAAB9aFaGAQIpwFAn4y21cQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Brown"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2ZqnrBUNKQAAAAB9aFaGAQKXu7S5L6wQSQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 404,
+      "output_tokens": 1,
+      "total_tokens": 405,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

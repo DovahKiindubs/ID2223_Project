@@ -1,0 +1,39 @@
+{
+  "work": "CA-0286",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "a6c38af6606b585480aab940226e5bc283fd471c18ca7dcc497f632a068c4164",
+  "source_ids": [],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 3,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T23:19:00.682254Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 3,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 0,\n  \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2422461916,
+    "load_duration": 2528750,
+    "prompt_eval_count": 1954,
+    "prompt_eval_duration": 1249745000,
+    "eval_count": 101,
+    "eval_duration": 1147124000
+  }
+}

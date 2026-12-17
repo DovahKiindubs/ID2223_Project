@@ -1,0 +1,28 @@
+{
+  "id": "7748-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "who historians attribute this painting to?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": null,
+  "answer": "Jan Vermeer",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:42.844922Z",
+    "message": {
+      "role": "assistant",
+      "content": "Jan Vermeer"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 158296208,
+    "load_duration": 2847208,
+    "prompt_eval_count": 1243,
+    "prompt_eval_duration": 85018000,
+    "eval_count": 4,
+    "eval_duration": 52355000
+  }
+}

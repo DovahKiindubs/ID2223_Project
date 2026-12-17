@@ -1,0 +1,101 @@
+﻿work,title,model,cards,mae_baseline,mae_rag
+CA-0004,Wall Drawings,deepseek,"Conceptual art: idea, art object, medium and value | Op art / 光学图形、重复与感知 | Abstract art / 抽象形式与再现的边界",0.2857142857142857,0.35714285714285715
+CA-0006,Shapolsky et al.,deepseek,"Archive / 档案、陈列与事件留存 | Documentary photography / 纪实照片、选取与观看距离 | Testimony and witnessing: knowledge, credibility and epistemic injustice",0.7142857142857143,0.6428571428571429
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,"Institutional critique: museums, authority, funding and legitimacy | Southeast Asian contemporary art and public collections | Cultural capital and recognition in institutions",0.7142857142857143,0.42857142857142855
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,"Portrait / 肖像中的姿态、观看者与地位 | Appropriation: pre-existing images, originality, authenticity and authorship | Conceptual art: idea, art object, medium and value",0.5714285714285714,0.6428571428571429
+CA-0018,Silueta Series,deepseek,"Land art: earthworks, landscape, site, photographs and maps | Site-specific / 场所特定性：地点改变了什么 | Arte povera: everyday materials, materiality and commercial value",0.9285714285714286,1
+CA-0021,Infinity Mirror Rooms,deepseek,"Installation art: space, audience, immersion and aesthetic experience | Conceptual art: idea, art object, medium and value | Institutional critique: museums, authority, funding and legitimacy",0.7857142857142857,0.6428571428571429
+CA-0025,From the Freud Museum,deepseek,"Readymade / 现成品、选择与展示情境 | Archive / 档案、陈列与事件留存 | Conceptual art: idea, art object, medium and value",1,0.9285714285714286
+CA-0026,House,deepseek,"Site-specific / 场所特定性：地点改变了什么 | Land art: earthworks, landscape, site, photographs and maps | Sculpture / 雕塑形体与制作痕迹",1,0.8571428571428571
+CA-0028,Untitled (Your body is a battleground),deepseek,"Feminist art: gender, representation, canon and social expectations | Photomontage / 摄影蒙太奇与图文编辑 | Portrait / 肖像中的姿态、观看者与地位",0.7857142857142857,0.7857142857142857
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,"Body art / 身体作为材料及行动的记录 | Performance art: body, action, presence and documentation | Identity politics: race, gender, belonging and representation",0.5714285714285714,0.42857142857142855
+CA-0036,Wheatfield - A Confrontation,deepseek,"Site-specific / 场所特定性：地点改变了什么 | Land art: earthworks, landscape, site, photographs and maps | Environmental art: natural and urban environments, social and political issues",1.0714285714285714,1.0714285714285714
+CA-0039,Home Within Home,deepseek,"Institutional critique: museums, authority, funding and legitimacy | Site-specific / 场所特定性：地点改变了什么 | Ruins, picturesque decay and abrupt destruction",0.7857142857142857,0.8571428571428571
+CA-0040,Where We Come From,deepseek,"Archive / 档案、陈列与事件留存 | Documentary photography / 纪实照片、选取与观看距离 | Testimony and witnessing: knowledge, credibility and epistemic injustice",1.2857142857142858,1.2857142857142858
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,"Conceptual art: idea, art object, medium and value | Assemblage / 现成部件的拼装与原有用途 | Institutional critique: museums, authority, funding and legitimacy",1,0.9285714285714286
+CA-0042,Atrabiliarios,deepseek,"Relief / 从平面浮起：表面、厚度与阴影 | Installation art: space, audience, immersion and aesthetic experience | Institutional critique: museums, authority, funding and legitimacy",0.9285714285714286,0.9285714285714286
+CA-0043,Light Sentence,deepseek,"Installation art: space, audience, immersion and aesthetic experience | Relief / 从平面浮起：表面、厚度与阴影 | Institutional critique: museums, authority, funding and legitimacy",0.5714285714285714,0.6428571428571429
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,"Public art / 公共场地、纪念与可接近性 | Site-specific / 场所特定性：地点改变了什么 | Socially engaged practice: community, collaboration, care and pedagogy",0.9285714285714286,0.7857142857142857
+CA-0048,Tatlin's Whisper #6,deepseek,"Public art / 公共场地、纪念与可接近性 | Socially engaged practice: community, collaboration, care and pedagogy | Sound art / 声音作为空间材料",1,0.7857142857142857
+CA-0051,Bataille Monument,deepseek,"Public art / 公共场地、纪念与可接近性 | Interactive art / 观众输入与系统响应 | Relational aesthetics: human relations, facilitation and interaction",1.1428571428571428,0.9285714285714286
+CA-0052,TV Buddha,deepseek,"Cybernetics, feedback and control | Video / 录像、回路与展陈",0.5,0.42857142857142855
+CA-0429,Volunteer,deepseek,Collage / 拼贴：剪取、接缝与重新组合 | Pop art and the imagery of consumption | Photomontage / 摄影蒙太奇与图文编辑,0.8571428571428571,0.8571428571428571
+CA-0433,Lace Curtain for Mayor Daley,deepseek,"Installation art: space, audience, immersion and aesthetic experience | Sculpture / 雕塑形体与制作痕迹",0.6428571428571429,0.5714285714285714
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,Collage / 拼贴：剪取、接缝与重新组合 | Photomontage / 摄影蒙太奇与图文编辑 | Abstract art / 抽象形式与再现的边界,0.7857142857142857,0.7142857142857143
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,"Relief / 从平面浮起：表面、厚度与阴影 | Form at the scale of an object and within an image | Censorship, removal and public access",0.42857142857142855,0.35714285714285715
+CA-0532,Albino,deepseek,Portrait / 肖像中的姿态、观看者与地位 | Monochrome / 单色表面与可见差异,0.7142857142857143,0.7142857142857143
+CA-0570,Pitheads–Perspective Views,deepseek,"Documentary photography / 纪实照片、选取与观看距离 | Environmental art: natural and urban environments, social and political issues | Marxian analysis: labor, commodity, production, surplus value and class",0.35714285714285715,0.5
+CA-0577,Ochún,deepseek,"Installation art: space, audience, immersion and aesthetic experience | Video / 录像、回路与展陈 | Sound art / 声音作为空间材料",1.0714285714285714,0.8571428571428571
+CA-0604,Monk (Mönch),deepseek,Monochrome / 单色表面与可见差异 | Portrait / 肖像中的姿态、观看者与地位 | Sculpture / 雕塑形体与制作痕迹,0.7142857142857143,0.5
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,"Digital art: computation, image production, artificial intelligence and interaction | Kinetic art / 运动机构、空气与时间变化 | Performance art: body, action, presence and documentation",0.6428571428571429,0.6428571428571429
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,Site-specific / 场所特定性：地点改变了什么 | Portrait / 肖像中的姿态、观看者与地位 | Body art / 身体作为材料及行动的记录,0.7142857142857143,0.7142857142857143
+CA-0667,Untitled,deepseek,Monochrome / 单色表面与可见差异 | Form at the scale of an object and within an image | Abstract art / 抽象形式与再现的边界,0.42857142857142855,0.5714285714285714
+CA-0705,Bather/Night,deepseek,"Body art / 身体作为材料及行动的记录 | Performance art: body, action, presence and documentation | Feminist art: gender, representation, canon and social expectations",0.5,0.7142857142857143
+CA-0782,Untitled,deepseek,Abstract art / 抽象形式与再现的边界 | Op art / 光学图形、重复与感知 | Form at the scale of an object and within an image,0.07142857142857142,0.07142857142857142
+CA-0784,Reef,deepseek,"Arte povera: everyday materials, materiality and commercial value | Form at the scale of an object and within an image | Sculpture / 雕塑形体与制作痕迹",0.7142857142857143,0.7142857142857143
+CA-0828,Women and Dog,deepseek,"Assemblage / 现成部件的拼装与原有用途 | Body art / 身体作为材料及行动的记录 | Identity politics: race, gender, belonging and representation",0.5714285714285714,0.5
+CA-0842,Metro-Goldwyn-Mayer,deepseek,"Video / 录像、回路与展陈 | Appropriation: pre-existing images, originality, authenticity and authorship | Pop art and the imagery of consumption",0.6428571428571429,0.6428571428571429
+CA-0845,The Holy Artwork,deepseek,"Performance art: body, action, presence and documentation | Socially engaged practice: community, collaboration, care and pedagogy | Body art / 身体作为材料及行动的记录",0.7857142857142857,0.8571428571428571
+CA-0900,Skinny Woman,deepseek,Portrait / 肖像中的姿态、观看者与地位 | Documentary photography / 纪实照片、选取与观看距离,0.5,0.42857142857142855
+CA-0909,Untitled,deepseek,"Op art / 光学图形、重复与感知 | Conceptual art: idea, art object, medium and value | Digital art: computation, image production, artificial intelligence and interaction",0.35714285714285715,0.35714285714285715
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,"Conceptual art: idea, art object, medium and value | Abstract art / 抽象形式与再现的边界 | Arte povera: everyday materials, materiality and commercial value",0.35714285714285715,0.42857142857142855
+CA-1007,Munir,deepseek,"Testimony and witnessing: knowledge, credibility and epistemic injustice | Archive / 档案、陈列与事件留存 | Documentary photography / 纪实照片、选取与观看距离",1,1.1428571428571428
+CA-1049,Ken Moody and Robert Sherman,deepseek,Portrait / 肖像中的姿态、观看者与地位 | Monochrome / 单色表面与可见差异,0.7857142857142857,0.7857142857142857
+CA-1062,"Desire, Despair",deepseek,"Relief / 从平面浮起：表面、厚度与阴影 | Feminist art: gender, representation, canon and social expectations | Photomontage / 摄影蒙太奇与图文编辑",0.6428571428571429,0.7142857142857143
+CA-1107,"Houston, Texas",deepseek,"Documentary photography / 纪实照片、选取与观看距离 | Body art / 身体作为材料及行动的记录 | Performance art: body, action, presence and documentation",0.8571428571428571,0.2857142857142857
+CA-1137,Untitled (Shanty),deepseek,Sculpture / 雕塑形体与制作痕迹 | Form at the scale of an object and within an image | Site-specific / 场所特定性：地点改变了什么,0.7142857142857143,0.8571428571428571
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,Portrait / 肖像中的姿态、观看者与地位 | Documentary photography / 纪实照片、选取与观看距离,0.6428571428571429,0.7142857142857143
+CA-1208,The Abandoned,deepseek,"Installation art: space, audience, immersion and aesthetic experience | Site-specific / 场所特定性：地点改变了什么 | Ruins, picturesque decay and abrupt destruction",1.4285714285714286,1.3571428571428572
+CA-1209,Difficult to Birth,deepseek,"Collage / 拼贴：剪取、接缝与重新组合 | Conceptual art: idea, art object, medium and value | Photomontage / 摄影蒙太奇与图文编辑",1.2857142857142858,1.0714285714285714
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,Video / 录像、回路与展陈 | Assemblage / 现成部件的拼装与原有用途 | Archive / 档案、陈列与事件留存,1.1428571428571428,1.2142857142857142
+CA-1271,Stratégie en chambre,deepseek,Assemblage / 现成部件的拼装与原有用途 | Collage / 拼贴：剪取、接缝与重新组合 | Archive / 档案、陈列与事件留存,1.2142857142857142,1.1428571428571428
+CA-1293,Ice · 96 Central China,deepseek,"Public art / 公共场地、纪念与可接近性 | Body art / 身体作为材料及行动的记录 | Performance art: body, action, presence and documentation",1.5,1.3571428571428572
+CA-1339,Obsessive Memories,deepseek,"Feminist art: gender, representation, canon and social expectations | Sculpture / 雕塑形体与制作痕迹 | Body art / 身体作为材料及行动的记录",1,0.8571428571428571
+CA-1432,Coffin Paint 070329,deepseek,"Conceptual art: idea, art object, medium and value | Op art / 光学图形、重复与感知 | Abstract art / 抽象形式与再现的边界",0.35714285714285715,0.42857142857142855
+CA-1508,Shangri-La,deepseek,Documentary photography / 纪实照片、选取与观看距离 | Form at the scale of an object and within an image,1.0714285714285714,1
+CA-1517,Lighting Object T,deepseek,"Form at the scale of an object and within an image | Conceptual art: idea, art object, medium and value | Digital art: computation, image production, artificial intelligence and interaction",0.35714285714285715,0.42857142857142855
+CA-1526,Four Malay Stories,deepseek,"Performance art: body, action, presence and documentation | Identity politics: race, gender, belonging and representation | Photomontage / 摄影蒙太奇与图文编辑",0.9285714285714286,0.8571428571428571
+CA-1574,"Fire Painting, Butterfly",deepseek,Abstract art / 抽象形式与再现的边界 | Collage / 拼贴：剪取、接缝与重新组合 | The human condition in existential thought,0.5714285714285714,0.6428571428571429
+CA-1652,Sargasso,deepseek,"Conceptual art: idea, art object, medium and value | Relief / 从平面浮起：表面、厚度与阴影",0.8571428571428571,0.7857142857142857
+CA-1699,Glass Doors,deepseek,"Conceptual art: idea, art object, medium and value | Op art / 光学图形、重复与感知",0.5714285714285714,0.6428571428571429
+CA-1745,Centrifuge,deepseek,"Installation art: space, audience, immersion and aesthetic experience | Video / 录像、回路与展陈 | Digital art: computation, image production, artificial intelligence and interaction",0.7857142857142857,0.7857142857142857
+CA-1858,Sémaphora III,deepseek,Kinetic art / 运动机构、空气与时间变化 | Relief / 从平面浮起：表面、厚度与阴影 | Assemblage / 现成部件的拼装与原有用途,0.5,0.5714285714285714
+CA-1886,Les larmes d'acier,deepseek,"Installation art: space, audience, immersion and aesthetic experience | Conceptual art: idea, art object, medium and value | Video / 录像、回路与展陈",0.8571428571428571,0.7857142857142857
+CA-1887,Les Pissenlits,deepseek,"Interactive art / 观众输入与系统响应 | Relational aesthetics: human relations, facilitation and interaction | Video / 录像、回路与展陈",0.6428571428571429,0.21428571428571427
+CA-1898,Television Delivers People,deepseek,"Appropriation: pre-existing images, originality, authenticity and authorship | Monochrome / 单色表面与可见差异 | Video / 录像、回路与展陈",0.5,0.42857142857142855
+CA-1936,Poetry Machine,deepseek,"Video / 录像、回路与展陈 | Internet and software art: network, browser, interface and virtuality | Installation art: space, audience, immersion and aesthetic experience",0.7857142857142857,0.8571428571428571
+CA-1956,migrtaion,deepseek,"Internet and software art: network, browser, interface and virtuality | Appropriation: pre-existing images, originality, authenticity and authorship | Digital art: computation, image production, artificial intelligence and interaction",1.2857142857142858,1.1428571428571428
+CA-1973,GTX,deepseek,Sculpture / 雕塑形体与制作痕迹 | Form at the scale of an object and within an image,0.7857142857142857,0.7142857142857143
+CA-1974,Gaussian-Quadratic,deepseek,"Abstract art / 抽象形式与再现的边界 | Conceptual art: idea, art object, medium and value | Op art / 光学图形、重复与感知",0.21428571428571427,0.2857142857142857
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,"Digital art: computation, image production, artificial intelligence and interaction | Machine vision and making images actionable",0.7857142857142857,0.5714285714285714
+CA-2043,Sculpturing a Peace Monument,deepseek,"Digital art: computation, image production, artificial intelligence and interaction | Documentary photography / 纪实照片、选取与观看距离 | Ruins, picturesque decay and abrupt destruction",0.7857142857142857,1.0714285714285714
+CA-2045,Liquid Views,deepseek,"Interactive art / 观众输入与系统响应 | Relational aesthetics: human relations, facilitation and interaction | Cybernetics, feedback and control",0.5,0.5
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,"Kinetic art / 运动机构、空气与时间变化 | Digital art: computation, image production, artificial intelligence and interaction | Installation art: space, audience, immersion and aesthetic experience",0.6428571428571429,0.5
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,Photomontage / 摄影蒙太奇与图文编辑 | Abstract art / 抽象形式与再现的边界 | Body art / 身体作为材料及行动的记录,0.6428571428571429,0.6428571428571429
+CA-0172,Untitled (Vessel),deepseek,Sculpture / 雕塑形体与制作痕迹 | Form at the scale of an object and within an image | Monochrome / 单色表面与可见差异,0.7857142857142857,0.7142857142857143
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,Sculpture / 雕塑形体与制作痕迹,0.6428571428571429,0.7857142857142857
+CA-0210,Paradise for a Tourist Brochure,deepseek,Photomontage / 摄影蒙太奇与图文编辑 | Archive / 档案、陈列与事件留存 | Collage / 拼贴：剪取、接缝与重新组合,1,0.9285714285714286
+CA-0249,Badge of Honor,deepseek,"Monochrome / 单色表面与可见差异 | Portrait / 肖像中的姿态、观看者与地位 | Performance art: body, action, presence and documentation",1.3571428571428572,1.1428571428571428
+CA-0250,The Elevated Wetlands,deepseek,"Environmental art: natural and urban environments, social and political issues | Site-specific / 场所特定性：地点改变了什么 | Arte povera: everyday materials, materiality and commercial value",0.5,0.7857142857142857
+CA-0286,Panorama of Mount Lu,deepseek,"Testimony and witnessing: knowledge, credibility and epistemic injustice | Loss, mourning and bereavement",0.6428571428571429,0.6428571428571429
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,"Conceptual art: idea, art object, medium and value | Op art / 光学图形、重复与感知 | The human condition in existential thought",0.9285714285714286,0.7857142857142857
+CA-3041,Controlled Series,deepseek,"Assemblage / 现成部件的拼装与原有用途 | Conceptual art: idea, art object, medium and value | Readymade / 现成品、选择与展示情境",0.7857142857142857,0.7142857142857143
+CA-3043,Dollah Jawa,deepseek,"Archive / 档案、陈列与事件留存 | Personal and collective memory: recollection, history and external records | Testimony and witnessing: knowledge, credibility and epistemic injustice",0.7857142857142857,0.7857142857142857
+CA-3044,Elephant Utopia,deepseek,"Abstract art / 抽象形式与再现的边界 | Op art / 光学图形、重复与感知 | Conceptual art: idea, art object, medium and value",0.5714285714285714,0.5714285714285714
+CA-3047,Hut Tep Soda Chan,deepseek,"Feminist art: gender, representation, canon and social expectations | Assemblage / 现成部件的拼装与原有用途 | Archive / 档案、陈列与事件留存",1.0714285714285714,1.0714285714285714
+CA-3049,Illusion,deepseek,"Feminist art: gender, representation, canon and social expectations | Identity politics: race, gender, belonging and representation",1,1
+CA-3052,Life Circuit,deepseek,"Cybernetics, feedback and control | Body art / 身体作为材料及行动的记录 | Video / 录像、回路与展陈",0.7857142857142857,0.6428571428571429
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,"Diaspora and cultural belonging | Displacement within national borders | Immigration: borders, exclusion, citizenship, refugees and sovereignty",0.5,0.6428571428571429
+CA-3080,World Class Society,deepseek,"Performance art: body, action, presence and documentation | Body art / 身体作为材料及行动的记录 | Portrait / 肖像中的姿态、观看者与地位",1.0714285714285714,1.1428571428571428
+CA-2598,Serie Venecia 19,deepseek,Kinetic art / 运动机构、空气与时间变化 | Sculpture / 雕塑形体与制作痕迹,0.6428571428571429,0.7142857142857143
+CA-2608,Groc,deepseek,Monochrome / 单色表面与可见差异 | Relief / 从平面浮起：表面、厚度与阴影 | Form at the scale of an object and within an image,0.21428571428571427,0.21428571428571427
+CA-2614,Réserve de Suisses morts,deepseek,"Conceptual art: idea, art object, medium and value | Readymade / 现成品、选择与展示情境 | Installation art: space, audience, immersion and aesthetic experience",1.1428571428571428,1
+CA-2680,The Soft Cube,deepseek,Monochrome / 单色表面与可见差异 | Form at the scale of an object and within an image | Archive / 档案、陈列与事件留存,0.35714285714285715,0.35714285714285715
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,"Arte povera: everyday materials, materiality and commercial value",0.7857142857142857,0.8571428571428571
+CA-2710,París,deepseek,Portrait / 肖像中的姿态、观看者与地位 | Abstract art / 抽象形式与再现的边界 | Collage / 拼贴：剪取、接缝与重新组合,0.14285714285714285,0.21428571428571427
+CA-3082,Apenas depois da chuva,deepseek,"Site-specific / 场所特定性：地点改变了什么 | Land art: earthworks, landscape, site, photographs and maps | Sculpture / 雕塑形体与制作痕迹",0.5,0.5
+CA-3095,De lama lâmina (video),deepseek,"Documentary photography / 纪实照片、选取与观看距离 | Arte povera: everyday materials, materiality and commercial value | Environmental art: natural and urban environments, social and political issues",1,0.8571428571428571
+CA-3098,Marcados,deepseek,"Archive / 档案、陈列与事件留存 | Portrait / 肖像中的姿态、观看者与地位 | Privacy and surveillance: visibility, data profiling, autonomy and public space",0.9285714285714286,0.9285714285714286
+CA-3100,Forty Part Motet,deepseek,"Sound art / 声音作为空间材料 | Installation art: space, audience, immersion and aesthetic experience | Relational aesthetics: human relations, facilitation and interaction",0.42857142857142855,0.5
+CA-3128,Piscina,deepseek,"Land art: earthworks, landscape, site, photographs and maps | Site-specific / 场所特定性：地点改变了什么 | Op art / 光学图形、重复与感知",1.0714285714285714,1
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,"Environmental art: natural and urban environments, social and political issues | Site-specific / 场所特定性：地点改变了什么 | Form at the scale of an object and within an image",0.8571428571428571,0.9285714285714286

@@ -1,0 +1,43 @@
+{
+  "work": "CA-1062",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "c85944aa590ee7a9de7a4f492185e21ce2d3dc32381780e3f465c3cf5824853e",
+  "source_ids": [
+    "relief",
+    "feminist_art",
+    "photomontage"
+  ],
+  "answer": {
+    "I": 2,
+    "B": 2,
+    "M": 2,
+    "P": 2,
+    "C": 2,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 2,
+    "F": 4,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T23:27:07.067474Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"I\": 2, \"B\": 2, \"M\": 2, \"P\": 2, \"C\": 2, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 4, \"N\": 2, \"F\": 4, \"S\": 2}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1938871416,
+    "load_duration": 1996041,
+    "prompt_eval_count": 2240,
+    "prompt_eval_duration": 328702000,
+    "eval_count": 85,
+    "eval_duration": 1573312000
+  }
+}

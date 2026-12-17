@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "Ice · 96 Central China",
+    "artist": "Wang Jin",
+    "year": "1996"
+  },
+  "query": "Ice · 96 Central China Wang Jin",
+  "image_sha256": "69bc39e42053cf22e4977c1dabb8f402760b45d6a6e029eb6dc23f9f1b43f1a1",
+  "retrieved": [
+    {
+      "id": "v2_geo",
+      "title": "Anthropocene in geoscience and cultural analysis",
+      "text": "In 2024 the International Union of Geological Sciences and the International Commission on Stratigraphy approved the rejection of a proposed formal Anthropocene Epoch. Their statement also recognizes the term's continuing use to discuss human impacts on the Earth system. In an artistic context, planetary changes and human agency can be central to the term even when a work makes no stratigraphic claim.",
+      "source": "https://stratigraphy.org/news/152",
+      "status": "source_checked",
+      "similarity": 0.152014
+    },
+    {
+      "id": "environmental_ethics",
+      "title": "Environmental ethics: nonhuman value, sustainability and environmental justice",
+      "text": "Environmental ethics considers human moral relationships with environments and nonhuman life. A central distinction is between instrumental value, as a means to another end, and intrinsic value, as an end in itself. Debates connect ecological concerns to sustainability, poverty and the distribution of environmental benefits and harms. Valuing nonhuman entities does not itself prove that they possess agency; those are different questions. These ethical frameworks should not be used as substitutes for scientific claims about particular environmental processes.",
+      "source": "https://plato.stanford.edu/entries/ethics-environmental/",
+      "status": "source_checked",
+      "similarity": 0.126441
+    }
+  ]
+}

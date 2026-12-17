@@ -1,0 +1,28 @@
+{
+  "id": "11038-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Regatta at Sainte-Adresse",
+    "question": "is there a boat on the beach?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c9607b3f9658c8c9d4f2e609cc689412ef9daeaf88a5c09b64e8cff125c354b5",
+  "source": null,
+  "answer": "yes",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:47.651386Z",
+    "message": {
+      "role": "assistant",
+      "content": "yes"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 123329250,
+    "load_duration": 2953875,
+    "prompt_eval_count": 1199,
+    "prompt_eval_duration": 82412000,
+    "eval_count": 2,
+    "eval_duration": 17951000
+  }
+}

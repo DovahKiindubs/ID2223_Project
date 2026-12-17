@@ -1,0 +1,28 @@
+{
+  "id": "9449-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Portrait of Caroline Murat, Queen of Naples",
+    "question": "when the painting was rediscovered?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3c4e324ea3061c40372ebce117048b07f0bca75c355a2c2b347f42823bb4a8a7",
+  "source": null,
+  "answer": "1930",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:07.024817Z",
+    "message": {
+      "role": "assistant",
+      "content": "1930"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 104500375,
+    "load_duration": 3882583,
+    "prompt_eval_count": 1189,
+    "prompt_eval_duration": 46568000,
+    "eval_count": 5,
+    "eval_duration": 36951000
+  }
+}

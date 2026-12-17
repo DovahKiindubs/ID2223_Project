@@ -1,0 +1,81 @@
+{
+  "id": "10778-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "what is the skin color of the woman in the background?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1863"
+      ],
+      "collection": [
+        "Musée d'Orsay"
+      ],
+      "location": [
+        "Musée d'Orsay"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "French Realism"
+      ],
+      "genre": [
+        "nude"
+      ],
+      "depicts": [
+        "Victorine Meurent",
+        "Laure"
+      ]
+    }
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": "https://www.wikidata.org/wiki/Q737062",
+  "answer": "Black",
+  "raw": {
+    "created_at": 1797441452,
+    "id": "resp_03AaJ_2_edrBgo3AAAAAB9aFaGAQKtz4OkdhLeEACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Black"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2_pLrBgo3AAAAAB9aFaGAQJjbQBjwbbJIgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 589,
+      "output_tokens": 1,
+      "total_tokens": 590,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

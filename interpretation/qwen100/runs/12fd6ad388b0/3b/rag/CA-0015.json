@@ -1,0 +1,43 @@
+{
+  "work": "CA-0015",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "2d25fce97bfd71c1e0f05786ced9cf9e6b7c3b1439e6a58ccc3ea09792577a46",
+  "source_ids": [
+    "portrait",
+    "appropriation",
+    "conceptual_art"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 4,
+    "S": 4
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T23:22:13.307829Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 4, \"S\": 4\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2657879167,
+    "load_duration": 5632542,
+    "prompt_eval_count": 2571,
+    "prompt_eval_duration": 1709645000,
+    "eval_count": 88,
+    "eval_duration": 906090000
+  }
+}

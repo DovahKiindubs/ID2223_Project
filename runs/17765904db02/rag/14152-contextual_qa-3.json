@@ -1,0 +1,94 @@
+{
+  "id": "14152-contextual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "August Blue",
+    "question": "where was the painting exhibited?",
+    "catalog_evidence": {
+      "creator": [
+        "Henry Scott Tuke"
+      ],
+      "inception": [
+        "1890s (qualified date)"
+      ],
+      "collection": [
+        "Tate",
+        "National Gallery"
+      ],
+      "location": [
+        "Tate"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Newlyn School"
+      ],
+      "genre": [
+        "marine art",
+        "genre art"
+      ],
+      "depicts": [
+        "young adult man",
+        "sea",
+        "fishing",
+        "fishing vessel",
+        "fishing net",
+        "cloud",
+        "bather",
+        "nudity",
+        "outdoor",
+        "bathing"
+      ],
+      "country of origin": [
+        "United Kingdom of Great Britain and Ireland"
+      ]
+    }
+  },
+  "image_sha256": "e1a1f60fb77dac51839b405ccdd8c23f536cd1a420ad61c14866df2b7a933448",
+  "source": "https://www.wikidata.org/wiki/Q4820652",
+  "answer": "Tate",
+  "raw": {
+    "created_at": 1797441366,
+    "id": "resp_03AaJ_2qdurBds0QAAAAB9aFaGAQG3A5pWCfNsEgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Tate"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2qpZrBds0QAAAAB9aFaGAQGZPJDqEimZjACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 635,
+      "output_tokens": 2,
+      "total_tokens": 637,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

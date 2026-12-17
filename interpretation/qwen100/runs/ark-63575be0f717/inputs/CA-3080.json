@@ -1,0 +1,69 @@
+{
+  "fields": {
+    "title": "World Class Society",
+    "artist": "Lee Wen",
+    "year": "1999"
+  },
+  "query": "World Class Society Lee Wen",
+  "image_sha256": "843b401c6791b7031993769fb771f2b1603caa0247656239ed92942c5a5000e0",
+  "retrieved": [
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "score": 7.5112,
+      "trace": {
+        "visible_features": [
+          "body_action",
+          "frame_sequence"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "body-art",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "body-art",
+      "title": "Body art / 身体作为材料及行动的记录",
+      "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+      "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+      "score": 4.7203,
+      "trace": {
+        "visible_features": [
+          "body_action"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "performance",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "portrait",
+      "title": "Portrait / 肖像中的姿态、观看者与地位",
+      "text": "肖像通过身体朝向、衣着、视点、尺度和背景塑造人物的公共形象。低视点和昂首姿态可能来自权力肖像的惯例；同一姿态换到另一位模特身上，意义可能改变。单人特写也可以只研究光照、轮廓或相似性。应区别人物自我呈现、作者的构图决定与观者猜测的人物心理。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/portrait",
+      "score": 4.2277,
+      "trace": {
+        "visible_features": [
+          "front_pose"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "documentary-photography",
+          "relation": "compare"
+        }
+      }
+    }
+  ]
+}

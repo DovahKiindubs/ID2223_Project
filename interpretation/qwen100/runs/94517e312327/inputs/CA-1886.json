@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Les larmes d'acier",
+    "artist": "Marie-Jo Lafontaine",
+    "year": "1987",
+    "visual_description": "A black, geometric structure with multiple small screens displaying images of people. The screens are arranged in a grid pattern, creating a visual effect of a large, segmented screen. The structure is supported by metal beams and has a modern, industrial aesthetic."
+  },
+  "image_sha256": "f5b7975001de4c0d748a180aa8e116316c63069e821867b96e1975764957bfe6",
+  "retrieved": [
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.106016
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.078871
+    },
+    {
+      "id": "appropriation",
+      "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+      "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+      "status": "source_checked",
+      "similarity": 0.070609
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:16.993273Z",
+    "message": {
+      "role": "assistant",
+      "content": "A black, geometric structure with multiple small screens displaying images of people. The screens are arranged in a grid pattern, creating a visual effect of a large, segmented screen. The structure is supported by metal beams and has a modern, industrial aesthetic."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1704994667,
+    "load_duration": 3695208,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1177262000,
+    "eval_count": 50,
+    "eval_duration": 500612000
+  }
+}

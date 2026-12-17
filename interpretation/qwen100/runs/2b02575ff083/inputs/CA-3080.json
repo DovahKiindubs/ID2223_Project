@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "World Class Society",
+    "artist": "Lee Wen",
+    "year": "1999"
+  },
+  "query": "World Class Society Lee Wen",
+  "image_sha256": "843b401c6791b7031993769fb771f2b1603caa0247656239ed92942c5a5000e0",
+  "retrieved": [
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.134788
+    },
+    {
+      "id": "labor_capital",
+      "title": "Marxian analysis: labor, commodity, production, surplus value and class",
+      "text": "In Marx's account, capitalist production advances money to obtain profit, rather than merely exchanging useful objects. His analysis distinguishes workers' labor power from the labor performed and explains surplus value through work beyond that required to reproduce the value of wages. This is an influential theoretical explanation, not a neutral consensus definition of all economic value. An artwork about production, exchange or labor should be related to a documented mechanism rather than read as a critique of capitalism solely because it is sold.",
+      "source": "https://plato.stanford.edu/entries/marx/",
+      "status": "source_checked",
+      "similarity": 0.094872
+    }
+  ]
+}

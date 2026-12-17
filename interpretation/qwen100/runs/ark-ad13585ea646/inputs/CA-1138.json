@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",
+    "artist": "Richard Avedon",
+    "year": "1980, printed 1985"
+  },
+  "query": "Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80 Richard Avedon",
+  "image_sha256": "6f5740f336e3fe399308f8af7f57a9d20c9f772f0233ffb611e371f69ee2e196",
+  "retrieved": [
+    {
+      "id": "portrait",
+      "title": "Portrait / 肖像中的姿态、观看者与地位",
+      "text": "肖像通过身体朝向、衣着、视点、尺度和背景塑造人物的公共形象。低视点和昂首姿态可能来自权力肖像的惯例；同一姿态换到另一位模特身上，意义可能改变。单人特写也可以只研究光照、轮廓或相似性。应区别人物自我呈现、作者的构图决定与观者猜测的人物心理。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/portrait",
+      "score": 12.9412,
+      "trace": {
+        "visible_features": [
+          "front_pose",
+          "plain_backdrop",
+          "single_portrait"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "documentary-photography",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "documentary-photography",
+      "title": "Documentary photography / 纪实照片、选取与观看距离",
+      "text": "纪实摄影记录人物、地点和事件，也可通过选取被忽视的处境介入公共讨论。画面中谁位于中央、什么被裁出边框、照片是否以相同机位组成序列，都会改变证据的用途。拍摄地点和日期有助于定位一次观看，但作者立场、事件前因和现场人物的想法需要其他材料印证。",
+      "source": "https://www.tate.org.uk/art/art-terms/d/documentary-photography",
+      "score": 4.9763,
+      "trace": {
+        "visible_features": [
+          "front_pose"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "portrait",
+          "relation": "inverse_compare"
+        }
+      }
+    }
+  ]
+}

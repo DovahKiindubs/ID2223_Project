@@ -1,0 +1,40 @@
+{
+  "work": "CA-0036",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "883804a753e7e1d0cd6771a1e3bc0c36afc6c33bdfef24591ad2f731044778c6",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这组图片展示了一个名为《Wheatfield - A Confrontation》的当代艺术作品，由艺术家Agnes Denes于1982年创作。作品通过一系列场景的对比，探讨了自然与城市、历史与现代、劳动与权力等主题。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:17.870619Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这组图片展示了一个名为《Wheatfield - A Confrontation》的当代艺术作品，由艺术家Agnes Denes于1982年创作。作品通过一系列场景的对比，探讨了自然与城市、历史与现代、劳动与权力等主题。\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1695346041,
+    "load_duration": 3607125,
+    "prompt_eval_count": 2061,
+    "prompt_eval_duration": 17335000,
+    "eval_count": 153,
+    "eval_duration": 1643157000
+  }
+}

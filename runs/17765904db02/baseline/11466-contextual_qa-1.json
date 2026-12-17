@@ -1,0 +1,54 @@
+{
+  "id": "11466-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": null,
+  "answer": "1874",
+  "raw": {
+    "created_at": 1797441492,
+    "id": "resp_03AaJ_3JQ1rBW2nwAAAAB9aFaGAQHY3sX_JQWt2gCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1874"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3JcYrBW2nwAAAAB9aFaGAQFY_N1D5LxzeQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 553,
+      "output_tokens": 2,
+      "total_tokens": 555,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

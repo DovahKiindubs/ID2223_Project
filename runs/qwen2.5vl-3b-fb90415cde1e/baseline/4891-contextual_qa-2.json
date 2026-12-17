@@ -1,0 +1,28 @@
+{
+  "id": "4891-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "who were the protectors of Caravaggio?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": null,
+  "answer": "Caravaggio",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:29.897105Z",
+    "message": {
+      "role": "assistant",
+      "content": "Caravaggio"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 91297875,
+    "load_duration": 2781042,
+    "prompt_eval_count": 1186,
+    "prompt_eval_duration": 45010000,
+    "eval_count": 4,
+    "eval_duration": 27996000
+  }
+}

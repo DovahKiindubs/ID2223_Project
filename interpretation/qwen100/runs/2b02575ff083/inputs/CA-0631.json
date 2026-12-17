@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Les Grands Ensembles (The Housing Projects)",
+    "artist": "Pierre Huyghe",
+    "year": "1994/2001"
+  },
+  "query": "Les Grands Ensembles (The Housing Projects) Pierre Huyghe",
+  "image_sha256": "3687e33f1f8fd633da893bc84be6ca0239f551ebd4062d302a13f74640337399",
+  "retrieved": [
+    {
+      "id": "social_practice",
+      "title": "Socially engaged practice: community, collaboration, care and pedagogy",
+      "text": "Socially engaged practice involves people and communities through collaboration, debate or social interaction. Participation can be the material of the work, with the collaborative process as important as, or more important than, a resulting object. Projects may connect to education, activism or efforts to improve local conditions. Such work often requires sustained relationships with a community. Neither a group photograph nor the artist's stated good intentions demonstrates the quality of participation.",
+      "source": "https://www.tate.org.uk/art/art-terms/s/socially-engaged-practice",
+      "status": "source_checked",
+      "similarity": 0.147091
+    }
+  ]
+}

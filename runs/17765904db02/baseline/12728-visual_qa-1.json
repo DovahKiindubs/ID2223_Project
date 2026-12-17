@@ -1,0 +1,54 @@
+{
+  "id": "12728-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Bathers at Asnières",
+    "question": "what is the animal on the ground?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "f0fa6baa9b604127c94c30df23691aafdc2ef3a06a375f5971b8e4336414b259",
+  "source": null,
+  "answer": "dog",
+  "raw": {
+    "created_at": 1797441697,
+    "id": "resp_03AaJ_37TzrBUtEQAAAAB9aFaGAQKttaRUotV_wACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "dog"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_37fwrBUtEQAAAAB9aFaGAQIeGCJB4iTUlQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 512,
+      "output_tokens": 1,
+      "total_tokens": 513,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

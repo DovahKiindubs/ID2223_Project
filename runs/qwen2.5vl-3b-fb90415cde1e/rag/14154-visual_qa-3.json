@@ -1,0 +1,42 @@
+{
+  "id": "14154-visual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Dogs Playing Poker",
+    "question": "what is hanging on the wall?",
+    "catalog_evidence": {
+      "creator": [
+        "Cassius Marcellus Coolidge"
+      ],
+      "inception": [
+        "1894",
+        "1903",
+        "1910"
+      ],
+      "depicts": [
+        "anthropomorphic dog",
+        "card game",
+        "card player"
+      ]
+    }
+  },
+  "image_sha256": "52e34e4bfb475e0a2d776f28c1c654023eeb16dfb77d8a38ec26c9e9fb23f467",
+  "source": "https://www.wikidata.org/wiki/Q2963501",
+  "answer": "sailboat",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:16.913872Z",
+    "message": {
+      "role": "assistant",
+      "content": "sailboat"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 100618333,
+    "load_duration": 3159250,
+    "prompt_eval_count": 1247,
+    "prompt_eval_duration": 52258000,
+    "eval_count": 4,
+    "eval_duration": 27828000
+  }
+}

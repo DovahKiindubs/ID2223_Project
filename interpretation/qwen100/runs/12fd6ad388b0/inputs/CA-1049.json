@@ -1,0 +1,44 @@
+{
+  "fields": {
+    "title": "Ken Moody and Robert Sherman",
+    "artist": "Robert Mapplethorpe",
+    "year": "1984"
+  },
+  "query": "Ken Moody and Robert Sherman Robert Mapplethorpe",
+  "image_sha256": "8839ebc40f9008f0f970b68d8f5431767db12301d8846ed1e8b4c5ee993d93f8",
+  "retrieved": [
+    {
+      "id": "portrait",
+      "title": "Portrait / 肖像中的姿态、观看者与地位",
+      "text": "肖像通过身体朝向、衣着、视点、尺度和背景塑造人物的公共形象。低视点和昂首姿态可能来自权力肖像的惯例；同一姿态换到另一位模特身上，意义可能改变。单人特写也可以只研究光照、轮廓或相似性。应区别人物自我呈现、作者的构图决定与观者猜测的人物心理。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/portrait",
+      "score": 8.7134,
+      "trace": {
+        "visible_features": [
+          "double_portrait",
+          "face_closeup"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "monochrome",
+      "title": "Monochrome / 单色表面与可见差异",
+      "text": "单色作品可借明度、密度、光泽和厚度产生差异。一个几乎相同的色域中，轻微叠层、折痕或磨光处可能比颜色名称更重要。也要辨别是作品限制了色彩，还是记录照片采用黑白摄影。由形式进一步推断精神性或纯粹性时，需要另有历史或创作材料支持。",
+      "source": "https://www.tate.org.uk/art/art-terms/m/monochrome",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "limited_palette"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

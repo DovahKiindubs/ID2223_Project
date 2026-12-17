@@ -1,0 +1,40 @@
+{
+  "work": "CA-3064",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "f53dfd532b09b34a4d779fd38463c028416d9b7100e7ba39bd1961d45ed1fce0",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这张世界地图展示了绿色和粉色区域，红色线条和白色点，可能代表了移民的历史轨迹、最初避难的港口以及安置国家。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 3,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:43:55.568718Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"这张世界地图展示了绿色和粉色区域，红色线条和白色点，可能代表了移民的历史轨迹、最初避难的港口以及安置国家。\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 3, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2511337917,
+    "load_duration": 2306542,
+    "prompt_eval_count": 2029,
+    "prompt_eval_duration": 1213298000,
+    "eval_count": 128,
+    "eval_duration": 1274134000
+  }
+}

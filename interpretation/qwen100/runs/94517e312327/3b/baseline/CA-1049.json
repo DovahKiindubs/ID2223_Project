@@ -1,0 +1,40 @@
+{
+  "work": "CA-1049",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "8839ebc40f9008f0f970b68d8f5431767db12301d8846ed1e8b4c5ee993d93f8",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这张黑白照片展示了两个人物，一个真人，一个模特，侧身并排站立，背景是黑色的。由于没有表情的展示，无法确定人物的情绪或身份。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:47:26.046979Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这张黑白照片展示了两个人物，一个真人，一个模特，侧身并排站立，背景是黑色的。由于没有表情的展示，无法确定人物的情绪或身份。\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1415747167,
+    "load_duration": 2550500,
+    "prompt_eval_count": 2013,
+    "prompt_eval_duration": 31613000,
+    "eval_count": 132,
+    "eval_duration": 1348610000
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10963-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Carl Bloch"
+      ],
+      "inception": [
+        "1866"
+      ],
+      "collection": [
+        "National Gallery of Denmark"
+      ],
+      "location": [
+        "National Gallery of Denmark"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "osteria",
+        "man",
+        "woman",
+        "cat",
+        "tablecloth",
+        "sitting",
+        "red wine",
+        "fork",
+        "knife",
+        "Moritz G. Melchior",
+        "Carl Bloch",
+        "bread"
+      ]
+    }
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": "https://www.wikidata.org/wiki/Q16965482",
+  "answer": "1866",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:58.737924Z",
+    "message": {
+      "role": "assistant",
+      "content": "1866"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 119043417,
+    "load_duration": 2823583,
+    "prompt_eval_count": 1280,
+    "prompt_eval_duration": 61028000,
+    "eval_count": 5,
+    "eval_duration": 37687000
+  }
+}

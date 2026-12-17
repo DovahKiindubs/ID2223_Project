@@ -1,0 +1,32 @@
+{
+  "3b": {
+    "old_rag_mae_minus_new_rag_mae": 0.015714285714285715,
+    "ci95_old_rag_minus_new_rag": [
+      -0.0050000000000000044,
+      0.036428571428571435
+    ],
+    "new_gain_minus_old_gain": 0.015714285714285715,
+    "ci95_new_gain_minus_old_gain": [
+      -0.0050000000000000044,
+      0.036428571428571435
+    ],
+    "baseline_differences": 0,
+    "new_within_pair_differences": 56
+  },
+  "7b": {
+    "old_rag_mae_minus_new_rag_mae": 0.07428571428571429,
+    "ci95_old_rag_minus_new_rag": [
+      0.01785714285714287,
+      0.14071428571428574
+    ],
+    "new_gain_minus_old_gain": 0.07357142857142858,
+    "ci95_new_gain_minus_old_gain": [
+      0.017142857142857154,
+      0.14
+    ],
+    "baseline_differences": 1,
+    "new_within_pair_differences": 379
+  },
+  "previous_run": "2b02575ff083",
+  "linked_run": "12fd6ad388b0"
+}

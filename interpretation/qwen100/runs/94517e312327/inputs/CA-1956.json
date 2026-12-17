@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "migrtaion",
+    "artist": "Timo Kahlen",
+    "year": "2016",
+    "visual_description": "A collection of words scattered across a white background, each word in a different font and size, creating a sense of randomness and disarray."
+  },
+  "image_sha256": "6f20133b075c1d1c44ddd60a8e8bbfe697a1f7786dfa2977b8f3d04bfcab2e84",
+  "retrieved": [
+    {
+      "id": "privacy_surveillance",
+      "title": "Privacy and surveillance: visibility, data profiling, autonomy and public space",
+      "text": "Contemporary privacy debates examine the collection of information about people, monitoring of behavior and the use of profiles for political or commercial purposes. Some accounts connect privacy with democratic freedom and the ability to deliberate without strategic observation. A public activity can therefore still raise surveillance concerns. Ordinary visibility and systematic monitoring are different: interpretation requires evidence of collection, observation, profiling or an asymmetric power relationship.",
+      "source": "https://plato.stanford.edu/entries/privacy/",
+      "status": "source_checked",
+      "similarity": 0.122386
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.098299
+    },
+    {
+      "id": "v2_hk",
+      "title": "Hong Kong visual culture across media",
+      "text": "M+ in Hong Kong brings visual art, design, architecture, moving image and Hong Kong visual culture into a common collecting remit for the twentieth and twenty-first centuries. This institutional framing is useful when a collection juxtaposes a design object and a moving-image installation. Their placement in the same museum does not erase the differences in how they were produced or viewed.",
+      "source": "https://www.mplus.org.hk/en/about/",
+      "status": "source_checked",
+      "similarity": 0.091239
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:23.222439Z",
+    "message": {
+      "role": "assistant",
+      "content": "A collection of words scattered across a white background, each word in a different font and size, creating a sense of randomness and disarray."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1459429708,
+    "load_duration": 2524458,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1165685000,
+    "eval_count": 29,
+    "eval_duration": 271212000
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "14152-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "August Blue",
+    "question": "how many people are in the image?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "e1a1f60fb77dac51839b405ccdd8c23f536cd1a420ad61c14866df2b7a933448",
+  "source": null,
+  "answer": "4",
+  "raw": {
+    "created_at": 1797441545,
+    "id": "resp_03AaJ_3WKArBXV1AAAAAB9aFaGAQFcXjcqmM_UMACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "4"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3WXXrBXV1AAAAAB9aFaGAQFh9_fkPoZBBgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 507,
+      "output_tokens": 1,
+      "total_tokens": 508,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

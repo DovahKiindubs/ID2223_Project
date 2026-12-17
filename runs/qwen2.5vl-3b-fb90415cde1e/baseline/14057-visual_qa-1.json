@@ -1,0 +1,28 @@
+{
+  "id": "14057-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Le Lit",
+    "question": "how many people are in the image?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "801a92fcf06e9c93be8d690696527af4ff439e649da5eb12d17bb2f41f156655",
+  "source": null,
+  "answer": "2",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:19.474421Z",
+    "message": {
+      "role": "assistant",
+      "content": "2"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 77202500,
+    "load_duration": 3373500,
+    "prompt_eval_count": 1203,
+    "prompt_eval_duration": 45466000,
+    "eval_count": 2,
+    "eval_duration": 9669000
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "10963-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "where is Moritz G. Melchior?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": null,
+  "answer": "In the background at left",
+  "raw": {
+    "created_at": 1797441576,
+    "id": "resp_03AaJ_3doVrBUtEQAAAAB9aFaGAQH4dkMfYgaJLACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "In the background at left"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3dy5rBUtEQAAAAB9aFaGAQFesmiuh3JMhQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 585,
+      "output_tokens": 5,
+      "total_tokens": 590,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "11065-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "where this painting was submitted to?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "Venice",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:50.268414Z",
+    "message": {
+      "role": "assistant",
+      "content": "Venice"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 93028417,
+    "load_duration": 5200709,
+    "prompt_eval_count": 1276,
+    "prompt_eval_duration": 46854000,
+    "eval_count": 3,
+    "eval_duration": 18741000
+  }
+}

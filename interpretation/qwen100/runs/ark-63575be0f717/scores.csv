@@ -1,0 +1,1401 @@
+﻿work,title,model,dimension,reference,baseline,rag
+CA-0004,Wall Drawings,deepseek,身份与再现,0,0,0
+CA-0004,Wall Drawings,deepseek,身体与经验,1,0,1
+CA-0004,Wall Drawings,deepseek,记忆档案与时间,0,1,1
+CA-0004,Wall Drawings,deepseek,权力与控制,0,0,1
+CA-0004,Wall Drawings,deepseek,资本消费与劳动,1,0,2
+CA-0004,Wall Drawings,deepseek,迁移边境与故土,0,0,0
+CA-0004,Wall Drawings,deepseek,暴力压迫与伤害,0,0,0
+CA-0004,Wall Drawings,deepseek,参与与协作,0,1,1
+CA-0004,Wall Drawings,deepseek,技术数据与系统,0,0,1
+CA-0004,Wall Drawings,deepseek,生态土地与非人环境,0,0,0
+CA-0004,Wall Drawings,deepseek,艺术本体媒介与意义,4,4,4
+CA-0004,Wall Drawings,deepseek,机构作者与正典,2,2,2
+CA-0004,Wall Drawings,deepseek,形式组织与视觉语言,4,4,4
+CA-0004,Wall Drawings,deepseek,空间与场地,3,3,3
+CA-0006,Shapolsky et al.,deepseek,身份与再现,0,1,2
+CA-0006,Shapolsky et al.,deepseek,身体与经验,0,0,0
+CA-0006,Shapolsky et al.,deepseek,记忆档案与时间,3,2,3
+CA-0006,Shapolsky et al.,deepseek,权力与控制,4,4,4
+CA-0006,Shapolsky et al.,deepseek,资本消费与劳动,4,4,4
+CA-0006,Shapolsky et al.,deepseek,迁移边境与故土,0,1,1
+CA-0006,Shapolsky et al.,deepseek,暴力压迫与伤害,0,2,2
+CA-0006,Shapolsky et al.,deepseek,参与与协作,0,0,0
+CA-0006,Shapolsky et al.,deepseek,技术数据与系统,0,1,1
+CA-0006,Shapolsky et al.,deepseek,生态土地与非人环境,0,1,1
+CA-0006,Shapolsky et al.,deepseek,艺术本体媒介与意义,2,3,3
+CA-0006,Shapolsky et al.,deepseek,机构作者与正典,3,3,3
+CA-0006,Shapolsky et al.,deepseek,形式组织与视觉语言,2,2,2
+CA-0006,Shapolsky et al.,deepseek,空间与场地,3,1,2
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,身份与再现,0,1,1
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,身体与经验,0,1,1
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,记忆档案与时间,0,3,2
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,权力与控制,3,3,3
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,资本消费与劳动,1,2,1
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,迁移边境与故土,0,0,0
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,暴力压迫与伤害,0,1,1
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,参与与协作,1,1,1
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,技术数据与系统,0,1,0
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,生态土地与非人环境,0,0,0
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,艺术本体媒介与意义,3,4,3
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,机构作者与正典,4,4,4
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,形式组织与视觉语言,1,2,2
+CA-0008,"Museum of Modern Art, Department of Eagles",deepseek,空间与场地,3,3,3
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,身份与再现,4,4,4
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,身体与经验,2,2,2
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,记忆档案与时间,2,3,3
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,权力与控制,4,3,3
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,资本消费与劳动,0,1,1
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,迁移边境与故土,0,1,1
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,暴力压迫与伤害,0,2,2
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,参与与协作,1,0,0
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,技术数据与系统,0,0,0
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,生态土地与非人环境,0,0,0
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,艺术本体媒介与意义,2,3,4
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,机构作者与正典,3,3,3
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,形式组织与视觉语言,3,3,3
+CA-0015,Napoleon Leading the Army over the Alps,deepseek,空间与场地,1,1,1
+CA-0018,Silueta Series,deepseek,身份与再现,2,3,3
+CA-0018,Silueta Series,deepseek,身体与经验,4,4,4
+CA-0018,Silueta Series,deepseek,记忆档案与时间,2,3,3
+CA-0018,Silueta Series,deepseek,权力与控制,0,2,2
+CA-0018,Silueta Series,deepseek,资本消费与劳动,0,0,1
+CA-0018,Silueta Series,deepseek,迁移边境与故土,2,3,2
+CA-0018,Silueta Series,deepseek,暴力压迫与伤害,0,2,2
+CA-0018,Silueta Series,deepseek,参与与协作,0,1,1
+CA-0018,Silueta Series,deepseek,技术数据与系统,0,1,1
+CA-0018,Silueta Series,deepseek,生态土地与非人环境,3,4,4
+CA-0018,Silueta Series,deepseek,艺术本体媒介与意义,2,3,3
+CA-0018,Silueta Series,deepseek,机构作者与正典,0,1,2
+CA-0018,Silueta Series,deepseek,形式组织与视觉语言,2,3,3
+CA-0018,Silueta Series,deepseek,空间与场地,4,4,4
+CA-0021,Infinity Mirror Rooms,deepseek,身份与再现,0,1,1
+CA-0021,Infinity Mirror Rooms,deepseek,身体与经验,3,2,2
+CA-0021,Infinity Mirror Rooms,deepseek,记忆档案与时间,0,2,1
+CA-0021,Infinity Mirror Rooms,deepseek,权力与控制,0,1,1
+CA-0021,Infinity Mirror Rooms,deepseek,资本消费与劳动,0,0,1
+CA-0021,Infinity Mirror Rooms,deepseek,迁移边境与故土,0,0,0
+CA-0021,Infinity Mirror Rooms,deepseek,暴力压迫与伤害,0,1,1
+CA-0021,Infinity Mirror Rooms,deepseek,参与与协作,2,1,2
+CA-0021,Infinity Mirror Rooms,deepseek,技术数据与系统,0,2,1
+CA-0021,Infinity Mirror Rooms,deepseek,生态土地与非人环境,0,0,0
+CA-0021,Infinity Mirror Rooms,deepseek,艺术本体媒介与意义,2,3,3
+CA-0021,Infinity Mirror Rooms,deepseek,机构作者与正典,0,1,1
+CA-0021,Infinity Mirror Rooms,deepseek,形式组织与视觉语言,4,4,4
+CA-0021,Infinity Mirror Rooms,deepseek,空间与场地,4,4,4
+CA-0025,From the Freud Museum,deepseek,身份与再现,0,2,1
+CA-0025,From the Freud Museum,deepseek,身体与经验,0,1,1
+CA-0025,From the Freud Museum,deepseek,记忆档案与时间,4,4,4
+CA-0025,From the Freud Museum,deepseek,权力与控制,0,2,2
+CA-0025,From the Freud Museum,deepseek,资本消费与劳动,0,1,1
+CA-0025,From the Freud Museum,deepseek,迁移边境与故土,0,1,1
+CA-0025,From the Freud Museum,deepseek,暴力压迫与伤害,0,1,1
+CA-0025,From the Freud Museum,deepseek,参与与协作,0,1,0
+CA-0025,From the Freud Museum,deepseek,技术数据与系统,0,1,1
+CA-0025,From the Freud Museum,deepseek,生态土地与非人环境,0,0,0
+CA-0025,From the Freud Museum,deepseek,艺术本体媒介与意义,3,4,4
+CA-0025,From the Freud Museum,deepseek,机构作者与正典,4,3,2
+CA-0025,From the Freud Museum,deepseek,形式组织与视觉语言,2,3,3
+CA-0025,From the Freud Museum,deepseek,空间与场地,2,3,3
+CA-0026,House,deepseek,身份与再现,0,2,2
+CA-0026,House,deepseek,身体与经验,0,2,2
+CA-0026,House,deepseek,记忆档案与时间,4,4,3
+CA-0026,House,deepseek,权力与控制,2,3,2
+CA-0026,House,deepseek,资本消费与劳动,1,2,1
+CA-0026,House,deepseek,迁移边境与故土,1,1,1
+CA-0026,House,deepseek,暴力压迫与伤害,0,2,1
+CA-0026,House,deepseek,参与与协作,0,1,1
+CA-0026,House,deepseek,技术数据与系统,0,1,1
+CA-0026,House,deepseek,生态土地与非人环境,0,1,1
+CA-0026,House,deepseek,艺术本体媒介与意义,4,4,3
+CA-0026,House,deepseek,机构作者与正典,1,3,2
+CA-0026,House,deepseek,形式组织与视觉语言,2,3,3
+CA-0026,House,deepseek,空间与场地,4,4,4
+CA-0028,Untitled (Your body is a battleground),deepseek,身份与再现,4,4,4
+CA-0028,Untitled (Your body is a battleground),deepseek,身体与经验,4,4,4
+CA-0028,Untitled (Your body is a battleground),deepseek,记忆档案与时间,0,1,1
+CA-0028,Untitled (Your body is a battleground),deepseek,权力与控制,4,4,4
+CA-0028,Untitled (Your body is a battleground),deepseek,资本消费与劳动,0,1,1
+CA-0028,Untitled (Your body is a battleground),deepseek,迁移边境与故土,0,0,0
+CA-0028,Untitled (Your body is a battleground),deepseek,暴力压迫与伤害,1,3,3
+CA-0028,Untitled (Your body is a battleground),deepseek,参与与协作,2,1,0
+CA-0028,Untitled (Your body is a battleground),deepseek,技术数据与系统,0,1,1
+CA-0028,Untitled (Your body is a battleground),deepseek,生态土地与非人环境,0,0,0
+CA-0028,Untitled (Your body is a battleground),deepseek,艺术本体媒介与意义,1,3,3
+CA-0028,Untitled (Your body is a battleground),deepseek,机构作者与正典,0,2,1
+CA-0028,Untitled (Your body is a battleground),deepseek,形式组织与视觉语言,3,4,4
+CA-0028,Untitled (Your body is a battleground),deepseek,空间与场地,1,1,1
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,身份与再现,2,3,3
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,身体与经验,4,4,4
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,记忆档案与时间,0,1,1
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,权力与控制,4,4,4
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,资本消费与劳动,4,4,4
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,迁移边境与故土,0,2,1
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,暴力压迫与伤害,3,3,3
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,参与与协作,3,2,2
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,技术数据与系统,0,0,0
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,生态土地与非人环境,0,0,0
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,艺术本体媒介与意义,0,3,2
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,机构作者与正典,2,2,2
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,形式组织与视觉语言,2,2,2
+CA-0034,160 cm Line Tattooed on 4 People,deepseek,空间与场地,1,1,1
+CA-0036,Wheatfield - A Confrontation,deepseek,身份与再现,0,1,1
+CA-0036,Wheatfield - A Confrontation,deepseek,身体与经验,0,2,2
+CA-0036,Wheatfield - A Confrontation,deepseek,记忆档案与时间,0,2,2
+CA-0036,Wheatfield - A Confrontation,deepseek,权力与控制,2,3,2
+CA-0036,Wheatfield - A Confrontation,deepseek,资本消费与劳动,4,3,2
+CA-0036,Wheatfield - A Confrontation,deepseek,迁移边境与故土,0,1,1
+CA-0036,Wheatfield - A Confrontation,deepseek,暴力压迫与伤害,0,1,1
+CA-0036,Wheatfield - A Confrontation,deepseek,参与与协作,1,2,2
+CA-0036,Wheatfield - A Confrontation,deepseek,技术数据与系统,0,1,1
+CA-0036,Wheatfield - A Confrontation,deepseek,生态土地与非人环境,4,4,4
+CA-0036,Wheatfield - A Confrontation,deepseek,艺术本体媒介与意义,2,3,2
+CA-0036,Wheatfield - A Confrontation,deepseek,机构作者与正典,0,2,2
+CA-0036,Wheatfield - A Confrontation,deepseek,形式组织与视觉语言,1,2,3
+CA-0036,Wheatfield - A Confrontation,deepseek,空间与场地,4,4,4
+CA-0039,Home Within Home,deepseek,身份与再现,3,3,2
+CA-0039,Home Within Home,deepseek,身体与经验,1,2,1
+CA-0039,Home Within Home,deepseek,记忆档案与时间,4,3,3
+CA-0039,Home Within Home,deepseek,权力与控制,0,1,1
+CA-0039,Home Within Home,deepseek,资本消费与劳动,0,0,0
+CA-0039,Home Within Home,deepseek,迁移边境与故土,4,3,3
+CA-0039,Home Within Home,deepseek,暴力压迫与伤害,0,1,1
+CA-0039,Home Within Home,deepseek,参与与协作,0,1,1
+CA-0039,Home Within Home,deepseek,技术数据与系统,0,1,1
+CA-0039,Home Within Home,deepseek,生态土地与非人环境,0,0,0
+CA-0039,Home Within Home,deepseek,艺术本体媒介与意义,2,3,3
+CA-0039,Home Within Home,deepseek,机构作者与正典,0,2,2
+CA-0039,Home Within Home,deepseek,形式组织与视觉语言,2,3,3
+CA-0039,Home Within Home,deepseek,空间与场地,4,4,3
+CA-0040,Where We Come From,deepseek,身份与再现,2,4,4
+CA-0040,Where We Come From,deepseek,身体与经验,0,2,2
+CA-0040,Where We Come From,deepseek,记忆档案与时间,2,4,4
+CA-0040,Where We Come From,deepseek,权力与控制,4,4,4
+CA-0040,Where We Come From,deepseek,资本消费与劳动,0,1,1
+CA-0040,Where We Come From,deepseek,迁移边境与故土,4,4,4
+CA-0040,Where We Come From,deepseek,暴力压迫与伤害,0,3,3
+CA-0040,Where We Come From,deepseek,参与与协作,4,3,3
+CA-0040,Where We Come From,deepseek,技术数据与系统,0,1,1
+CA-0040,Where We Come From,deepseek,生态土地与非人环境,0,1,1
+CA-0040,Where We Come From,deepseek,艺术本体媒介与意义,1,3,3
+CA-0040,Where We Come From,deepseek,机构作者与正典,0,2,2
+CA-0040,Where We Come From,deepseek,形式组织与视觉语言,2,2,2
+CA-0040,Where We Come From,deepseek,空间与场地,3,2,2
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,身份与再现,2,4,4
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,身体与经验,3,3,2
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,记忆档案与时间,3,4,4
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,权力与控制,3,3,3
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,资本消费与劳动,0,2,2
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,迁移边境与故土,0,2,2
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,暴力压迫与伤害,4,3,3
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,参与与协作,0,1,1
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,技术数据与系统,0,1,1
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,生态土地与非人环境,0,1,0
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,艺术本体媒介与意义,3,4,3
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,机构作者与正典,2,3,3
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,形式组织与视觉语言,2,3,3
+CA-0041,The Repair from Occident to Extra-Occidental Cultures,deepseek,空间与场地,3,3,3
+CA-0042,Atrabiliarios,deepseek,身份与再现,0,3,2
+CA-0042,Atrabiliarios,deepseek,身体与经验,2,3,3
+CA-0042,Atrabiliarios,deepseek,记忆档案与时间,4,4,4
+CA-0042,Atrabiliarios,deepseek,权力与控制,2,3,3
+CA-0042,Atrabiliarios,deepseek,资本消费与劳动,0,1,1
+CA-0042,Atrabiliarios,deepseek,迁移边境与故土,0,2,2
+CA-0042,Atrabiliarios,deepseek,暴力压迫与伤害,3,4,4
+CA-0042,Atrabiliarios,deepseek,参与与协作,0,1,1
+CA-0042,Atrabiliarios,deepseek,技术数据与系统,0,0,0
+CA-0042,Atrabiliarios,deepseek,生态土地与非人环境,0,0,0
+CA-0042,Atrabiliarios,deepseek,艺术本体媒介与意义,3,3,2
+CA-0042,Atrabiliarios,deepseek,机构作者与正典,0,2,2
+CA-0042,Atrabiliarios,deepseek,形式组织与视觉语言,2,3,3
+CA-0042,Atrabiliarios,deepseek,空间与场地,3,3,3
+CA-0043,Light Sentence,deepseek,身份与再现,0,1,1
+CA-0043,Light Sentence,deepseek,身体与经验,3,2,2
+CA-0043,Light Sentence,deepseek,记忆档案与时间,0,1,1
+CA-0043,Light Sentence,deepseek,权力与控制,3,3,3
+CA-0043,Light Sentence,deepseek,资本消费与劳动,0,1,1
+CA-0043,Light Sentence,deepseek,迁移边境与故土,0,1,1
+CA-0043,Light Sentence,deepseek,暴力压迫与伤害,1,2,2
+CA-0043,Light Sentence,deepseek,参与与协作,0,0,1
+CA-0043,Light Sentence,deepseek,技术数据与系统,1,0,0
+CA-0043,Light Sentence,deepseek,生态土地与非人环境,0,0,0
+CA-0043,Light Sentence,deepseek,艺术本体媒介与意义,2,2,2
+CA-0043,Light Sentence,deepseek,机构作者与正典,0,1,1
+CA-0043,Light Sentence,deepseek,形式组织与视觉语言,3,3,3
+CA-0043,Light Sentence,deepseek,空间与场地,4,4,4
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,身份与再现,4,4,4
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,身体与经验,3,4,4
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,记忆档案与时间,3,3,3
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,权力与控制,4,4,3
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,资本消费与劳动,4,4,3
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,迁移边境与故土,0,1,1
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,暴力压迫与伤害,2,4,3
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,参与与协作,0,2,1
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,技术数据与系统,0,0,0
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,生态土地与非人环境,0,1,1
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,艺术本体媒介与意义,0,3,2
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,机构作者与正典,1,3,2
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,形式组织与视觉语言,2,3,3
+CA-0045,"A Subtlety, or the Marvelous Sugar Baby",deepseek,空间与场地,4,4,4
+CA-0048,Tatlin's Whisper #6,deepseek,身份与再现,0,3,3
+CA-0048,Tatlin's Whisper #6,deepseek,身体与经验,2,2,2
+CA-0048,Tatlin's Whisper #6,deepseek,记忆档案与时间,1,2,2
+CA-0048,Tatlin's Whisper #6,deepseek,权力与控制,4,4,4
+CA-0048,Tatlin's Whisper #6,deepseek,资本消费与劳动,0,1,1
+CA-0048,Tatlin's Whisper #6,deepseek,迁移边境与故土,0,1,1
+CA-0048,Tatlin's Whisper #6,deepseek,暴力压迫与伤害,2,3,3
+CA-0048,Tatlin's Whisper #6,deepseek,参与与协作,4,4,4
+CA-0048,Tatlin's Whisper #6,deepseek,技术数据与系统,1,1,1
+CA-0048,Tatlin's Whisper #6,deepseek,生态土地与非人环境,0,0,0
+CA-0048,Tatlin's Whisper #6,deepseek,艺术本体媒介与意义,0,3,2
+CA-0048,Tatlin's Whisper #6,deepseek,机构作者与正典,2,3,3
+CA-0048,Tatlin's Whisper #6,deepseek,形式组织与视觉语言,1,3,2
+CA-0048,Tatlin's Whisper #6,deepseek,空间与场地,3,4,3
+CA-0051,Bataille Monument,deepseek,身份与再现,1,2,1
+CA-0051,Bataille Monument,deepseek,身体与经验,0,2,2
+CA-0051,Bataille Monument,deepseek,记忆档案与时间,0,2,2
+CA-0051,Bataille Monument,deepseek,权力与控制,0,2,2
+CA-0051,Bataille Monument,deepseek,资本消费与劳动,2,1,1
+CA-0051,Bataille Monument,deepseek,迁移边境与故土,0,1,1
+CA-0051,Bataille Monument,deepseek,暴力压迫与伤害,0,1,1
+CA-0051,Bataille Monument,deepseek,参与与协作,4,3,3
+CA-0051,Bataille Monument,deepseek,技术数据与系统,0,1,0
+CA-0051,Bataille Monument,deepseek,生态土地与非人环境,0,1,0
+CA-0051,Bataille Monument,deepseek,艺术本体媒介与意义,2,2,2
+CA-0051,Bataille Monument,deepseek,机构作者与正典,3,2,2
+CA-0051,Bataille Monument,deepseek,形式组织与视觉语言,1,2,2
+CA-0051,Bataille Monument,deepseek,空间与场地,4,3,3
+CA-0052,TV Buddha,deepseek,身份与再现,0,1,1
+CA-0052,TV Buddha,deepseek,身体与经验,2,2,2
+CA-0052,TV Buddha,deepseek,记忆档案与时间,1,2,2
+CA-0052,TV Buddha,deepseek,权力与控制,0,1,1
+CA-0052,TV Buddha,deepseek,资本消费与劳动,0,0,0
+CA-0052,TV Buddha,deepseek,迁移边境与故土,0,0,0
+CA-0052,TV Buddha,deepseek,暴力压迫与伤害,0,0,0
+CA-0052,TV Buddha,deepseek,参与与协作,0,1,1
+CA-0052,TV Buddha,deepseek,技术数据与系统,4,4,4
+CA-0052,TV Buddha,deepseek,生态土地与非人环境,0,0,0
+CA-0052,TV Buddha,deepseek,艺术本体媒介与意义,4,4,4
+CA-0052,TV Buddha,deepseek,机构作者与正典,0,2,1
+CA-0052,TV Buddha,deepseek,形式组织与视觉语言,2,3,3
+CA-0052,TV Buddha,deepseek,空间与场地,3,3,3
+CA-0429,Volunteer,deepseek,身份与再现,3,2,1
+CA-0429,Volunteer,deepseek,身体与经验,2,2,2
+CA-0429,Volunteer,deepseek,记忆档案与时间,0,1,1
+CA-0429,Volunteer,deepseek,权力与控制,0,2,1
+CA-0429,Volunteer,deepseek,资本消费与劳动,3,2,2
+CA-0429,Volunteer,deepseek,迁移边境与故土,0,0,0
+CA-0429,Volunteer,deepseek,暴力压迫与伤害,0,1,1
+CA-0429,Volunteer,deepseek,参与与协作,0,0,0
+CA-0429,Volunteer,deepseek,技术数据与系统,2,1,1
+CA-0429,Volunteer,deepseek,生态土地与非人环境,0,1,0
+CA-0429,Volunteer,deepseek,艺术本体媒介与意义,1,3,3
+CA-0429,Volunteer,deepseek,机构作者与正典,0,1,1
+CA-0429,Volunteer,deepseek,形式组织与视觉语言,4,4,3
+CA-0429,Volunteer,deepseek,空间与场地,0,1,1
+CA-0433,Lace Curtain for Mayor Daley,deepseek,身份与再现,0,1,1
+CA-0433,Lace Curtain for Mayor Daley,deepseek,身体与经验,1,1,1
+CA-0433,Lace Curtain for Mayor Daley,deepseek,记忆档案与时间,2,1,1
+CA-0433,Lace Curtain for Mayor Daley,deepseek,权力与控制,4,3,3
+CA-0433,Lace Curtain for Mayor Daley,deepseek,资本消费与劳动,0,0,0
+CA-0433,Lace Curtain for Mayor Daley,deepseek,迁移边境与故土,0,1,1
+CA-0433,Lace Curtain for Mayor Daley,deepseek,暴力压迫与伤害,4,3,3
+CA-0433,Lace Curtain for Mayor Daley,deepseek,参与与协作,2,0,0
+CA-0433,Lace Curtain for Mayor Daley,deepseek,技术数据与系统,0,0,0
+CA-0433,Lace Curtain for Mayor Daley,deepseek,生态土地与非人环境,0,0,0
+CA-0433,Lace Curtain for Mayor Daley,deepseek,艺术本体媒介与意义,2,2,2
+CA-0433,Lace Curtain for Mayor Daley,deepseek,机构作者与正典,0,1,1
+CA-0433,Lace Curtain for Mayor Daley,deepseek,形式组织与视觉语言,3,2,3
+CA-0433,Lace Curtain for Mayor Daley,deepseek,空间与场地,2,2,2
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,身份与再现,4,3,3
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,身体与经验,3,3,3
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,记忆档案与时间,1,1,1
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,权力与控制,0,2,1
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,资本消费与劳动,3,3,2
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,迁移边境与故土,0,0,0
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,暴力压迫与伤害,0,1,1
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,参与与协作,0,0,0
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,技术数据与系统,0,1,1
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,生态土地与非人环境,0,0,0
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,艺术本体媒介与意义,1,3,3
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,机构作者与正典,0,2,1
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,形式组织与视觉语言,4,3,3
+CA-0436,Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts,deepseek,空间与场地,0,1,1
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,身份与再现,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,身体与经验,2,1,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,记忆档案与时间,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,权力与控制,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,资本消费与劳动,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,迁移边境与故土,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,暴力压迫与伤害,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,参与与协作,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,技术数据与系统,0,1,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,生态土地与非人环境,0,0,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,艺术本体媒介与意义,4,3,3
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,机构作者与正典,0,1,0
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,形式组织与视觉语言,4,3,3
+CA-0453,Le Mur s'en va (The wall goes away),deepseek,空间与场地,4,3,3
+CA-0532,Albino,deepseek,身份与再现,4,4,4
+CA-0532,Albino,deepseek,身体与经验,2,3,3
+CA-0532,Albino,deepseek,记忆档案与时间,0,1,1
+CA-0532,Albino,deepseek,权力与控制,3,2,2
+CA-0532,Albino,deepseek,资本消费与劳动,0,0,0
+CA-0532,Albino,deepseek,迁移边境与故土,0,1,1
+CA-0532,Albino,deepseek,暴力压迫与伤害,0,2,2
+CA-0532,Albino,deepseek,参与与协作,0,0,0
+CA-0532,Albino,deepseek,技术数据与系统,0,0,0
+CA-0532,Albino,deepseek,生态土地与非人环境,0,0,0
+CA-0532,Albino,deepseek,艺术本体媒介与意义,0,2,2
+CA-0532,Albino,deepseek,机构作者与正典,0,1,1
+CA-0532,Albino,deepseek,形式组织与视觉语言,3,3,3
+CA-0532,Albino,deepseek,空间与场地,0,1,1
+CA-0570,Pitheads–Perspective Views,deepseek,身份与再现,0,0,0
+CA-0570,Pitheads–Perspective Views,deepseek,身体与经验,0,0,0
+CA-0570,Pitheads–Perspective Views,deepseek,记忆档案与时间,3,3,2
+CA-0570,Pitheads–Perspective Views,deepseek,权力与控制,0,1,1
+CA-0570,Pitheads–Perspective Views,deepseek,资本消费与劳动,2,2,2
+CA-0570,Pitheads–Perspective Views,deepseek,迁移边境与故土,0,0,0
+CA-0570,Pitheads–Perspective Views,deepseek,暴力压迫与伤害,0,0,0
+CA-0570,Pitheads–Perspective Views,deepseek,参与与协作,0,0,0
+CA-0570,Pitheads–Perspective Views,deepseek,技术数据与系统,2,1,1
+CA-0570,Pitheads–Perspective Views,deepseek,生态土地与非人环境,0,1,1
+CA-0570,Pitheads–Perspective Views,deepseek,艺术本体媒介与意义,3,3,3
+CA-0570,Pitheads–Perspective Views,deepseek,机构作者与正典,0,1,1
+CA-0570,Pitheads–Perspective Views,deepseek,形式组织与视觉语言,4,4,3
+CA-0570,Pitheads–Perspective Views,deepseek,空间与场地,2,1,1
+CA-0577,Ochún,deepseek,身份与再现,2,3,2
+CA-0577,Ochún,deepseek,身体与经验,3,3,3
+CA-0577,Ochún,deepseek,记忆档案与时间,2,3,3
+CA-0577,Ochún,deepseek,权力与控制,0,2,1
+CA-0577,Ochún,deepseek,资本消费与劳动,0,0,0
+CA-0577,Ochún,deepseek,迁移边境与故土,4,2,2
+CA-0577,Ochún,deepseek,暴力压迫与伤害,0,2,2
+CA-0577,Ochún,deepseek,参与与协作,0,1,1
+CA-0577,Ochún,deepseek,技术数据与系统,0,2,2
+CA-0577,Ochún,deepseek,生态土地与非人环境,3,3,3
+CA-0577,Ochún,deepseek,艺术本体媒介与意义,2,3,3
+CA-0577,Ochún,deepseek,机构作者与正典,0,2,1
+CA-0577,Ochún,deepseek,形式组织与视觉语言,1,2,2
+CA-0577,Ochún,deepseek,空间与场地,3,3,3
+CA-0604,Monk (Mönch),deepseek,身份与再现,2,3,2
+CA-0604,Monk (Mönch),deepseek,身体与经验,2,2,1
+CA-0604,Monk (Mönch),deepseek,记忆档案与时间,2,1,1
+CA-0604,Monk (Mönch),deepseek,权力与控制,0,2,2
+CA-0604,Monk (Mönch),deepseek,资本消费与劳动,0,0,0
+CA-0604,Monk (Mönch),deepseek,迁移边境与故土,0,0,0
+CA-0604,Monk (Mönch),deepseek,暴力压迫与伤害,0,1,1
+CA-0604,Monk (Mönch),deepseek,参与与协作,0,0,0
+CA-0604,Monk (Mönch),deepseek,技术数据与系统,0,1,0
+CA-0604,Monk (Mönch),deepseek,生态土地与非人环境,0,0,0
+CA-0604,Monk (Mönch),deepseek,艺术本体媒介与意义,2,3,2
+CA-0604,Monk (Mönch),deepseek,机构作者与正典,0,2,1
+CA-0604,Monk (Mönch),deepseek,形式组织与视觉语言,4,3,3
+CA-0604,Monk (Mönch),deepseek,空间与场地,2,2,2
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,身份与再现,0,2,1
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,身体与经验,1,1,1
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,记忆档案与时间,2,2,2
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,权力与控制,3,2,2
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,资本消费与劳动,1,1,1
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,迁移边境与故土,0,1,1
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,暴力压迫与伤害,0,1,1
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,参与与协作,0,0,0
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,技术数据与系统,2,2,2
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,生态土地与非人环境,0,1,1
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,艺术本体媒介与意义,3,3,2
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,机构作者与正典,0,1,1
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,形式组织与视觉语言,3,3,3
+CA-0631,Les Grands Ensembles (The Housing Projects),deepseek,空间与场地,4,2,2
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,身份与再现,3,3,3
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,身体与经验,4,3,3
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,记忆档案与时间,0,1,1
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,权力与控制,0,1,1
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,资本消费与劳动,0,0,0
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,迁移边境与故土,0,1,1
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,暴力压迫与伤害,0,0,0
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,参与与协作,0,0,0
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,技术数据与系统,0,0,0
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,生态土地与非人环境,0,2,2
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,艺术本体媒介与意义,0,2,2
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,机构作者与正典,0,1,1
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,形式组织与视觉语言,3,3,3
+CA-0655,"""Jalta, Ukraine, July 30, 1993,"" from Beach Portraits",deepseek,空间与场地,1,2,2
+CA-0667,Untitled,deepseek,身份与再现,0,0,0
+CA-0667,Untitled,deepseek,身体与经验,1,1,1
+CA-0667,Untitled,deepseek,记忆档案与时间,0,1,1
+CA-0667,Untitled,deepseek,权力与控制,2,1,0
+CA-0667,Untitled,deepseek,资本消费与劳动,0,0,0
+CA-0667,Untitled,deepseek,迁移边境与故土,0,0,0
+CA-0667,Untitled,deepseek,暴力压迫与伤害,0,0,0
+CA-0667,Untitled,deepseek,参与与协作,0,0,0
+CA-0667,Untitled,deepseek,技术数据与系统,0,1,1
+CA-0667,Untitled,deepseek,生态土地与非人环境,0,0,0
+CA-0667,Untitled,deepseek,艺术本体媒介与意义,2,3,2
+CA-0667,Untitled,deepseek,机构作者与正典,1,1,0
+CA-0667,Untitled,deepseek,形式组织与视觉语言,3,3,3
+CA-0667,Untitled,deepseek,空间与场地,4,2,1
+CA-0705,Bather/Night,deepseek,身份与再现,3,1,1
+CA-0705,Bather/Night,deepseek,身体与经验,4,3,3
+CA-0705,Bather/Night,deepseek,记忆档案与时间,2,0,0
+CA-0705,Bather/Night,deepseek,权力与控制,0,0,1
+CA-0705,Bather/Night,deepseek,资本消费与劳动,0,0,0
+CA-0705,Bather/Night,deepseek,迁移边境与故土,0,0,0
+CA-0705,Bather/Night,deepseek,暴力压迫与伤害,0,0,1
+CA-0705,Bather/Night,deepseek,参与与协作,0,0,0
+CA-0705,Bather/Night,deepseek,技术数据与系统,0,0,0
+CA-0705,Bather/Night,deepseek,生态土地与非人环境,1,1,1
+CA-0705,Bather/Night,deepseek,艺术本体媒介与意义,1,2,2
+CA-0705,Bather/Night,deepseek,机构作者与正典,0,0,0
+CA-0705,Bather/Night,deepseek,形式组织与视觉语言,4,4,3
+CA-0705,Bather/Night,deepseek,空间与场地,0,1,1
+CA-0782,Untitled,deepseek,身份与再现,0,0,0
+CA-0782,Untitled,deepseek,身体与经验,0,0,0
+CA-0782,Untitled,deepseek,记忆档案与时间,1,1,1
+CA-0782,Untitled,deepseek,权力与控制,0,0,0
+CA-0782,Untitled,deepseek,资本消费与劳动,0,0,0
+CA-0782,Untitled,deepseek,迁移边境与故土,0,0,0
+CA-0782,Untitled,deepseek,暴力压迫与伤害,0,0,0
+CA-0782,Untitled,deepseek,参与与协作,0,0,0
+CA-0782,Untitled,deepseek,技术数据与系统,0,0,0
+CA-0782,Untitled,deepseek,生态土地与非人环境,0,0,0
+CA-0782,Untitled,deepseek,艺术本体媒介与意义,3,2,2
+CA-0782,Untitled,deepseek,机构作者与正典,0,0,0
+CA-0782,Untitled,deepseek,形式组织与视觉语言,4,4,4
+CA-0782,Untitled,deepseek,空间与场地,1,1,1
+CA-0784,Reef,deepseek,身份与再现,0,0,0
+CA-0784,Reef,deepseek,身体与经验,0,1,1
+CA-0784,Reef,deepseek,记忆档案与时间,0,1,1
+CA-0784,Reef,deepseek,权力与控制,0,1,1
+CA-0784,Reef,deepseek,资本消费与劳动,0,0,1
+CA-0784,Reef,deepseek,迁移边境与故土,0,0,0
+CA-0784,Reef,deepseek,暴力压迫与伤害,0,0,0
+CA-0784,Reef,deepseek,参与与协作,0,1,0
+CA-0784,Reef,deepseek,技术数据与系统,0,0,0
+CA-0784,Reef,deepseek,生态土地与非人环境,4,2,2
+CA-0784,Reef,deepseek,艺术本体媒介与意义,4,2,2
+CA-0784,Reef,deepseek,机构作者与正典,0,1,1
+CA-0784,Reef,deepseek,形式组织与视觉语言,2,3,3
+CA-0784,Reef,deepseek,空间与场地,3,3,3
+CA-0828,Women and Dog,deepseek,身份与再现,4,4,4
+CA-0828,Women and Dog,deepseek,身体与经验,3,3,3
+CA-0828,Women and Dog,deepseek,记忆档案与时间,0,1,1
+CA-0828,Women and Dog,deepseek,权力与控制,0,2,2
+CA-0828,Women and Dog,deepseek,资本消费与劳动,1,1,1
+CA-0828,Women and Dog,deepseek,迁移边境与故土,0,1,0
+CA-0828,Women and Dog,deepseek,暴力压迫与伤害,0,1,1
+CA-0828,Women and Dog,deepseek,参与与协作,0,0,0
+CA-0828,Women and Dog,deepseek,技术数据与系统,0,0,0
+CA-0828,Women and Dog,deepseek,生态土地与非人环境,0,0,0
+CA-0828,Women and Dog,deepseek,艺术本体媒介与意义,3,3,3
+CA-0828,Women and Dog,deepseek,机构作者与正典,0,1,1
+CA-0828,Women and Dog,deepseek,形式组织与视觉语言,3,3,3
+CA-0828,Women and Dog,deepseek,空间与场地,0,2,2
+CA-0842,Metro-Goldwyn-Mayer,deepseek,身份与再现,0,1,1
+CA-0842,Metro-Goldwyn-Mayer,deepseek,身体与经验,0,1,0
+CA-0842,Metro-Goldwyn-Mayer,deepseek,记忆档案与时间,2,2,1
+CA-0842,Metro-Goldwyn-Mayer,deepseek,权力与控制,0,1,1
+CA-0842,Metro-Goldwyn-Mayer,deepseek,资本消费与劳动,3,2,2
+CA-0842,Metro-Goldwyn-Mayer,deepseek,迁移边境与故土,0,0,0
+CA-0842,Metro-Goldwyn-Mayer,deepseek,暴力压迫与伤害,0,0,0
+CA-0842,Metro-Goldwyn-Mayer,deepseek,参与与协作,0,0,0
+CA-0842,Metro-Goldwyn-Mayer,deepseek,技术数据与系统,3,2,1
+CA-0842,Metro-Goldwyn-Mayer,deepseek,生态土地与非人环境,0,0,0
+CA-0842,Metro-Goldwyn-Mayer,deepseek,艺术本体媒介与意义,3,4,3
+CA-0842,Metro-Goldwyn-Mayer,deepseek,机构作者与正典,2,3,2
+CA-0842,Metro-Goldwyn-Mayer,deepseek,形式组织与视觉语言,4,3,2
+CA-0842,Metro-Goldwyn-Mayer,deepseek,空间与场地,0,1,1
+CA-0845,The Holy Artwork,deepseek,身份与再现,0,2,2
+CA-0845,The Holy Artwork,deepseek,身体与经验,3,3,3
+CA-0845,The Holy Artwork,deepseek,记忆档案与时间,0,1,1
+CA-0845,The Holy Artwork,deepseek,权力与控制,2,3,3
+CA-0845,The Holy Artwork,deepseek,资本消费与劳动,0,1,1
+CA-0845,The Holy Artwork,deepseek,迁移边境与故土,0,0,0
+CA-0845,The Holy Artwork,deepseek,暴力压迫与伤害,0,2,1
+CA-0845,The Holy Artwork,deepseek,参与与协作,3,3,3
+CA-0845,The Holy Artwork,deepseek,技术数据与系统,3,2,2
+CA-0845,The Holy Artwork,deepseek,生态土地与非人环境,0,0,0
+CA-0845,The Holy Artwork,deepseek,艺术本体媒介与意义,4,4,3
+CA-0845,The Holy Artwork,deepseek,机构作者与正典,4,3,2
+CA-0845,The Holy Artwork,deepseek,形式组织与视觉语言,1,2,2
+CA-0845,The Holy Artwork,deepseek,空间与场地,2,3,3
+CA-0900,Skinny Woman,deepseek,身份与再现,4,3,3
+CA-0900,Skinny Woman,deepseek,身体与经验,4,3,3
+CA-0900,Skinny Woman,deepseek,记忆档案与时间,0,0,0
+CA-0900,Skinny Woman,deepseek,权力与控制,0,1,1
+CA-0900,Skinny Woman,deepseek,资本消费与劳动,1,0,0
+CA-0900,Skinny Woman,deepseek,迁移边境与故土,0,0,0
+CA-0900,Skinny Woman,deepseek,暴力压迫与伤害,0,1,0
+CA-0900,Skinny Woman,deepseek,参与与协作,0,0,0
+CA-0900,Skinny Woman,deepseek,技术数据与系统,0,0,0
+CA-0900,Skinny Woman,deepseek,生态土地与非人环境,0,0,0
+CA-0900,Skinny Woman,deepseek,艺术本体媒介与意义,2,2,2
+CA-0900,Skinny Woman,deepseek,机构作者与正典,0,1,1
+CA-0900,Skinny Woman,deepseek,形式组织与视觉语言,3,3,3
+CA-0900,Skinny Woman,deepseek,空间与场地,0,1,1
+CA-0909,Untitled,deepseek,身份与再现,0,0,0
+CA-0909,Untitled,deepseek,身体与经验,0,0,0
+CA-0909,Untitled,deepseek,记忆档案与时间,0,1,1
+CA-0909,Untitled,deepseek,权力与控制,0,0,0
+CA-0909,Untitled,deepseek,资本消费与劳动,0,1,1
+CA-0909,Untitled,deepseek,迁移边境与故土,0,0,0
+CA-0909,Untitled,deepseek,暴力压迫与伤害,0,0,0
+CA-0909,Untitled,deepseek,参与与协作,0,0,0
+CA-0909,Untitled,deepseek,技术数据与系统,4,3,3
+CA-0909,Untitled,deepseek,生态土地与非人环境,0,0,0
+CA-0909,Untitled,deepseek,艺术本体媒介与意义,4,4,4
+CA-0909,Untitled,deepseek,机构作者与正典,0,1,1
+CA-0909,Untitled,deepseek,形式组织与视觉语言,4,3,3
+CA-0909,Untitled,deepseek,空间与场地,2,2,2
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,身份与再现,0,0,0
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,身体与经验,0,0,0
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,记忆档案与时间,3,1,1
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,权力与控制,0,0,0
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,资本消费与劳动,0,0,1
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,迁移边境与故土,0,0,0
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,暴力压迫与伤害,0,0,0
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,参与与协作,0,0,0
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,技术数据与系统,1,1,1
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,生态土地与非人环境,0,0,0
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,艺术本体媒介与意义,3,3,3
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,机构作者与正典,1,2,2
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,形式组织与视觉语言,4,3,3
+CA-0985,"untitled (to Barnett Newman) four, 1971 for Dwan Gallery",deepseek,空间与场地,3,2,2
+CA-1007,Munir,deepseek,身份与再现,2,3,3
+CA-1007,Munir,deepseek,身体与经验,0,1,1
+CA-1007,Munir,deepseek,记忆档案与时间,4,4,4
+CA-1007,Munir,deepseek,权力与控制,3,3,3
+CA-1007,Munir,deepseek,资本消费与劳动,0,0,0
+CA-1007,Munir,deepseek,迁移边境与故土,4,4,3
+CA-1007,Munir,deepseek,暴力压迫与伤害,0,3,2
+CA-1007,Munir,deepseek,参与与协作,4,2,1
+CA-1007,Munir,deepseek,技术数据与系统,0,0,0
+CA-1007,Munir,deepseek,生态土地与非人环境,0,1,1
+CA-1007,Munir,deepseek,艺术本体媒介与意义,0,2,3
+CA-1007,Munir,deepseek,机构作者与正典,0,2,2
+CA-1007,Munir,deepseek,形式组织与视觉语言,0,2,2
+CA-1007,Munir,deepseek,空间与场地,2,2,2
+CA-1049,Ken Moody and Robert Sherman,deepseek,身份与再现,3,4,4
+CA-1049,Ken Moody and Robert Sherman,deepseek,身体与经验,4,3,3
+CA-1049,Ken Moody and Robert Sherman,deepseek,记忆档案与时间,0,1,1
+CA-1049,Ken Moody and Robert Sherman,deepseek,权力与控制,0,2,2
+CA-1049,Ken Moody and Robert Sherman,deepseek,资本消费与劳动,0,0,0
+CA-1049,Ken Moody and Robert Sherman,deepseek,迁移边境与故土,0,1,1
+CA-1049,Ken Moody and Robert Sherman,deepseek,暴力压迫与伤害,0,1,1
+CA-1049,Ken Moody and Robert Sherman,deepseek,参与与协作,0,0,0
+CA-1049,Ken Moody and Robert Sherman,deepseek,技术数据与系统,0,1,1
+CA-1049,Ken Moody and Robert Sherman,deepseek,生态土地与非人环境,0,0,0
+CA-1049,Ken Moody and Robert Sherman,deepseek,艺术本体媒介与意义,1,2,2
+CA-1049,Ken Moody and Robert Sherman,deepseek,机构作者与正典,0,1,1
+CA-1049,Ken Moody and Robert Sherman,deepseek,形式组织与视觉语言,4,4,4
+CA-1049,Ken Moody and Robert Sherman,deepseek,空间与场地,0,1,1
+CA-1062,"Desire, Despair",deepseek,身份与再现,0,1,1
+CA-1062,"Desire, Despair",deepseek,身体与经验,3,2,2
+CA-1062,"Desire, Despair",deepseek,记忆档案与时间,2,1,1
+CA-1062,"Desire, Despair",deepseek,权力与控制,0,0,0
+CA-1062,"Desire, Despair",deepseek,资本消费与劳动,3,1,1
+CA-1062,"Desire, Despair",deepseek,迁移边境与故土,0,0,0
+CA-1062,"Desire, Despair",deepseek,暴力压迫与伤害,0,1,1
+CA-1062,"Desire, Despair",deepseek,参与与协作,0,0,0
+CA-1062,"Desire, Despair",deepseek,技术数据与系统,0,0,0
+CA-1062,"Desire, Despair",deepseek,生态土地与非人环境,0,0,0
+CA-1062,"Desire, Despair",deepseek,艺术本体媒介与意义,3,3,3
+CA-1062,"Desire, Despair",deepseek,机构作者与正典,0,1,1
+CA-1062,"Desire, Despair",deepseek,形式组织与视觉语言,4,3,3
+CA-1062,"Desire, Despair",deepseek,空间与场地,0,1,2
+CA-1107,"Houston, Texas",deepseek,身份与再现,1,2,1
+CA-1107,"Houston, Texas",deepseek,身体与经验,4,3,3
+CA-1107,"Houston, Texas",deepseek,记忆档案与时间,0,1,0
+CA-1107,"Houston, Texas",deepseek,权力与控制,0,1,0
+CA-1107,"Houston, Texas",deepseek,资本消费与劳动,0,1,0
+CA-1107,"Houston, Texas",deepseek,迁移边境与故土,0,0,0
+CA-1107,"Houston, Texas",deepseek,暴力压迫与伤害,0,1,0
+CA-1107,"Houston, Texas",deepseek,参与与协作,0,1,1
+CA-1107,"Houston, Texas",deepseek,技术数据与系统,0,1,0
+CA-1107,"Houston, Texas",deepseek,生态土地与非人环境,0,0,0
+CA-1107,"Houston, Texas",deepseek,艺术本体媒介与意义,0,2,1
+CA-1107,"Houston, Texas",deepseek,机构作者与正典,0,1,0
+CA-1107,"Houston, Texas",deepseek,形式组织与视觉语言,4,3,3
+CA-1107,"Houston, Texas",deepseek,空间与场地,2,2,2
+CA-1137,Untitled (Shanty),deepseek,身份与再现,0,1,1
+CA-1137,Untitled (Shanty),deepseek,身体与经验,2,1,1
+CA-1137,Untitled (Shanty),deepseek,记忆档案与时间,0,1,1
+CA-1137,Untitled (Shanty),deepseek,权力与控制,0,1,1
+CA-1137,Untitled (Shanty),deepseek,资本消费与劳动,0,1,1
+CA-1137,Untitled (Shanty),deepseek,迁移边境与故土,0,0,0
+CA-1137,Untitled (Shanty),deepseek,暴力压迫与伤害,0,1,1
+CA-1137,Untitled (Shanty),deepseek,参与与协作,0,0,0
+CA-1137,Untitled (Shanty),deepseek,技术数据与系统,0,0,0
+CA-1137,Untitled (Shanty),deepseek,生态土地与非人环境,0,0,0
+CA-1137,Untitled (Shanty),deepseek,艺术本体媒介与意义,4,3,2
+CA-1137,Untitled (Shanty),deepseek,机构作者与正典,0,1,1
+CA-1137,Untitled (Shanty),deepseek,形式组织与视觉语言,3,4,4
+CA-1137,Untitled (Shanty),deepseek,空间与场地,4,3,2
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,身份与再现,4,4,3
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,身体与经验,3,3,3
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,记忆档案与时间,1,1,1
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,权力与控制,0,2,2
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,资本消费与劳动,2,2,2
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,迁移边境与故土,0,2,1
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,暴力压迫与伤害,0,1,1
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,参与与协作,0,0,0
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,技术数据与系统,0,0,1
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,生态土地与非人环境,0,0,0
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,艺术本体媒介与意义,0,2,2
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,机构作者与正典,0,1,1
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,形式组织与视觉语言,3,3,3
+CA-1138,"Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",deepseek,空间与场地,0,1,1
+CA-1208,The Abandoned,deepseek,身份与再现,0,1,1
+CA-1208,The Abandoned,deepseek,身体与经验,0,1,1
+CA-1208,The Abandoned,deepseek,记忆档案与时间,0,2,2
+CA-1208,The Abandoned,deepseek,权力与控制,0,3,2
+CA-1208,The Abandoned,deepseek,资本消费与劳动,3,1,1
+CA-1208,The Abandoned,deepseek,迁移边境与故土,0,1,1
+CA-1208,The Abandoned,deepseek,暴力压迫与伤害,0,2,2
+CA-1208,The Abandoned,deepseek,参与与协作,0,1,1
+CA-1208,The Abandoned,deepseek,技术数据与系统,1,1,1
+CA-1208,The Abandoned,deepseek,生态土地与非人环境,4,1,1
+CA-1208,The Abandoned,deepseek,艺术本体媒介与意义,3,2,2
+CA-1208,The Abandoned,deepseek,机构作者与正典,0,1,1
+CA-1208,The Abandoned,deepseek,形式组织与视觉语言,2,3,3
+CA-1208,The Abandoned,deepseek,空间与场地,4,3,3
+CA-1209,Difficult to Birth,deepseek,身份与再现,0,1,1
+CA-1209,Difficult to Birth,deepseek,身体与经验,0,2,1
+CA-1209,Difficult to Birth,deepseek,记忆档案与时间,0,3,2
+CA-1209,Difficult to Birth,deepseek,权力与控制,0,1,1
+CA-1209,Difficult to Birth,deepseek,资本消费与劳动,2,0,0
+CA-1209,Difficult to Birth,deepseek,迁移边境与故土,0,1,1
+CA-1209,Difficult to Birth,deepseek,暴力压迫与伤害,0,1,1
+CA-1209,Difficult to Birth,deepseek,参与与协作,0,0,0
+CA-1209,Difficult to Birth,deepseek,技术数据与系统,0,2,1
+CA-1209,Difficult to Birth,deepseek,生态土地与非人环境,3,1,1
+CA-1209,Difficult to Birth,deepseek,艺术本体媒介与意义,3,3,3
+CA-1209,Difficult to Birth,deepseek,机构作者与正典,0,1,1
+CA-1209,Difficult to Birth,deepseek,形式组织与视觉语言,4,3,3
+CA-1209,Difficult to Birth,deepseek,空间与场地,2,1,1
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,身份与再现,0,1,1
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,身体与经验,0,1,1
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,记忆档案与时间,2,3,3
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,权力与控制,0,1,1
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,资本消费与劳动,0,2,2
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,迁移边境与故土,0,2,2
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,暴力压迫与伤害,0,0,0
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,参与与协作,3,1,1
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,技术数据与系统,0,1,2
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,生态土地与非人环境,0,0,0
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,艺术本体媒介与意义,2,3,3
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,机构作者与正典,4,2,2
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,形式组织与视觉语言,1,2,2
+CA-1211,Libreria Borges–World Bookstore: Unclear Past,deepseek,空间与场地,4,3,3
+CA-1271,Stratégie en chambre,deepseek,身份与再现,0,3,3
+CA-1271,Stratégie en chambre,deepseek,身体与经验,0,1,1
+CA-1271,Stratégie en chambre,deepseek,记忆档案与时间,2,2,2
+CA-1271,Stratégie en chambre,deepseek,权力与控制,4,3,3
+CA-1271,Stratégie en chambre,deepseek,资本消费与劳动,0,2,2
+CA-1271,Stratégie en chambre,deepseek,迁移边境与故土,0,1,1
+CA-1271,Stratégie en chambre,deepseek,暴力压迫与伤害,4,2,2
+CA-1271,Stratégie en chambre,deepseek,参与与协作,0,1,1
+CA-1271,Stratégie en chambre,deepseek,技术数据与系统,2,1,1
+CA-1271,Stratégie en chambre,deepseek,生态土地与非人环境,0,1,1
+CA-1271,Stratégie en chambre,deepseek,艺术本体媒介与意义,3,2,3
+CA-1271,Stratégie en chambre,deepseek,机构作者与正典,0,2,2
+CA-1271,Stratégie en chambre,deepseek,形式组织与视觉语言,2,3,3
+CA-1271,Stratégie en chambre,deepseek,空间与场地,3,3,3
+CA-1293,Ice · 96 Central China,deepseek,身份与再现,0,2,1
+CA-1293,Ice · 96 Central China,deepseek,身体与经验,2,2,2
+CA-1293,Ice · 96 Central China,deepseek,记忆档案与时间,0,2,2
+CA-1293,Ice · 96 Central China,deepseek,权力与控制,0,3,3
+CA-1293,Ice · 96 Central China,deepseek,资本消费与劳动,4,3,2
+CA-1293,Ice · 96 Central China,deepseek,迁移边境与故土,0,1,1
+CA-1293,Ice · 96 Central China,deepseek,暴力压迫与伤害,0,2,1
+CA-1293,Ice · 96 Central China,deepseek,参与与协作,4,3,3
+CA-1293,Ice · 96 Central China,deepseek,技术数据与系统,0,1,1
+CA-1293,Ice · 96 Central China,deepseek,生态土地与非人环境,0,1,1
+CA-1293,Ice · 96 Central China,deepseek,艺术本体媒介与意义,2,3,3
+CA-1293,Ice · 96 Central China,deepseek,机构作者与正典,0,2,2
+CA-1293,Ice · 96 Central China,deepseek,形式组织与视觉语言,0,3,2
+CA-1293,Ice · 96 Central China,deepseek,空间与场地,4,3,3
+CA-1339,Obsessive Memories,deepseek,身份与再现,4,3,3
+CA-1339,Obsessive Memories,deepseek,身体与经验,4,4,3
+CA-1339,Obsessive Memories,deepseek,记忆档案与时间,0,3,2
+CA-1339,Obsessive Memories,deepseek,权力与控制,0,2,2
+CA-1339,Obsessive Memories,deepseek,资本消费与劳动,3,1,1
+CA-1339,Obsessive Memories,deepseek,迁移边境与故土,0,0,0
+CA-1339,Obsessive Memories,deepseek,暴力压迫与伤害,0,2,1
+CA-1339,Obsessive Memories,deepseek,参与与协作,0,0,0
+CA-1339,Obsessive Memories,deepseek,技术数据与系统,0,1,0
+CA-1339,Obsessive Memories,deepseek,生态土地与非人环境,0,0,0
+CA-1339,Obsessive Memories,deepseek,艺术本体媒介与意义,3,3,3
+CA-1339,Obsessive Memories,deepseek,机构作者与正典,0,1,1
+CA-1339,Obsessive Memories,deepseek,形式组织与视觉语言,3,3,3
+CA-1339,Obsessive Memories,deepseek,空间与场地,0,2,2
+CA-1432,Coffin Paint 070329,deepseek,身份与再现,0,0,0
+CA-1432,Coffin Paint 070329,deepseek,身体与经验,1,1,1
+CA-1432,Coffin Paint 070329,deepseek,记忆档案与时间,4,3,2
+CA-1432,Coffin Paint 070329,deepseek,权力与控制,0,0,0
+CA-1432,Coffin Paint 070329,deepseek,资本消费与劳动,2,1,1
+CA-1432,Coffin Paint 070329,deepseek,迁移边境与故土,0,0,0
+CA-1432,Coffin Paint 070329,deepseek,暴力压迫与伤害,0,0,0
+CA-1432,Coffin Paint 070329,deepseek,参与与协作,0,0,0
+CA-1432,Coffin Paint 070329,deepseek,技术数据与系统,0,0,0
+CA-1432,Coffin Paint 070329,deepseek,生态土地与非人环境,0,0,0
+CA-1432,Coffin Paint 070329,deepseek,艺术本体媒介与意义,4,3,3
+CA-1432,Coffin Paint 070329,deepseek,机构作者与正典,0,1,1
+CA-1432,Coffin Paint 070329,deepseek,形式组织与视觉语言,4,4,4
+CA-1432,Coffin Paint 070329,deepseek,空间与场地,0,1,1
+CA-1508,Shangri-La,deepseek,身份与再现,2,2,1
+CA-1508,Shangri-La,deepseek,身体与经验,0,1,1
+CA-1508,Shangri-La,deepseek,记忆档案与时间,2,2,2
+CA-1508,Shangri-La,deepseek,权力与控制,0,2,2
+CA-1508,Shangri-La,deepseek,资本消费与劳动,3,2,2
+CA-1508,Shangri-La,deepseek,迁移边境与故土,1,3,2
+CA-1508,Shangri-La,deepseek,暴力压迫与伤害,0,1,1
+CA-1508,Shangri-La,deepseek,参与与协作,0,1,0
+CA-1508,Shangri-La,deepseek,技术数据与系统,0,1,1
+CA-1508,Shangri-La,deepseek,生态土地与非人环境,0,2,2
+CA-1508,Shangri-La,deepseek,艺术本体媒介与意义,4,3,3
+CA-1508,Shangri-La,deepseek,机构作者与正典,0,2,1
+CA-1508,Shangri-La,deepseek,形式组织与视觉语言,2,3,3
+CA-1508,Shangri-La,deepseek,空间与场地,3,3,2
+CA-1517,Lighting Object T,deepseek,身份与再现,0,0,0
+CA-1517,Lighting Object T,deepseek,身体与经验,2,0,0
+CA-1517,Lighting Object T,deepseek,记忆档案与时间,0,0,0
+CA-1517,Lighting Object T,deepseek,权力与控制,0,0,0
+CA-1517,Lighting Object T,deepseek,资本消费与劳动,0,0,0
+CA-1517,Lighting Object T,deepseek,迁移边境与故土,0,0,0
+CA-1517,Lighting Object T,deepseek,暴力压迫与伤害,0,0,0
+CA-1517,Lighting Object T,deepseek,参与与协作,0,0,0
+CA-1517,Lighting Object T,deepseek,技术数据与系统,3,2,2
+CA-1517,Lighting Object T,deepseek,生态土地与非人环境,0,0,0
+CA-1517,Lighting Object T,deepseek,艺术本体媒介与意义,4,3,2
+CA-1517,Lighting Object T,deepseek,机构作者与正典,0,0,0
+CA-1517,Lighting Object T,deepseek,形式组织与视觉语言,4,3,3
+CA-1517,Lighting Object T,deepseek,空间与场地,2,2,2
+CA-1526,Four Malay Stories,deepseek,身份与再现,4,4,4
+CA-1526,Four Malay Stories,deepseek,身体与经验,4,3,3
+CA-1526,Four Malay Stories,deepseek,记忆档案与时间,3,2,2
+CA-1526,Four Malay Stories,deepseek,权力与控制,1,2,2
+CA-1526,Four Malay Stories,deepseek,资本消费与劳动,0,1,1
+CA-1526,Four Malay Stories,deepseek,迁移边境与故土,0,2,2
+CA-1526,Four Malay Stories,deepseek,暴力压迫与伤害,0,1,1
+CA-1526,Four Malay Stories,deepseek,参与与协作,0,1,1
+CA-1526,Four Malay Stories,deepseek,技术数据与系统,2,2,2
+CA-1526,Four Malay Stories,deepseek,生态土地与非人环境,0,0,0
+CA-1526,Four Malay Stories,deepseek,艺术本体媒介与意义,3,3,3
+CA-1526,Four Malay Stories,deepseek,机构作者与正典,0,2,2
+CA-1526,Four Malay Stories,deepseek,形式组织与视觉语言,2,3,3
+CA-1526,Four Malay Stories,deepseek,空间与场地,0,2,1
+CA-1574,"Fire Painting, Butterfly",deepseek,身份与再现,1,0,0
+CA-1574,"Fire Painting, Butterfly",deepseek,身体与经验,1,1,1
+CA-1574,"Fire Painting, Butterfly",deepseek,记忆档案与时间,2,2,1
+CA-1574,"Fire Painting, Butterfly",deepseek,权力与控制,0,0,0
+CA-1574,"Fire Painting, Butterfly",deepseek,资本消费与劳动,0,0,0
+CA-1574,"Fire Painting, Butterfly",deepseek,迁移边境与故土,0,0,0
+CA-1574,"Fire Painting, Butterfly",deepseek,暴力压迫与伤害,0,1,1
+CA-1574,"Fire Painting, Butterfly",deepseek,参与与协作,0,0,0
+CA-1574,"Fire Painting, Butterfly",deepseek,技术数据与系统,0,1,1
+CA-1574,"Fire Painting, Butterfly",deepseek,生态土地与非人环境,0,1,1
+CA-1574,"Fire Painting, Butterfly",deepseek,艺术本体媒介与意义,4,3,3
+CA-1574,"Fire Painting, Butterfly",deepseek,机构作者与正典,0,1,1
+CA-1574,"Fire Painting, Butterfly",deepseek,形式组织与视觉语言,4,3,3
+CA-1574,"Fire Painting, Butterfly",deepseek,空间与场地,0,1,1
+CA-1652,Sargasso,deepseek,身份与再现,4,1,1
+CA-1652,Sargasso,deepseek,身体与经验,3,3,3
+CA-1652,Sargasso,deepseek,记忆档案与时间,2,1,1
+CA-1652,Sargasso,deepseek,权力与控制,2,1,1
+CA-1652,Sargasso,deepseek,资本消费与劳动,0,0,1
+CA-1652,Sargasso,deepseek,迁移边境与故土,0,1,1
+CA-1652,Sargasso,deepseek,暴力压迫与伤害,1,2,1
+CA-1652,Sargasso,deepseek,参与与协作,0,0,0
+CA-1652,Sargasso,deepseek,技术数据与系统,0,1,1
+CA-1652,Sargasso,deepseek,生态土地与非人环境,0,1,1
+CA-1652,Sargasso,deepseek,艺术本体媒介与意义,3,2,3
+CA-1652,Sargasso,deepseek,机构作者与正典,0,1,1
+CA-1652,Sargasso,deepseek,形式组织与视觉语言,3,3,3
+CA-1652,Sargasso,deepseek,空间与场地,2,3,3
+CA-1699,Glass Doors,deepseek,身份与再现,2,0,0
+CA-1699,Glass Doors,deepseek,身体与经验,0,0,0
+CA-1699,Glass Doors,deepseek,记忆档案与时间,2,1,1
+CA-1699,Glass Doors,deepseek,权力与控制,0,0,0
+CA-1699,Glass Doors,deepseek,资本消费与劳动,0,0,0
+CA-1699,Glass Doors,deepseek,迁移边境与故土,2,0,0
+CA-1699,Glass Doors,deepseek,暴力压迫与伤害,0,0,0
+CA-1699,Glass Doors,deepseek,参与与协作,0,0,0
+CA-1699,Glass Doors,deepseek,技术数据与系统,2,1,0
+CA-1699,Glass Doors,deepseek,生态土地与非人环境,0,0,0
+CA-1699,Glass Doors,deepseek,艺术本体媒介与意义,3,2,2
+CA-1699,Glass Doors,deepseek,机构作者与正典,0,1,1
+CA-1699,Glass Doors,deepseek,形式组织与视觉语言,4,4,4
+CA-1699,Glass Doors,deepseek,空间与场地,3,3,3
+CA-1745,Centrifuge,deepseek,身份与再现,0,0,0
+CA-1745,Centrifuge,deepseek,身体与经验,2,1,1
+CA-1745,Centrifuge,deepseek,记忆档案与时间,0,2,2
+CA-1745,Centrifuge,deepseek,权力与控制,0,1,1
+CA-1745,Centrifuge,deepseek,资本消费与劳动,0,1,1
+CA-1745,Centrifuge,deepseek,迁移边境与故土,0,0,0
+CA-1745,Centrifuge,deepseek,暴力压迫与伤害,0,0,0
+CA-1745,Centrifuge,deepseek,参与与协作,0,1,1
+CA-1745,Centrifuge,deepseek,技术数据与系统,4,3,2
+CA-1745,Centrifuge,deepseek,生态土地与非人环境,0,1,1
+CA-1745,Centrifuge,deepseek,艺术本体媒介与意义,4,3,3
+CA-1745,Centrifuge,deepseek,机构作者与正典,0,1,1
+CA-1745,Centrifuge,deepseek,形式组织与视觉语言,3,4,3
+CA-1745,Centrifuge,deepseek,空间与场地,4,4,4
+CA-1858,Sémaphora III,deepseek,身份与再现,0,0,0
+CA-1858,Sémaphora III,deepseek,身体与经验,2,0,1
+CA-1858,Sémaphora III,deepseek,记忆档案与时间,0,1,1
+CA-1858,Sémaphora III,deepseek,权力与控制,0,0,0
+CA-1858,Sémaphora III,deepseek,资本消费与劳动,0,0,1
+CA-1858,Sémaphora III,deepseek,迁移边境与故土,0,0,0
+CA-1858,Sémaphora III,deepseek,暴力压迫与伤害,0,0,0
+CA-1858,Sémaphora III,deepseek,参与与协作,0,0,1
+CA-1858,Sémaphora III,deepseek,技术数据与系统,4,2,2
+CA-1858,Sémaphora III,deepseek,生态土地与非人环境,0,0,0
+CA-1858,Sémaphora III,deepseek,艺术本体媒介与意义,3,3,3
+CA-1858,Sémaphora III,deepseek,机构作者与正典,0,1,1
+CA-1858,Sémaphora III,deepseek,形式组织与视觉语言,4,4,4
+CA-1858,Sémaphora III,deepseek,空间与场地,1,2,2
+CA-1886,Les larmes d'acier,deepseek,身份与再现,2,3,3
+CA-1886,Les larmes d'acier,deepseek,身体与经验,3,3,3
+CA-1886,Les larmes d'acier,deepseek,记忆档案与时间,0,2,2
+CA-1886,Les larmes d'acier,deepseek,权力与控制,2,2,1
+CA-1886,Les larmes d'acier,deepseek,资本消费与劳动,0,1,0
+CA-1886,Les larmes d'acier,deepseek,迁移边境与故土,0,1,1
+CA-1886,Les larmes d'acier,deepseek,暴力压迫与伤害,0,2,2
+CA-1886,Les larmes d'acier,deepseek,参与与协作,0,1,1
+CA-1886,Les larmes d'acier,deepseek,技术数据与系统,3,3,3
+CA-1886,Les larmes d'acier,deepseek,生态土地与非人环境,0,0,0
+CA-1886,Les larmes d'acier,deepseek,艺术本体媒介与意义,2,3,3
+CA-1886,Les larmes d'acier,deepseek,机构作者与正典,0,2,1
+CA-1886,Les larmes d'acier,deepseek,形式组织与视觉语言,3,3,3
+CA-1886,Les larmes d'acier,deepseek,空间与场地,4,3,3
+CA-1887,Les Pissenlits,deepseek,身份与再现,0,0,0
+CA-1887,Les Pissenlits,deepseek,身体与经验,3,1,2
+CA-1887,Les Pissenlits,deepseek,记忆档案与时间,0,1,0
+CA-1887,Les Pissenlits,deepseek,权力与控制,0,0,0
+CA-1887,Les Pissenlits,deepseek,资本消费与劳动,0,0,0
+CA-1887,Les Pissenlits,deepseek,迁移边境与故土,0,0,0
+CA-1887,Les Pissenlits,deepseek,暴力压迫与伤害,0,0,0
+CA-1887,Les Pissenlits,deepseek,参与与协作,4,1,3
+CA-1887,Les Pissenlits,deepseek,技术数据与系统,4,3,3
+CA-1887,Les Pissenlits,deepseek,生态土地与非人环境,1,2,1
+CA-1887,Les Pissenlits,deepseek,艺术本体媒介与意义,2,2,2
+CA-1887,Les Pissenlits,deepseek,机构作者与正典,0,1,0
+CA-1887,Les Pissenlits,deepseek,形式组织与视觉语言,2,2,2
+CA-1887,Les Pissenlits,deepseek,空间与场地,2,2,2
+CA-1898,Television Delivers People,deepseek,身份与再现,1,1,1
+CA-1898,Television Delivers People,deepseek,身体与经验,0,0,0
+CA-1898,Television Delivers People,deepseek,记忆档案与时间,0,1,1
+CA-1898,Television Delivers People,deepseek,权力与控制,3,4,3
+CA-1898,Television Delivers People,deepseek,资本消费与劳动,4,4,4
+CA-1898,Television Delivers People,deepseek,迁移边境与故土,0,0,0
+CA-1898,Television Delivers People,deepseek,暴力压迫与伤害,0,2,2
+CA-1898,Television Delivers People,deepseek,参与与协作,0,1,0
+CA-1898,Television Delivers People,deepseek,技术数据与系统,4,4,3
+CA-1898,Television Delivers People,deepseek,生态土地与非人环境,0,0,0
+CA-1898,Television Delivers People,deepseek,艺术本体媒介与意义,3,3,3
+CA-1898,Television Delivers People,deepseek,机构作者与正典,2,2,1
+CA-1898,Television Delivers People,deepseek,形式组织与视觉语言,2,2,2
+CA-1898,Television Delivers People,deepseek,空间与场地,0,2,1
+CA-1936,Poetry Machine,deepseek,身份与再现,0,1,1
+CA-1936,Poetry Machine,deepseek,身体与经验,1,2,1
+CA-1936,Poetry Machine,deepseek,记忆档案与时间,0,2,2
+CA-1936,Poetry Machine,deepseek,权力与控制,0,2,2
+CA-1936,Poetry Machine,deepseek,资本消费与劳动,0,0,0
+CA-1936,Poetry Machine,deepseek,迁移边境与故土,0,0,0
+CA-1936,Poetry Machine,deepseek,暴力压迫与伤害,0,2,2
+CA-1936,Poetry Machine,deepseek,参与与协作,4,2,2
+CA-1936,Poetry Machine,deepseek,技术数据与系统,4,4,3
+CA-1936,Poetry Machine,deepseek,生态土地与非人环境,0,0,0
+CA-1936,Poetry Machine,deepseek,艺术本体媒介与意义,4,4,3
+CA-1936,Poetry Machine,deepseek,机构作者与正典,2,1,1
+CA-1936,Poetry Machine,deepseek,形式组织与视觉语言,2,2,2
+CA-1936,Poetry Machine,deepseek,空间与场地,3,3,3
+CA-1956,migrtaion,deepseek,身份与再现,2,3,3
+CA-1956,migrtaion,deepseek,身体与经验,1,2,2
+CA-1956,migrtaion,deepseek,记忆档案与时间,2,3,3
+CA-1956,migrtaion,deepseek,权力与控制,0,2,2
+CA-1956,migrtaion,deepseek,资本消费与劳动,0,1,1
+CA-1956,migrtaion,deepseek,迁移边境与故土,4,4,4
+CA-1956,migrtaion,deepseek,暴力压迫与伤害,0,3,2
+CA-1956,migrtaion,deepseek,参与与协作,3,0,0
+CA-1956,migrtaion,deepseek,技术数据与系统,3,0,1
+CA-1956,migrtaion,deepseek,生态土地与非人环境,0,0,0
+CA-1956,migrtaion,deepseek,艺术本体媒介与意义,2,2,2
+CA-1956,migrtaion,deepseek,机构作者与正典,0,1,1
+CA-1956,migrtaion,deepseek,形式组织与视觉语言,3,2,2
+CA-1956,migrtaion,deepseek,空间与场地,0,1,1
+CA-1973,GTX,deepseek,身份与再现,1,0,0
+CA-1973,GTX,deepseek,身体与经验,3,1,1
+CA-1973,GTX,deepseek,记忆档案与时间,0,0,0
+CA-1973,GTX,deepseek,权力与控制,2,0,0
+CA-1973,GTX,deepseek,资本消费与劳动,2,0,0
+CA-1973,GTX,deepseek,迁移边境与故土,0,0,0
+CA-1973,GTX,deepseek,暴力压迫与伤害,0,0,0
+CA-1973,GTX,deepseek,参与与协作,0,0,0
+CA-1973,GTX,deepseek,技术数据与系统,2,1,1
+CA-1973,GTX,deepseek,生态土地与非人环境,0,0,0
+CA-1973,GTX,deepseek,艺术本体媒介与意义,2,2,2
+CA-1973,GTX,deepseek,机构作者与正典,0,0,0
+CA-1973,GTX,deepseek,形式组织与视觉语言,4,3,4
+CA-1973,GTX,deepseek,空间与场地,0,2,2
+CA-1974,Gaussian-Quadratic,deepseek,身份与再现,0,0,0
+CA-1974,Gaussian-Quadratic,deepseek,身体与经验,0,0,0
+CA-1974,Gaussian-Quadratic,deepseek,记忆档案与时间,0,1,1
+CA-1974,Gaussian-Quadratic,deepseek,权力与控制,0,0,0
+CA-1974,Gaussian-Quadratic,deepseek,资本消费与劳动,0,0,1
+CA-1974,Gaussian-Quadratic,deepseek,迁移边境与故土,0,0,0
+CA-1974,Gaussian-Quadratic,deepseek,暴力压迫与伤害,0,0,0
+CA-1974,Gaussian-Quadratic,deepseek,参与与协作,0,0,0
+CA-1974,Gaussian-Quadratic,deepseek,技术数据与系统,4,4,4
+CA-1974,Gaussian-Quadratic,deepseek,生态土地与非人环境,0,0,0
+CA-1974,Gaussian-Quadratic,deepseek,艺术本体媒介与意义,3,3,3
+CA-1974,Gaussian-Quadratic,deepseek,机构作者与正典,0,1,1
+CA-1974,Gaussian-Quadratic,deepseek,形式组织与视觉语言,4,3,3
+CA-1974,Gaussian-Quadratic,deepseek,空间与场地,0,0,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,身份与再现,0,0,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,身体与经验,1,0,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,记忆档案与时间,0,1,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,权力与控制,0,2,1
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,资本消费与劳动,0,0,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,迁移边境与故土,0,0,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,暴力压迫与伤害,0,1,1
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,参与与协作,0,0,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,技术数据与系统,4,2,3
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,生态土地与非人环境,0,0,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,艺术本体媒介与意义,3,2,2
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,机构作者与正典,0,1,0
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,形式组织与视觉语言,4,3,3
+CA-1989,Ansichten eines Bauern – Bedrohung I,deepseek,空间与场地,3,2,1
+CA-2043,Sculpturing a Peace Monument,deepseek,身份与再现,0,1,1
+CA-2043,Sculpturing a Peace Monument,deepseek,身体与经验,0,1,2
+CA-2043,Sculpturing a Peace Monument,deepseek,记忆档案与时间,3,1,1
+CA-2043,Sculpturing a Peace Monument,deepseek,权力与控制,2,2,2
+CA-2043,Sculpturing a Peace Monument,deepseek,资本消费与劳动,0,1,1
+CA-2043,Sculpturing a Peace Monument,deepseek,迁移边境与故土,0,0,0
+CA-2043,Sculpturing a Peace Monument,deepseek,暴力压迫与伤害,4,3,3
+CA-2043,Sculpturing a Peace Monument,deepseek,参与与协作,0,1,1
+CA-2043,Sculpturing a Peace Monument,deepseek,技术数据与系统,4,3,3
+CA-2043,Sculpturing a Peace Monument,deepseek,生态土地与非人环境,0,0,1
+CA-2043,Sculpturing a Peace Monument,deepseek,艺术本体媒介与意义,4,3,3
+CA-2043,Sculpturing a Peace Monument,deepseek,机构作者与正典,0,1,2
+CA-2043,Sculpturing a Peace Monument,deepseek,形式组织与视觉语言,1,2,2
+CA-2043,Sculpturing a Peace Monument,deepseek,空间与场地,2,2,1
+CA-2045,Liquid Views,deepseek,身份与再现,2,1,1
+CA-2045,Liquid Views,deepseek,身体与经验,4,3,3
+CA-2045,Liquid Views,deepseek,记忆档案与时间,0,1,1
+CA-2045,Liquid Views,deepseek,权力与控制,1,1,1
+CA-2045,Liquid Views,deepseek,资本消费与劳动,0,0,0
+CA-2045,Liquid Views,deepseek,迁移边境与故土,0,0,0
+CA-2045,Liquid Views,deepseek,暴力压迫与伤害,0,0,0
+CA-2045,Liquid Views,deepseek,参与与协作,4,2,3
+CA-2045,Liquid Views,deepseek,技术数据与系统,4,4,4
+CA-2045,Liquid Views,deepseek,生态土地与非人环境,0,0,0
+CA-2045,Liquid Views,deepseek,艺术本体媒介与意义,3,3,2
+CA-2045,Liquid Views,deepseek,机构作者与正典,0,1,1
+CA-2045,Liquid Views,deepseek,形式组织与视觉语言,2,3,3
+CA-2045,Liquid Views,deepseek,空间与场地,3,3,3
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,身份与再现,0,0,0
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,身体与经验,1,0,0
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,记忆档案与时间,0,1,1
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,权力与控制,0,1,0
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,资本消费与劳动,0,0,0
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,迁移边境与故土,0,0,0
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,暴力压迫与伤害,0,0,0
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,参与与协作,0,0,1
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,技术数据与系统,3,2,2
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,生态土地与非人环境,0,1,0
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,艺术本体媒介与意义,3,2,2
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,机构作者与正典,0,2,1
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,形式组织与视觉语言,4,3,3
+CA-2056,Lichtblitz [alternativer Titel: mosstrut zkm],deepseek,空间与场地,4,4,4
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,身份与再现,3,3,3
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,身体与经验,2,3,2
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,记忆档案与时间,3,3,3
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,权力与控制,4,3,3
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,资本消费与劳动,0,1,1
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,迁移边境与故土,4,3,3
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,暴力压迫与伤害,2,2,2
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,参与与协作,0,0,0
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,技术数据与系统,0,0,1
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,生态土地与非人环境,0,1,1
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,艺术本体媒介与意义,2,3,3
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,机构作者与正典,0,2,2
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,形式组织与视觉语言,4,4,4
+CA-0150,Untitled (A Correct Chart of Hispaniola with the Windward Passage),deepseek,空间与场地,3,2,2
+CA-0172,Untitled (Vessel),deepseek,身份与再现,0,1,1
+CA-0172,Untitled (Vessel),deepseek,身体与经验,2,1,1
+CA-0172,Untitled (Vessel),deepseek,记忆档案与时间,0,2,1
+CA-0172,Untitled (Vessel),deepseek,权力与控制,0,0,0
+CA-0172,Untitled (Vessel),deepseek,资本消费与劳动,0,1,0
+CA-0172,Untitled (Vessel),deepseek,迁移边境与故土,0,1,0
+CA-0172,Untitled (Vessel),deepseek,暴力压迫与伤害,0,0,0
+CA-0172,Untitled (Vessel),deepseek,参与与协作,0,0,0
+CA-0172,Untitled (Vessel),deepseek,技术数据与系统,0,1,1
+CA-0172,Untitled (Vessel),deepseek,生态土地与非人环境,0,1,1
+CA-0172,Untitled (Vessel),deepseek,艺术本体媒介与意义,4,3,2
+CA-0172,Untitled (Vessel),deepseek,机构作者与正典,0,1,1
+CA-0172,Untitled (Vessel),deepseek,形式组织与视觉语言,4,3,3
+CA-0172,Untitled (Vessel),deepseek,空间与场地,1,1,2
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,身份与再现,1,1,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,身体与经验,0,0,0
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,记忆档案与时间,0,1,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,权力与控制,0,1,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,资本消费与劳动,3,2,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,迁移边境与故土,0,1,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,暴力压迫与伤害,0,0,0
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,参与与协作,0,0,0
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,技术数据与系统,0,1,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,生态土地与非人环境,2,2,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,艺术本体媒介与意义,1,2,2
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,机构作者与正典,0,1,1
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,形式组织与视觉语言,3,3,3
+CA-0193,"Fenetre, Eastlake Greens, San Diego",deepseek,空间与场地,4,2,2
+CA-0210,Paradise for a Tourist Brochure,deepseek,身份与再现,2,2,1
+CA-0210,Paradise for a Tourist Brochure,deepseek,身体与经验,0,1,1
+CA-0210,Paradise for a Tourist Brochure,deepseek,记忆档案与时间,3,2,2
+CA-0210,Paradise for a Tourist Brochure,deepseek,权力与控制,3,2,2
+CA-0210,Paradise for a Tourist Brochure,deepseek,资本消费与劳动,2,2,2
+CA-0210,Paradise for a Tourist Brochure,deepseek,迁移边境与故土,0,2,1
+CA-0210,Paradise for a Tourist Brochure,deepseek,暴力压迫与伤害,2,1,1
+CA-0210,Paradise for a Tourist Brochure,deepseek,参与与协作,0,0,0
+CA-0210,Paradise for a Tourist Brochure,deepseek,技术数据与系统,0,1,1
+CA-0210,Paradise for a Tourist Brochure,deepseek,生态土地与非人环境,0,2,1
+CA-0210,Paradise for a Tourist Brochure,deepseek,艺术本体媒介与意义,2,3,3
+CA-0210,Paradise for a Tourist Brochure,deepseek,机构作者与正典,0,2,2
+CA-0210,Paradise for a Tourist Brochure,deepseek,形式组织与视觉语言,4,3,3
+CA-0210,Paradise for a Tourist Brochure,deepseek,空间与场地,0,1,1
+CA-0249,Badge of Honor,deepseek,身份与再现,3,3,3
+CA-0249,Badge of Honor,deepseek,身体与经验,3,2,2
+CA-0249,Badge of Honor,deepseek,记忆档案与时间,0,3,2
+CA-0249,Badge of Honor,deepseek,权力与控制,4,2,1
+CA-0249,Badge of Honor,deepseek,资本消费与劳动,0,1,0
+CA-0249,Badge of Honor,deepseek,迁移边境与故土,1,2,1
+CA-0249,Badge of Honor,deepseek,暴力压迫与伤害,2,2,1
+CA-0249,Badge of Honor,deepseek,参与与协作,0,1,0
+CA-0249,Badge of Honor,deepseek,技术数据与系统,2,1,1
+CA-0249,Badge of Honor,deepseek,生态土地与非人环境,0,0,0
+CA-0249,Badge of Honor,deepseek,艺术本体媒介与意义,0,2,2
+CA-0249,Badge of Honor,deepseek,机构作者与正典,0,2,1
+CA-0249,Badge of Honor,deepseek,形式组织与视觉语言,0,2,2
+CA-0249,Badge of Honor,deepseek,空间与场地,4,1,1
+CA-0250,The Elevated Wetlands,deepseek,身份与再现,0,0,0
+CA-0250,The Elevated Wetlands,deepseek,身体与经验,0,0,1
+CA-0250,The Elevated Wetlands,deepseek,记忆档案与时间,0,1,1
+CA-0250,The Elevated Wetlands,deepseek,权力与控制,0,0,1
+CA-0250,The Elevated Wetlands,deepseek,资本消费与劳动,0,0,1
+CA-0250,The Elevated Wetlands,deepseek,迁移边境与故土,0,0,0
+CA-0250,The Elevated Wetlands,deepseek,暴力压迫与伤害,0,0,0
+CA-0250,The Elevated Wetlands,deepseek,参与与协作,0,1,1
+CA-0250,The Elevated Wetlands,deepseek,技术数据与系统,3,2,1
+CA-0250,The Elevated Wetlands,deepseek,生态土地与非人环境,4,4,4
+CA-0250,The Elevated Wetlands,deepseek,艺术本体媒介与意义,3,2,2
+CA-0250,The Elevated Wetlands,deepseek,机构作者与正典,0,1,1
+CA-0250,The Elevated Wetlands,deepseek,形式组织与视觉语言,2,3,3
+CA-0250,The Elevated Wetlands,deepseek,空间与场地,4,3,3
+CA-0286,Panorama of Mount Lu,deepseek,身份与再现,2,0,0
+CA-0286,Panorama of Mount Lu,deepseek,身体与经验,0,1,0
+CA-0286,Panorama of Mount Lu,deepseek,记忆档案与时间,2,2,1
+CA-0286,Panorama of Mount Lu,deepseek,权力与控制,0,0,0
+CA-0286,Panorama of Mount Lu,deepseek,资本消费与劳动,0,0,0
+CA-0286,Panorama of Mount Lu,deepseek,迁移边境与故土,0,1,0
+CA-0286,Panorama of Mount Lu,deepseek,暴力压迫与伤害,0,0,0
+CA-0286,Panorama of Mount Lu,deepseek,参与与协作,0,0,0
+CA-0286,Panorama of Mount Lu,deepseek,技术数据与系统,0,1,1
+CA-0286,Panorama of Mount Lu,deepseek,生态土地与非人环境,1,2,2
+CA-0286,Panorama of Mount Lu,deepseek,艺术本体媒介与意义,2,2,2
+CA-0286,Panorama of Mount Lu,deepseek,机构作者与正典,0,1,1
+CA-0286,Panorama of Mount Lu,deepseek,形式组织与视觉语言,4,4,4
+CA-0286,Panorama of Mount Lu,deepseek,空间与场地,4,2,1
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,身份与再现,3,2,2
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,身体与经验,0,1,1
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,记忆档案与时间,3,4,3
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,权力与控制,0,2,1
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,资本消费与劳动,0,0,0
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,迁移边境与故土,0,2,1
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,暴力压迫与伤害,0,1,0
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,参与与协作,0,1,1
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,技术数据与系统,0,0,0
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,生态土地与非人环境,3,3,2
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,艺术本体媒介与意义,2,2,2
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,机构作者与正典,0,2,2
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,形式组织与视觉语言,4,4,3
+CA-0293,"Yarla Jukurrpa (Bush Potato Dreaming), a painting",deepseek,空间与场地,3,1,1
+CA-3041,Controlled Series,deepseek,身份与再现,0,0,0
+CA-3041,Controlled Series,deepseek,身体与经验,1,0,0
+CA-3041,Controlled Series,deepseek,记忆档案与时间,2,1,1
+CA-3041,Controlled Series,deepseek,权力与控制,0,2,1
+CA-3041,Controlled Series,deepseek,资本消费与劳动,0,1,1
+CA-3041,Controlled Series,deepseek,迁移边境与故土,0,0,0
+CA-3041,Controlled Series,deepseek,暴力压迫与伤害,0,1,0
+CA-3041,Controlled Series,deepseek,参与与协作,0,0,0
+CA-3041,Controlled Series,deepseek,技术数据与系统,1,1,0
+CA-3041,Controlled Series,deepseek,生态土地与非人环境,3,0,0
+CA-3041,Controlled Series,deepseek,艺术本体媒介与意义,4,3,4
+CA-3041,Controlled Series,deepseek,机构作者与正典,0,1,2
+CA-3041,Controlled Series,deepseek,形式组织与视觉语言,3,3,3
+CA-3041,Controlled Series,deepseek,空间与场地,2,2,2
+CA-3043,Dollah Jawa,deepseek,身份与再现,3,3,3
+CA-3043,Dollah Jawa,deepseek,身体与经验,1,1,1
+CA-3043,Dollah Jawa,deepseek,记忆档案与时间,4,3,3
+CA-3043,Dollah Jawa,deepseek,权力与控制,3,3,3
+CA-3043,Dollah Jawa,deepseek,资本消费与劳动,0,1,0
+CA-3043,Dollah Jawa,deepseek,迁移边境与故土,4,1,1
+CA-3043,Dollah Jawa,deepseek,暴力压迫与伤害,3,2,1
+CA-3043,Dollah Jawa,deepseek,参与与协作,0,0,0
+CA-3043,Dollah Jawa,deepseek,技术数据与系统,2,1,1
+CA-3043,Dollah Jawa,deepseek,生态土地与非人环境,0,0,0
+CA-3043,Dollah Jawa,deepseek,艺术本体媒介与意义,1,2,2
+CA-3043,Dollah Jawa,deepseek,机构作者与正典,0,2,2
+CA-3043,Dollah Jawa,deepseek,形式组织与视觉语言,2,2,2
+CA-3043,Dollah Jawa,deepseek,空间与场地,3,2,2
+CA-3044,Elephant Utopia,deepseek,身份与再现,1,1,0
+CA-3044,Elephant Utopia,deepseek,身体与经验,0,0,0
+CA-3044,Elephant Utopia,deepseek,记忆档案与时间,1,1,1
+CA-3044,Elephant Utopia,deepseek,权力与控制,2,1,0
+CA-3044,Elephant Utopia,deepseek,资本消费与劳动,3,1,1
+CA-3044,Elephant Utopia,deepseek,迁移边境与故土,0,1,0
+CA-3044,Elephant Utopia,deepseek,暴力压迫与伤害,0,0,0
+CA-3044,Elephant Utopia,deepseek,参与与协作,0,0,0
+CA-3044,Elephant Utopia,deepseek,技术数据与系统,0,1,1
+CA-3044,Elephant Utopia,deepseek,生态土地与非人环境,0,1,0
+CA-3044,Elephant Utopia,deepseek,艺术本体媒介与意义,2,2,2
+CA-3044,Elephant Utopia,deepseek,机构作者与正典,0,1,1
+CA-3044,Elephant Utopia,deepseek,形式组织与视觉语言,4,4,4
+CA-3044,Elephant Utopia,deepseek,空间与场地,4,3,3
+CA-3047,Hut Tep Soda Chan,deepseek,身份与再现,2,2,2
+CA-3047,Hut Tep Soda Chan,deepseek,身体与经验,0,2,2
+CA-3047,Hut Tep Soda Chan,deepseek,记忆档案与时间,4,3,3
+CA-3047,Hut Tep Soda Chan,deepseek,权力与控制,0,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,资本消费与劳动,2,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,迁移边境与故土,0,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,暴力压迫与伤害,0,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,参与与协作,3,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,技术数据与系统,0,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,生态土地与非人环境,0,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,艺术本体媒介与意义,2,3,3
+CA-3047,Hut Tep Soda Chan,deepseek,机构作者与正典,0,1,1
+CA-3047,Hut Tep Soda Chan,deepseek,形式组织与视觉语言,2,3,3
+CA-3047,Hut Tep Soda Chan,deepseek,空间与场地,4,3,3
+CA-3049,Illusion,deepseek,身份与再现,2,2,2
+CA-3049,Illusion,deepseek,身体与经验,0,2,2
+CA-3049,Illusion,deepseek,记忆档案与时间,0,1,1
+CA-3049,Illusion,deepseek,权力与控制,1,2,2
+CA-3049,Illusion,deepseek,资本消费与劳动,0,1,1
+CA-3049,Illusion,deepseek,迁移边境与故土,0,1,0
+CA-3049,Illusion,deepseek,暴力压迫与伤害,0,2,2
+CA-3049,Illusion,deepseek,参与与协作,0,0,0
+CA-3049,Illusion,deepseek,技术数据与系统,2,1,0
+CA-3049,Illusion,deepseek,生态土地与非人环境,4,2,2
+CA-3049,Illusion,deepseek,艺术本体媒介与意义,1,2,2
+CA-3049,Illusion,deepseek,机构作者与正典,0,1,1
+CA-3049,Illusion,deepseek,形式组织与视觉语言,3,3,3
+CA-3049,Illusion,deepseek,空间与场地,0,1,1
+CA-3052,Life Circuit,deepseek,身份与再现,0,2,1
+CA-3052,Life Circuit,deepseek,身体与经验,4,3,3
+CA-3052,Life Circuit,deepseek,记忆档案与时间,0,1,1
+CA-3052,Life Circuit,deepseek,权力与控制,4,2,2
+CA-3052,Life Circuit,deepseek,资本消费与劳动,0,0,0
+CA-3052,Life Circuit,deepseek,迁移边境与故土,0,0,0
+CA-3052,Life Circuit,deepseek,暴力压迫与伤害,0,1,1
+CA-3052,Life Circuit,deepseek,参与与协作,2,1,1
+CA-3052,Life Circuit,deepseek,技术数据与系统,4,4,4
+CA-3052,Life Circuit,deepseek,生态土地与非人环境,0,0,0
+CA-3052,Life Circuit,deepseek,艺术本体媒介与意义,2,3,3
+CA-3052,Life Circuit,deepseek,机构作者与正典,0,1,1
+CA-3052,Life Circuit,deepseek,形式组织与视觉语言,2,3,2
+CA-3052,Life Circuit,deepseek,空间与场地,2,2,2
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,身份与再现,2,2,3
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,身体与经验,0,1,1
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,记忆档案与时间,4,4,4
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,权力与控制,3,3,3
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,资本消费与劳动,0,1,1
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,迁移边境与故土,4,4,4
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,暴力压迫与伤害,3,3,3
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,参与与协作,0,1,1
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,技术数据与系统,0,1,2
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,生态土地与非人环境,0,1,1
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,艺术本体媒介与意义,2,2,2
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,机构作者与正典,0,1,1
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,形式组织与视觉语言,3,3,3
+CA-3064,"reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",deepseek,空间与场地,3,2,2
+CA-3080,World Class Society,deepseek,身份与再现,3,3,3
+CA-3080,World Class Society,deepseek,身体与经验,2,3,4
+CA-3080,World Class Society,deepseek,记忆档案与时间,0,1,1
+CA-3080,World Class Society,deepseek,权力与控制,4,2,3
+CA-3080,World Class Society,deepseek,资本消费与劳动,2,1,2
+CA-3080,World Class Society,deepseek,迁移边境与故土,0,1,1
+CA-3080,World Class Society,deepseek,暴力压迫与伤害,0,1,2
+CA-3080,World Class Society,deepseek,参与与协作,4,1,1
+CA-3080,World Class Society,deepseek,技术数据与系统,2,1,1
+CA-3080,World Class Society,deepseek,生态土地与非人环境,0,0,0
+CA-3080,World Class Society,deepseek,艺术本体媒介与意义,0,2,2
+CA-3080,World Class Society,deepseek,机构作者与正典,1,1,1
+CA-3080,World Class Society,deepseek,形式组织与视觉语言,2,3,3
+CA-3080,World Class Society,deepseek,空间与场地,0,1,2
+CA-2598,Serie Venecia 19,deepseek,身份与再现,0,0,0
+CA-2598,Serie Venecia 19,deepseek,身体与经验,0,1,1
+CA-2598,Serie Venecia 19,deepseek,记忆档案与时间,0,1,1
+CA-2598,Serie Venecia 19,deepseek,权力与控制,0,0,0
+CA-2598,Serie Venecia 19,deepseek,资本消费与劳动,0,1,1
+CA-2598,Serie Venecia 19,deepseek,迁移边境与故土,0,0,0
+CA-2598,Serie Venecia 19,deepseek,暴力压迫与伤害,0,0,0
+CA-2598,Serie Venecia 19,deepseek,参与与协作,1,0,0
+CA-2598,Serie Venecia 19,deepseek,技术数据与系统,0,1,2
+CA-2598,Serie Venecia 19,deepseek,生态土地与非人环境,0,0,0
+CA-2598,Serie Venecia 19,deepseek,艺术本体媒介与意义,4,3,2
+CA-2598,Serie Venecia 19,deepseek,机构作者与正典,0,1,0
+CA-2598,Serie Venecia 19,deepseek,形式组织与视觉语言,4,3,3
+CA-2598,Serie Venecia 19,deepseek,空间与场地,3,2,2
+CA-2608,Groc,deepseek,身份与再现,0,0,0
+CA-2608,Groc,deepseek,身体与经验,1,1,1
+CA-2608,Groc,deepseek,记忆档案与时间,0,1,1
+CA-2608,Groc,deepseek,权力与控制,0,0,0
+CA-2608,Groc,deepseek,资本消费与劳动,0,0,0
+CA-2608,Groc,deepseek,迁移边境与故土,0,0,0
+CA-2608,Groc,deepseek,暴力压迫与伤害,0,0,0
+CA-2608,Groc,deepseek,参与与协作,0,0,0
+CA-2608,Groc,deepseek,技术数据与系统,0,0,0
+CA-2608,Groc,deepseek,生态土地与非人环境,0,0,0
+CA-2608,Groc,deepseek,艺术本体媒介与意义,4,4,3
+CA-2608,Groc,deepseek,机构作者与正典,0,1,1
+CA-2608,Groc,deepseek,形式组织与视觉语言,4,3,4
+CA-2608,Groc,deepseek,空间与场地,2,2,2
+CA-2614,Réserve de Suisses morts,deepseek,身份与再现,2,3,3
+CA-2614,Réserve de Suisses morts,deepseek,身体与经验,1,2,2
+CA-2614,Réserve de Suisses morts,deepseek,记忆档案与时间,4,4,4
+CA-2614,Réserve de Suisses morts,deepseek,权力与控制,0,3,2
+CA-2614,Réserve de Suisses morts,deepseek,资本消费与劳动,0,1,1
+CA-2614,Réserve de Suisses morts,deepseek,迁移边境与故土,0,2,1
+CA-2614,Réserve de Suisses morts,deepseek,暴力压迫与伤害,0,3,3
+CA-2614,Réserve de Suisses morts,deepseek,参与与协作,0,1,1
+CA-2614,Réserve de Suisses morts,deepseek,技术数据与系统,0,1,1
+CA-2614,Réserve de Suisses morts,deepseek,生态土地与非人环境,0,0,0
+CA-2614,Réserve de Suisses morts,deepseek,艺术本体媒介与意义,3,3,3
+CA-2614,Réserve de Suisses morts,deepseek,机构作者与正典,3,2,2
+CA-2614,Réserve de Suisses morts,deepseek,形式组织与视觉语言,2,3,3
+CA-2614,Réserve de Suisses morts,deepseek,空间与场地,4,3,3
+CA-2680,The Soft Cube,deepseek,身份与再现,0,0,0
+CA-2680,The Soft Cube,deepseek,身体与经验,1,1,1
+CA-2680,The Soft Cube,deepseek,记忆档案与时间,0,1,1
+CA-2680,The Soft Cube,deepseek,权力与控制,0,1,1
+CA-2680,The Soft Cube,deepseek,资本消费与劳动,0,0,0
+CA-2680,The Soft Cube,deepseek,迁移边境与故土,0,0,0
+CA-2680,The Soft Cube,deepseek,暴力压迫与伤害,0,0,0
+CA-2680,The Soft Cube,deepseek,参与与协作,0,0,0
+CA-2680,The Soft Cube,deepseek,技术数据与系统,0,0,0
+CA-2680,The Soft Cube,deepseek,生态土地与非人环境,0,0,0
+CA-2680,The Soft Cube,deepseek,艺术本体媒介与意义,4,4,3
+CA-2680,The Soft Cube,deepseek,机构作者与正典,1,2,2
+CA-2680,The Soft Cube,deepseek,形式组织与视觉语言,4,3,3
+CA-2680,The Soft Cube,deepseek,空间与场地,2,3,2
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,身份与再现,3,2,2
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,身体与经验,2,3,3
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,记忆档案与时间,0,1,1
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,权力与控制,0,2,2
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,资本消费与劳动,0,0,1
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,迁移边境与故土,0,0,0
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,暴力压迫与伤害,0,2,2
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,参与与协作,0,0,0
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,技术数据与系统,0,0,0
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,生态土地与非人环境,0,0,0
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,艺术本体媒介与意义,4,3,3
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,机构作者与正典,0,1,1
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,形式组织与视觉语言,3,2,2
+CA-2692,"S.T. Sèrie: ""Máscara""",deepseek,空间与场地,1,2,2
+CA-2710,París,deepseek,身份与再现,0,0,0
+CA-2710,París,deepseek,身体与经验,1,1,1
+CA-2710,París,deepseek,记忆档案与时间,0,0,0
+CA-2710,París,deepseek,权力与控制,0,0,0
+CA-2710,París,deepseek,资本消费与劳动,0,0,0
+CA-2710,París,deepseek,迁移边境与故土,0,0,0
+CA-2710,París,deepseek,暴力压迫与伤害,0,0,0
+CA-2710,París,deepseek,参与与协作,0,0,0
+CA-2710,París,deepseek,技术数据与系统,0,0,1
+CA-2710,París,deepseek,生态土地与非人环境,0,1,1
+CA-2710,París,deepseek,艺术本体媒介与意义,2,2,2
+CA-2710,París,deepseek,机构作者与正典,0,0,0
+CA-2710,París,deepseek,形式组织与视觉语言,4,3,3
+CA-2710,París,deepseek,空间与场地,1,1,1
+CA-3082,Apenas depois da chuva,deepseek,身份与再现,0,0,0
+CA-3082,Apenas depois da chuva,deepseek,身体与经验,0,1,1
+CA-3082,Apenas depois da chuva,deepseek,记忆档案与时间,3,1,1
+CA-3082,Apenas depois da chuva,deepseek,权力与控制,0,0,0
+CA-3082,Apenas depois da chuva,deepseek,资本消费与劳动,1,0,0
+CA-3082,Apenas depois da chuva,deepseek,迁移边境与故土,0,0,0
+CA-3082,Apenas depois da chuva,deepseek,暴力压迫与伤害,0,0,0
+CA-3082,Apenas depois da chuva,deepseek,参与与协作,0,0,0
+CA-3082,Apenas depois da chuva,deepseek,技术数据与系统,0,0,0
+CA-3082,Apenas depois da chuva,deepseek,生态土地与非人环境,4,3,3
+CA-3082,Apenas depois da chuva,deepseek,艺术本体媒介与意义,3,2,2
+CA-3082,Apenas depois da chuva,deepseek,机构作者与正典,0,0,1
+CA-3082,Apenas depois da chuva,deepseek,形式组织与视觉语言,3,3,3
+CA-3082,Apenas depois da chuva,deepseek,空间与场地,4,3,4
+CA-3095,De lama lâmina (video),deepseek,身份与再现,3,2,2
+CA-3095,De lama lâmina (video),deepseek,身体与经验,3,3,3
+CA-3095,De lama lâmina (video),deepseek,记忆档案与时间,0,2,1
+CA-3095,De lama lâmina (video),deepseek,权力与控制,0,2,2
+CA-3095,De lama lâmina (video),deepseek,资本消费与劳动,0,1,1
+CA-3095,De lama lâmina (video),deepseek,迁移边境与故土,0,1,0
+CA-3095,De lama lâmina (video),deepseek,暴力压迫与伤害,2,2,2
+CA-3095,De lama lâmina (video),deepseek,参与与协作,3,2,2
+CA-3095,De lama lâmina (video),deepseek,技术数据与系统,2,2,2
+CA-3095,De lama lâmina (video),deepseek,生态土地与非人环境,4,2,2
+CA-3095,De lama lâmina (video),deepseek,艺术本体媒介与意义,2,3,3
+CA-3095,De lama lâmina (video),deepseek,机构作者与正典,0,1,1
+CA-3095,De lama lâmina (video),deepseek,形式组织与视觉语言,1,3,3
+CA-3095,De lama lâmina (video),deepseek,空间与场地,3,3,3
+CA-3098,Marcados,deepseek,身份与再现,4,4,4
+CA-3098,Marcados,deepseek,身体与经验,2,3,3
+CA-3098,Marcados,deepseek,记忆档案与时间,4,3,3
+CA-3098,Marcados,deepseek,权力与控制,4,4,4
+CA-3098,Marcados,deepseek,资本消费与劳动,0,1,1
+CA-3098,Marcados,deepseek,迁移边境与故土,0,2,2
+CA-3098,Marcados,deepseek,暴力压迫与伤害,3,3,3
+CA-3098,Marcados,deepseek,参与与协作,2,1,1
+CA-3098,Marcados,deepseek,技术数据与系统,0,1,1
+CA-3098,Marcados,deepseek,生态土地与非人环境,0,1,1
+CA-3098,Marcados,deepseek,艺术本体媒介与意义,2,3,3
+CA-3098,Marcados,deepseek,机构作者与正典,0,2,2
+CA-3098,Marcados,deepseek,形式组织与视觉语言,3,3,3
+CA-3098,Marcados,deepseek,空间与场地,0,2,2
+CA-3100,Forty Part Motet,deepseek,身份与再现,0,1,1
+CA-3100,Forty Part Motet,deepseek,身体与经验,4,2,2
+CA-3100,Forty Part Motet,deepseek,记忆档案与时间,0,2,2
+CA-3100,Forty Part Motet,deepseek,权力与控制,0,0,0
+CA-3100,Forty Part Motet,deepseek,资本消费与劳动,0,0,0
+CA-3100,Forty Part Motet,deepseek,迁移边境与故土,0,0,0
+CA-3100,Forty Part Motet,deepseek,暴力压迫与伤害,0,0,0
+CA-3100,Forty Part Motet,deepseek,参与与协作,2,2,2
+CA-3100,Forty Part Motet,deepseek,技术数据与系统,3,3,2
+CA-3100,Forty Part Motet,deepseek,生态土地与非人环境,0,0,0
+CA-3100,Forty Part Motet,deepseek,艺术本体媒介与意义,3,3,3
+CA-3100,Forty Part Motet,deepseek,机构作者与正典,0,1,1
+CA-3100,Forty Part Motet,deepseek,形式组织与视觉语言,2,2,2
+CA-3100,Forty Part Motet,deepseek,空间与场地,4,4,4
+CA-3128,Piscina,deepseek,身份与再现,0,0,0
+CA-3128,Piscina,deepseek,身体与经验,3,1,1
+CA-3128,Piscina,deepseek,记忆档案与时间,0,1,1
+CA-3128,Piscina,deepseek,权力与控制,0,1,1
+CA-3128,Piscina,deepseek,资本消费与劳动,0,1,1
+CA-3128,Piscina,deepseek,迁移边境与故土,0,0,0
+CA-3128,Piscina,deepseek,暴力压迫与伤害,0,0,0
+CA-3128,Piscina,deepseek,参与与协作,2,0,0
+CA-3128,Piscina,deepseek,技术数据与系统,0,1,1
+CA-3128,Piscina,deepseek,生态土地与非人环境,0,2,2
+CA-3128,Piscina,deepseek,艺术本体媒介与意义,4,3,3
+CA-3128,Piscina,deepseek,机构作者与正典,0,1,1
+CA-3128,Piscina,deepseek,形式组织与视觉语言,2,3,3
+CA-3128,Piscina,deepseek,空间与场地,4,2,3
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,身份与再现,0,0,0
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,身体与经验,0,1,0
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,记忆档案与时间,2,2,1
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,权力与控制,0,1,1
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,资本消费与劳动,4,2,1
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,迁移边境与故土,2,2,1
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,暴力压迫与伤害,0,1,0
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,参与与协作,0,0,0
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,技术数据与系统,0,1,1
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,生态土地与非人环境,4,3,2
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,艺术本体媒介与意义,4,3,2
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,机构作者与正典,0,2,1
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,形式组织与视觉语言,2,3,2
+CA-3137,The Mahogany Pavilion (Mobile Architecture nº1),deepseek,空间与场地,4,3,3

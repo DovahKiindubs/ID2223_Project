@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Napoleon Leading the Army over the Alps",
+    "artist": "Kehinde Wiley",
+    "year": "2005"
+  },
+  "query": "Napoleon Leading the Army over the Alps Kehinde Wiley",
+  "image_sha256": "2d25fce97bfd71c1e0f05786ced9cf9e6b7c3b1439e6a58ccc3ea09792577a46",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.137192
+    }
+  ]
+}

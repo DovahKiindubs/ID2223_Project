@@ -1,0 +1,35 @@
+{
+  "id": "17490-contextual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Singing Butler",
+    "question": "what The Singing Butler has been criticised for?",
+    "catalog_evidence": {
+      "creator": [
+        "Jack Vettriano"
+      ],
+      "inception": [
+        "1992"
+      ]
+    }
+  },
+  "image_sha256": "f0e13c6a9d97781ae9750c7ed4e2723d7b1fbc1571bb1be9379158e109c52aea",
+  "source": "https://www.wikidata.org/wiki/Q7764407",
+  "answer": "The Singing Butler has been criticized for its depiction of a Butler singing, which some find inappropriate or offensive.",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:37.030078Z",
+    "message": {
+      "role": "assistant",
+      "content": "The Singing Butler has been criticized for its depiction of a Butler singing, which some find inappropriate or offensive."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 476712666,
+    "load_duration": 1421583,
+    "prompt_eval_count": 1202,
+    "prompt_eval_duration": 85588000,
+    "eval_count": 23,
+    "eval_duration": 380931000
+  }
+}

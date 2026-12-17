@@ -1,0 +1,28 @@
+{
+  "id": "11065-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "what animal is on the table?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "Toad",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:42.559653Z",
+    "message": {
+      "role": "assistant",
+      "content": "Toad"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 90333125,
+    "load_duration": 4342583,
+    "prompt_eval_count": 1276,
+    "prompt_eval_duration": 46626000,
+    "eval_count": 3,
+    "eval_duration": 18803000
+  }
+}

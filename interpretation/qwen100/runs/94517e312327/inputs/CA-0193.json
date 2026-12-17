@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Fenetre, Eastlake Greens, San Diego",
+    "artist": "Stéphane Couturier",
+    "year": "2001",
+    "visual_description": "A residential neighborhood with houses featuring tiled roofs and red shutters. A construction site with wooden beams in the foreground. A streetlamp and a parked car in the driveway."
+  },
+  "image_sha256": "e423bac4da7a3a2012d9bb1fe282e37dedd3a94c1238278985c3bb12a0b33191",
+  "retrieved": [
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "status": "source_checked",
+      "similarity": 0.220999
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "status": "source_checked",
+      "similarity": 0.138217
+    },
+    {
+      "id": "v2_ruin",
+      "title": "Ruins, picturesque decay and abrupt destruction",
+      "text": "Artists have used ruins for mourning, picturesque pleasure, satire and speculation about catastrophe. Tate's historical survey distinguishes slow weathering from sudden destruction and traces later reinterpretations of picturesque conventions. In an image of a disused industrial site, evidence of abandonment supports a reading about decay. A claim about war, nostalgia or the cause of closure needs further context.",
+      "source": "https://www.tate.org.uk/whats-on/tate-britain/ruin-lust",
+      "status": "source_checked",
+      "similarity": 0.130486
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:36.7852Z",
+    "message": {
+      "role": "assistant",
+      "content": "A residential neighborhood with houses featuring tiled roofs and red shutters. A construction site with wooden beams in the foreground. A streetlamp and a parked car in the driveway."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1519465375,
+    "load_duration": 4244542,
+    "prompt_eval_count": 1130,
+    "prompt_eval_duration": 1140516000,
+    "eval_count": 35,
+    "eval_duration": 349400000
+  }
+}

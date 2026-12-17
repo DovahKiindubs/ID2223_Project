@@ -1,0 +1,61 @@
+{
+  "fields": {
+    "title": "Four Malay Stories",
+    "artist": "Ming Wong",
+    "year": "2005"
+  },
+  "query": "Four Malay Stories Ming Wong",
+  "image_sha256": "270c08de3ca65f78acc6433a5867ce8fe4d8f4d2fdf4092e05817f03d708ba93",
+  "retrieved": [
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "score": 11.3164,
+      "trace": {
+        "visible_features": [
+          "costume_change",
+          "frame_sequence",
+          "subtitles"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "identity_politics",
+      "title": "Identity politics: race, gender, belonging and representation",
+      "text": "Tate places identity politics in an anti-authoritarian political and cultural movement concerned with identity, repression, inequality and injustice, often through marginalized experiences. Its artistic context includes Black civil rights, second-wave feminism and gay and lesbian liberation. Debates concerned what art should be made, for whom, and how a less Western-centered art history could be written. This is a historical account of a movement, not evidence that every depiction of an identifiable person addresses identity politics.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/identity-politics",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "costume_change"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "photomontage",
+      "title": "Photomontage / 摄影蒙太奇与图文编辑",
+      "text": "摄影蒙太奇将分别拍摄的图像剪接到同一图面，使彼此没有共同现场的对象形成新的视觉关系。达达主义和后来的政治图像曾利用这种办法制造反差。区分“照片记录过某件事”和“编排在此表达某种立场”，需检查裁切、尺度冲突、文字覆盖与接缝。政治意图必须有具体线索。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "frame_sequence"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

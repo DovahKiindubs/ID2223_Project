@@ -1,0 +1,54 @@
+{
+  "id": "7569-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Mistress and Maid",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7041f5a3377d713a7086ab00dc58533acbba5955f2905a3045b7cc828cad6603",
+  "source": null,
+  "answer": "Johannes Vermeer",
+  "raw": {
+    "created_at": 1797441824,
+    "id": "resp_03AaJ_4aVTrBWzdgAAAAB9aFaGAQE3xa5jOvjlsgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Johannes Vermeer"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4ah0rBWzdgAAAAB9aFaGAQE1qp1IeFym8QCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 701,
+      "output_tokens": 4,
+      "total_tokens": 705,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

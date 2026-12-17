@@ -1,0 +1,28 @@
+{
+  "id": "10963-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "where is Moritz G. Melchior?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:55.156697Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 75131708,
+    "load_duration": 2908833,
+    "prompt_eval_count": 1180,
+    "prompt_eval_duration": 45335000,
+    "eval_count": 2,
+    "eval_duration": 9659000
+  }
+}

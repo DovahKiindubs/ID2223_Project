@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts",
+    "artist": "Richard Hamilton",
+    "year": "1962"
+  },
+  "query": "Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts Richard Hamilton",
+  "image_sha256": "0f30492a3312103ac819af7bbe34ac342b89e33f9b80df425469d2fb01f8f5ed",
+  "retrieved": [
+    {
+      "id": "v2_geo",
+      "title": "Anthropocene in geoscience and cultural analysis",
+      "text": "In 2024 the International Union of Geological Sciences and the International Commission on Stratigraphy approved the rejection of a proposed formal Anthropocene Epoch. Their statement also recognizes the term's continuing use to discuss human impacts on the Earth system. In an artistic context, planetary changes and human agency can be central to the term even when a work makes no stratigraphic claim.",
+      "source": "https://stratigraphy.org/news/152",
+      "status": "source_checked",
+      "similarity": 0.167505
+    }
+  ]
+}

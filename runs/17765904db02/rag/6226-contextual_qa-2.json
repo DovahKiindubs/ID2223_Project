@@ -1,0 +1,86 @@
+{
+  "id": "6226-contextual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Charles I with M. de St Antoine",
+    "question": "who is the man painted in this equestrian portrait?",
+    "catalog_evidence": {
+      "creator": [
+        "Anthony van Dyck"
+      ],
+      "inception": [
+        "1636"
+      ],
+      "collection": [
+        "Royal Collection"
+      ],
+      "location": [
+        "Windsor Castle"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Baroque"
+      ],
+      "genre": [
+        "equestrian portrait"
+      ],
+      "depicts": [
+        "equestrianism",
+        "horse",
+        "man",
+        "Charles I of England"
+      ],
+      "main subject": [
+        "Charles I of England"
+      ]
+    }
+  },
+  "image_sha256": "8ae70e64540a2d58ddd5780c36c775c2fb7497a9f6e4157542826d1841695896",
+  "source": "https://www.wikidata.org/wiki/Q3937482",
+  "answer": "Charles I of England",
+  "raw": {
+    "created_at": 1797441787,
+    "id": "resp_03AaJ_4RG6rBgJgwAAAAB9aFaGAQI7hkC1hi5hIwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Charles I of England"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4RStrBgJgwAAAAB9aFaGAQKBChFnS-RX5gCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 699,
+      "output_tokens": 4,
+      "total_tokens": 703,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

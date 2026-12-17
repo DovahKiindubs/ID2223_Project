@@ -1,0 +1,28 @@
+{
+  "id": "10963-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": null,
+  "answer": "Giovanni Segantini",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:45.695068Z",
+    "message": {
+      "role": "assistant",
+      "content": "Giovanni Segantini"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 120560875,
+    "load_duration": 2710834,
+    "prompt_eval_count": 1178,
+    "prompt_eval_duration": 46665000,
+    "eval_count": 7,
+    "eval_duration": 54989000
+  }
+}

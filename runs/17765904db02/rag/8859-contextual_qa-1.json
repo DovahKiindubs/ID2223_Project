@@ -1,0 +1,86 @@
+{
+  "id": "8859-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Élisabeth Louise Vigée Le Brun"
+      ],
+      "inception": [
+        "1789"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "woman",
+        "book",
+        "ribbon",
+        "muslin",
+        "hat",
+        "couch",
+        "Marie Charlotte Louise Perrette Bontemps"
+      ],
+      "main subject": [
+        "Marie Charlotte Louise Perrette Bontemps"
+      ]
+    }
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": "https://www.wikidata.org/wiki/Q19912372",
+  "answer": "1789",
+  "raw": {
+    "created_at": 1797441824,
+    "id": "resp_03AaJ_4aHWrBUVYAAAAAB9aFaGAQE0FXq1ciJtMwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1789"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4adgrBUVYAAAAAB9aFaGAQExcHY-PZmsUwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 758,
+      "output_tokens": 2,
+      "total_tokens": 760,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

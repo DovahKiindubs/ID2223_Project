@@ -1,0 +1,39 @@
+{
+  "id": "13639-visual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "La Parisienne",
+    "question": "what is she holding?",
+    "catalog_evidence": {
+      "creator": [
+        "Félix Resurrección Hidalgo"
+      ],
+      "inception": [
+        "1889"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ]
+    }
+  },
+  "image_sha256": "6f77afec5672654ec5230b78b907065f953d90d244d7d94e729609a99d672b8e",
+  "source": "https://www.wikidata.org/wiki/Q6464290",
+  "answer": "umbrella",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:41.365594Z",
+    "message": {
+      "role": "assistant",
+      "content": "umbrella"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 85403875,
+    "load_duration": 2380625,
+    "prompt_eval_count": 1211,
+    "prompt_eval_duration": 49311000,
+    "eval_count": 3,
+    "eval_duration": 18830000
+  }
+}

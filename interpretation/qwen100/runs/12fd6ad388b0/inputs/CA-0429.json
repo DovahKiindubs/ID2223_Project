@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "Volunteer",
+    "artist": "James Rosenquist",
+    "year": "1963/64"
+  },
+  "query": "Volunteer James Rosenquist",
+  "image_sha256": "0ef8474114db32199c744b474974348f62dc82b2f3b0485b53bcf998c1f4662a",
+  "retrieved": [
+    {
+      "id": "collage",
+      "title": "Collage / 拼贴：剪取、接缝与重新组合",
+      "text": "拼贴把已有纸片、照片、布料等贴到同一承载面。可以沿边缘追踪来源之间的错接：一种印刷尺度忽然变大，一段文字被遮盖，或一条图案穿过不同图像。它们之间的新关系往往比识别单个片段更重要。还应分清真正附着的材料与绘画模拟的胶贴效果。",
+      "source": "https://www.tate.org.uk/art/art-terms/c/collage",
+      "score": 6.9597,
+      "trace": {
+        "visible_features": [
+          "overlaid_shapes",
+          "print_fragments"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_consume",
+      "title": "Pop art and the imagery of consumption",
+      "text": "Pop artists drew on mass-produced goods, advertising and popular imagery. In Britain, engagement with American consumer culture often involved the distance of imported images, irony or parody. These contexts help distinguish depicting a commodity from examining the desires and lifestyles organized around it. A prominently repeated brand can call attention to the circulation of its image while leaving the artist's stance ambiguous.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/pop-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "handprint"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "photomontage",
+      "title": "Photomontage / 摄影蒙太奇与图文编辑",
+      "text": "摄影蒙太奇将分别拍摄的图像剪接到同一图面，使彼此没有共同现场的对象形成新的视觉关系。达达主义和后来的政治图像曾利用这种办法制造反差。区分“照片记录过某件事”和“编排在此表达某种立场”，需检查裁切、尺度冲突、文字覆盖与接缝。政治意图必须有具体线索。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+      "score": 4.3274,
+      "trace": {
+        "visible_features": [
+          "print_fragments"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "collage",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

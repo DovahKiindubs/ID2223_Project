@@ -1,0 +1,77 @@
+{
+  "fields": {
+    "title": "Forty Part Motet",
+    "artist": "Janet Cardiff",
+    "year": "2001"
+  },
+  "query": "Forty Part Motet Janet Cardiff",
+  "image_sha256": "cbf088854efe35062d818300be241956dc7f67c684f9689635fff364b78d5f5e",
+  "retrieved": [
+    {
+      "id": "sound-art",
+      "title": "Sound art / 声音作为空间材料",
+      "text": "声音能把一间空房组织成几个不同的聆听位置。检查声源是否分散布置，以及听者靠近单个声源时是否会从整体中分辨出不同部分。录音的内容、扩声设备的排列和听者的移动是三种不同证据。看见话筒能确认拾音装置的存在，能否听见反馈还取决于信号如何被送回现场。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sound-art",
+      "score": 15.2759,
+      "trace": {
+        "visible_features": [
+          "bench",
+          "speaker_array"
+        ],
+        "catalog_features": [
+          "multichannel_sound",
+          "speaker_array"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/forty-part-motet-janet-cardiff/",
+        "query_terms": [
+          "motet"
+        ],
+        "graph_path": {
+          "via": "installation",
+          "relation": "inverse_uses_medium"
+        }
+      }
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 14.5431,
+      "trace": {
+        "visible_features": [
+          "bench",
+          "exhibition_room",
+          "speaker_array"
+        ],
+        "catalog_features": [
+          "speaker_array"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/forty-part-motet-janet-cardiff/",
+        "query_terms": [],
+        "graph_path": {
+          "via": "sound-art",
+          "relation": "uses_medium"
+        }
+      }
+    },
+    {
+      "id": "relational_aesthetics",
+      "title": "Relational aesthetics: human relations, facilitation and interaction",
+      "text": "Nicolas Bourriaud developed relational aesthetics in the 1990s to describe practices beginning from human relationships and their social setting. The artist may act as a facilitator and the encounter among participants may be part of the work. The concept concerns the organization of social relations, not only an object shown to a group of people. Tate presents this as Bourriaud's account; it should not be treated as a universally accepted claim that participation automatically empowers viewers.",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relational-aesthetics",
+      "score": 4.5237,
+      "trace": {
+        "visible_features": [
+          "bench"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "part"
+        ],
+        "graph_path": null
+      }
+    }
+  ]
+}

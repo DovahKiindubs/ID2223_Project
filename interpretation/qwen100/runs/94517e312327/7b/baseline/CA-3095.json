@@ -1,0 +1,41 @@
+{
+  "work": "CA-3095",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "406803376d1d2a4f299bab2fe791660bc0afca17ef19262ce2c08347d6f17468",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这幅图像展示了一个大型的根状物体，周围有许多人，他们似乎在进行某种活动。地面上散落着绳子和白色的物质，背景中还有一个人躺在地上。这种场景可能与某种仪式或表演有关，可能涉及到身体、权力和控制的主题。",
+    "I": 2,
+    "B": 3,
+    "M": 2,
+    "P": 3,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:13:55.023284Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这幅图像展示了一个大型的根状物体，周围有许多人，他们似乎在进行某种活动。地面上散落着绳子和白色的物质，背景中还有一个人躺在地上。这种场景可能与某种仪式或表演有关，可能涉及到身体、权力和控制的主题。\",\n\n \"I\": 2,\n \"B\": 3,\n \"M\": 2,\n \"P\": 3,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 3,\n \"N\": 0,\n \"F\": 3,\n \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5079624750,
+    "load_duration": 3571625,
+    "prompt_eval_count": 2050,
+    "prompt_eval_duration": 2127223000,
+    "eval_count": 153,
+    "eval_duration": 2925273000
+  },
+  "format_retry": 0
+}

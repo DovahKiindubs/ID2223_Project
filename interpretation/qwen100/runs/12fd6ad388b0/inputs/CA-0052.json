@@ -1,0 +1,53 @@
+{
+  "fields": {
+    "title": "TV Buddha",
+    "artist": "Nam June Paik",
+    "year": "1974"
+  },
+  "query": "TV Buddha Nam June Paik",
+  "image_sha256": "90c33d6675f81fbbb490b39d464e3056ac9afea0fbc01a896ecddce77a33ceff",
+  "retrieved": [
+    {
+      "id": "v2_cyber2",
+      "title": "Cybernetics, feedback and control",
+      "text": "Cybernetics examines communication and control across living and technical systems. In a feedback loop the consequences of an action return as information affecting subsequent actions. A viewer-responsive installation can be examined by identifying what is sensed, what changes, and whether that change enters the next cycle. A prerecorded loop repeats without necessarily receiving feedback.",
+      "source": "https://asc-cybernetics.org/definitions/",
+      "score": 7.6777,
+      "trace": {
+        "visible_features": [
+          "camera_monitor"
+        ],
+        "catalog_features": [
+          "live_video_loop"
+        ],
+        "catalog_source": "https://www.pbs.org/wnet/americanmasters/the-buddha-on-tv-nam-june-paiks-fraught-relationship-to-buddhism/27482/",
+        "query_terms": [],
+        "graph_path": {
+          "via": "video",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "video",
+      "title": "Video / 录像、回路与展陈",
+      "text": "录像可以保存已经结束的行动，也可以把正在发生的事情送回展厅。两种情形有不同的时间关系。观察摄像机、监视器、被摄对象的位置，再判断它们能否构成同一回路。一帧画面通常无法独立证明播放是实时还是预录。多屏展览还需考虑各屏同时发声或先后亮起时，观者会走向哪里。",
+      "source": "https://www.tate.org.uk/art/art-terms/v/video",
+      "score": 7.6777,
+      "trace": {
+        "visible_features": [
+          "camera_monitor"
+        ],
+        "catalog_features": [
+          "live_video_loop"
+        ],
+        "catalog_source": "https://www.pbs.org/wnet/americanmasters/the-buddha-on-tv-nam-june-paiks-fraught-relationship-to-buddhism/27482/",
+        "query_terms": [],
+        "graph_path": {
+          "via": "v2_cyber2",
+          "relation": "inverse_compare"
+        }
+      }
+    }
+  ]
+}

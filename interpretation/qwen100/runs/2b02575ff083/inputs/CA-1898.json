@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Television Delivers People",
+    "artist": "Richard Serra, Carlota Fay Schoolman",
+    "year": "1973"
+  },
+  "query": "Television Delivers People Richard Serra, Carlota Fay Schoolman",
+  "image_sha256": "bcee1c4824183617279987608e7d2864e3cdc30549657184d60642edffab3356",
+  "retrieved": [
+    {
+      "id": "v2_condition",
+      "title": "The human condition in existential thought",
+      "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "status": "source_checked",
+      "similarity": 0.113138
+    },
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.108771
+    },
+    {
+      "id": "v2_diaspora",
+      "title": "Diaspora and cultural belonging",
+      "text": "Tate describes diaspora through the cultural experiences of people who migrate and their descendants. In art, ties across places can yield competing accounts of belonging, displacement and how a community represents itself. A diasporic reading gains support when a work engages those ties across generations or places. An artist's birthplace alone gives little evidence about the work's subject.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/diaspora",
+      "status": "source_checked",
+      "similarity": 0.107686
+    }
+  ]
+}

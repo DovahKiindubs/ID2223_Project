@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Stratégie en chambre",
+    "artist": "Wang Du",
+    "year": "1999",
+    "visual_description": "A room with a wooden floor and white walls. A large pile of newspapers and toys is in the center. Above, colorful cut-out figures float in the air. The figures are scattered throughout the room, some near the ceiling, others closer to the floor. The room has two vents on the floor and a window with blinds."
+  },
+  "image_sha256": "ac52a140a4966d58a5eb3510cece53ed91fec67f7e5e6f273f891fb76aeac406",
+  "retrieved": [
+    {
+      "id": "v2_pollution",
+      "title": "Air pollution and pathways of exposure",
+      "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+      "source": "https://www.who.int/health-topics/air-pollution",
+      "status": "source_checked",
+      "similarity": 0.181333
+    },
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "status": "source_checked",
+      "similarity": 0.112865
+    },
+    {
+      "id": "v2_affect3",
+      "title": "Affect, fear and perceived danger",
+      "text": "Accounts of emotion distinguish bodily arousal, whether a feeling is pleasant or unpleasant, and how a situation is appraised. Fear involves a perceived threat that may turn out to be harmless. In a sound installation, a sudden crescendo might be described as a cue for alarm. Establishing that visitors actually felt afraid requires evidence of their responses. This distinction also matters when a work evokes a less specific affect.",
+      "source": "https://plato.stanford.edu/entries/emotion/",
+      "status": "source_checked",
+      "similarity": 0.073398
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:57.672454Z",
+    "message": {
+      "role": "assistant",
+      "content": "A room with a wooden floor and white walls. A large pile of newspapers and toys is in the center. Above, colorful cut-out figures float in the air. The figures are scattered throughout the room, some near the ceiling, others closer to the floor. The room has two vents on the floor and a window with blinds."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1824620000,
+    "load_duration": 3371458,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1135246000,
+    "eval_count": 67,
+    "eval_duration": 663561000
+  }
+}

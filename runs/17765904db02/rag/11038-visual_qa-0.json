@@ -1,0 +1,89 @@
+{
+  "id": "11038-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Regatta at Sainte-Adresse",
+    "question": "are there any people in the water?",
+    "catalog_evidence": {
+      "creator": [
+        "Claude Monet"
+      ],
+      "inception": [
+        "1867"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Impressionism"
+      ],
+      "genre": [
+        "marine art"
+      ],
+      "depicts": [
+        "Sainte-Adresse",
+        "boat",
+        "sailboat",
+        "beach",
+        "man",
+        "woman",
+        "parasol",
+        "church building",
+        "cloud",
+        "marine art"
+      ]
+    }
+  },
+  "image_sha256": "c9607b3f9658c8c9d4f2e609cc689412ef9daeaf88a5c09b64e8cff125c354b5",
+  "source": "https://www.wikidata.org/wiki/Q734082",
+  "answer": "No",
+  "raw": {
+    "created_at": 1797441697,
+    "id": "resp_03AaJ_37VHrBgKkAAAAAB9aFaGAQF1hGsmve4IhACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "No"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_37gVrBgKkAAAAAB9aFaGAQEpkOSDTZq01QCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 1,
+      "total_tokens": 643,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

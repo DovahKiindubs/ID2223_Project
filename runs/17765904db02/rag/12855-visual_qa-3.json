@@ -1,0 +1,90 @@
+{
+  "id": "12855-visual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "is there a man wearing a hat?",
+    "catalog_evidence": {
+      "creator": [
+        "Henri Fantin-Latour"
+      ],
+      "inception": [
+        "1885"
+      ],
+      "collection": [
+        "Musée d'Orsay"
+      ],
+      "location": [
+        "Musée d'Orsay"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art",
+        "portrait",
+        "group portrait"
+      ],
+      "depicts": [
+        "Emmanuel Chabrier",
+        "Adolphe Jullien",
+        "Edmond Maître",
+        "Antoine Lascoux",
+        "Vincent d'Indy",
+        "Amédée Pigeon",
+        "man",
+        "hat",
+        "smoking",
+        "magistrate",
+        "museum",
+        "musician"
+      ]
+    }
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": "https://www.wikidata.org/wiki/Q2873059",
+  "answer": "Yes",
+  "raw": {
+    "created_at": 1797441651,
+    "id": "resp_03AaJ_3v8GrBUNEQAAAAB9aFaGAQJmqVa29ZTo9gCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yes"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3wGmrBUNEQAAAAB9aFaGAQI_kDgYsZLepQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 475,
+      "output_tokens": 1,
+      "total_tokens": 476,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

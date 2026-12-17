@@ -1,0 +1,45 @@
+{
+  "work": "CA-3041",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "8142c9859295a4f1ff775704a5e7a49b5c3a6a5c3d8c9cabb7547d1db17de8c0",
+  "source_ids": [
+    "feminist_art",
+    "conceptual_art",
+    "v2_vision"
+  ],
+  "answer": {
+    "interpretation": "The image shows three black, rectangular, metal objects with varying textures and colors, arranged on a white surface. The objects have vertical and horizontal bars, some with reflective surfaces and others with matte finishes. The title \"Controlled Series\" and the artist's name \"Po Po\" suggest a series of works that may explore themes of control, order, and possibly gender or social expectations, as indicated by the background information on feminist art and conceptual art.",
+    "I": 2,
+    "B": 2,
+    "M": 1,
+    "P": 1,
+    "C": 1,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 1,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:01:43.89615Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image shows three black, rectangular, metal objects with varying textures and colors, arranged on a white surface. The objects have vertical and horizontal bars, some with reflective surfaces and others with matte finishes. The title \\\"Controlled Series\\\" and the artist's name \\\"Po Po\\\" suggest a series of works that may explore themes of control, order, and possibly gender or social expectations, as indicated by the background information on feminist art and conceptual art.\",\n  \"I\": 2,\n  \"B\": 2,\n  \"M\": 1,\n  \"P\": 1,\n  \"C\": 1,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 3,\n  \"N\": 1,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4383491084,
+    "load_duration": 2764959,
+    "prompt_eval_count": 2346,
+    "prompt_eval_duration": 487098000,
+    "eval_count": 197,
+    "eval_duration": 3866413000
+  },
+  "format_retry": 0
+}

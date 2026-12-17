@@ -1,0 +1,73 @@
+{
+  "id": "14057-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Le Lit",
+    "question": "where they are lying?",
+    "catalog_evidence": {
+      "creator": [
+        "Henri de Toulouse-Lautrec"
+      ],
+      "inception": [
+        "1890s"
+      ],
+      "collection": [
+        "Musée d'Orsay"
+      ],
+      "location": [
+        "Louvre",
+        "Galerie nationale du Jeu de Paume",
+        "Louvre",
+        "Galerie nationale du Jeu de Paume",
+        "Musée d'Orsay"
+      ],
+      "material": [
+        "oil paint",
+        "cardboard",
+        "panel"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "bed",
+        "sleep",
+        "blanket",
+        "bed sheet",
+        "woman",
+        "brown hair",
+        "lying",
+        "pillow",
+        "bolster",
+        "headboard",
+        "lesbianism",
+        "eye contact"
+      ],
+      "main subject": [
+        "lesbianism"
+      ],
+      "country of origin": [
+        "France"
+      ]
+    }
+  },
+  "image_sha256": "801a92fcf06e9c93be8d690696527af4ff439e649da5eb12d17bb2f41f156655",
+  "source": "https://www.wikidata.org/wiki/Q12015473",
+  "answer": "bed",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:12.715571Z",
+    "message": {
+      "role": "assistant",
+      "content": "bed"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 229992833,
+    "load_duration": 3655500,
+    "prompt_eval_count": 1366,
+    "prompt_eval_duration": 185312000,
+    "eval_count": 2,
+    "eval_duration": 17994000
+  }
+}

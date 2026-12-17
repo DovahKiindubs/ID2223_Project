@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Untitled (Your body is a battleground)",
+    "artist": "Barbara Kruger",
+    "year": "1989",
+    "visual_description": "A split image shows a woman's face, with one side in black and white and the other in color. The text \"Your body is a battleground\" is prominently displayed."
+  },
+  "image_sha256": "43c2082384b66c49f26cf6441610a1ed27ea876f279b72de9bc6ce884865215e",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.100027
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.079037
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.060854
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:53.377056Z",
+    "message": {
+      "role": "assistant",
+      "content": "A split image shows a woman's face, with one side in black and white and the other in color. The text \"Your body is a battleground\" is prominently displayed."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2001165125,
+    "load_duration": 6776959,
+    "prompt_eval_count": 1387,
+    "prompt_eval_duration": 1581229000,
+    "eval_count": 36,
+    "eval_duration": 382891000
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "fields": {
+    "title": "Untitled",
+    "artist": "Elisabeth Wild",
+    "year": "2019"
+  },
+  "query": "Untitled Elisabeth Wild",
+  "image_sha256": "a0eb03373491ba942989ffa3881d56a62daae462dba1c5f4a31994d31d66f6f9",
+  "retrieved": [
+    {
+      "id": "abstract-art",
+      "title": "Abstract art / 抽象形式与再现的边界",
+      "text": "抽象艺术既可能从风景、建筑或身体形态简化而来，也可能采用没有外部原型的形和笔迹。可以观察还有哪些线索让人辨认对象，哪些颜色或比例已经独立组织画面。网格、圆形和重复线段并不自动具有同一文化含义，比较应落在具体构图关系上。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/abstract-art",
+      "score": 6.9597,
+      "trace": {
+        "visible_features": [
+          "geometric_plane",
+          "grid_layout"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "op-art",
+      "title": "Op art / 光学图形、重复与感知",
+      "text": "光学艺术以规则几何、对比和排列方式产生视觉效应。方向在转角处改变、条纹间距渐变或相邻边界错位，都可能使平面看起来凹凸或移动。应指出哪一处重复被打断、视点怎样影响这种经验。形式相似只构成比较依据，不能凭条纹认定某件作品属于特定运动。",
+      "source": "https://www.tate.org.uk/art/art-terms/o/op-art",
+      "score": 4.3274,
+      "trace": {
+        "visible_features": [
+          "geometric_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "abstract-art",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 4.3274,
+      "trace": {
+        "visible_features": [
+          "geometric_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "abstract-art",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

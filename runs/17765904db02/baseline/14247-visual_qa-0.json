@@ -1,0 +1,54 @@
+{
+  "id": "14247-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "what is the man reading?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": null,
+  "answer": "newspaper",
+  "raw": {
+    "created_at": 1797441373,
+    "id": "resp_03AaJ_2sNorBVktgAAAAB9aFaGAQIaw9sITpXrygCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "newspaper"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2sX9rBVktgAAAAB9aFaGAQJtQqXfmp6XUACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 509,
+      "output_tokens": 3,
+      "total_tokens": 512,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

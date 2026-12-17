@@ -1,0 +1,44 @@
+{
+  "work": "CA-0655",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "24d413a76625549e43920076e7d0d8df335b6650a9172e09d56f4229c668dd75",
+  "source_ids": [
+    "migration_borders",
+    "v2_trauma2",
+    "v2_conscious"
+  ],
+  "answer": {
+    "interpretation": "这张照片展示了三个人站在海滩上，背景是平静的海面和阴天的天空。左边的人穿着图案连衣裙，中间的人穿着浅蓝色的花卉连衣裙，右边的人穿着白色和橙色图案的短袖衬衫和短裤。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 3,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:18.772689Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这张照片展示了三个人站在海滩上，背景是平静的海面和阴天的天空。左边的人穿着图案连衣裙，中间的人穿着浅蓝色的花卉连衣裙，右边的人穿着白色和橙色图案的短袖衬衫和短裤。\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 3, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1731008917,
+    "load_duration": 4144583,
+    "prompt_eval_count": 2310,
+    "prompt_eval_duration": 174667000,
+    "eval_count": 148,
+    "eval_duration": 1508919000
+  }
+}

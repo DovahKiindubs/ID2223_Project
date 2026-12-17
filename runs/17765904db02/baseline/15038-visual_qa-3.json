@@ -1,0 +1,54 @@
+{
+  "id": "15038-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "is the woman sitting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": null,
+  "answer": "Yes",
+  "raw": {
+    "created_at": 1797441703,
+    "id": "resp_03AaJ_38zTrBVzbwAAAAB9aFaGAQGLToy5EdFHyACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yes"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_389NrBVzbwAAAAB9aFaGAQFZb6mynJG_PgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 372,
+      "output_tokens": 1,
+      "total_tokens": 373,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

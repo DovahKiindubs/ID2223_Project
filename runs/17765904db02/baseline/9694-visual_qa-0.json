@@ -1,0 +1,54 @@
+{
+  "id": "9694-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Artist in His Museum",
+    "question": "what is the color of the curtain?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "4a7de2a0e1e5782216f52dc8b96abc8c42f61aebf4d9dd56ce0d5efa71a49d54",
+  "source": null,
+  "answer": "Red",
+  "raw": {
+    "created_at": 1797441753,
+    "id": "resp_03AaJ_4I-OrBdYowAAAAB9aFaGAQH5svOBooWCnACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Red"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4JKRrBdYowAAAAB9aFaGAQE0b9dRj2oHiACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 626,
+      "output_tokens": 1,
+      "total_tokens": 627,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

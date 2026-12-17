@@ -1,0 +1,43 @@
+{
+  "fields": {
+    "title": "Sargasso",
+    "artist": "Lee Bul",
+    "year": "1998"
+  },
+  "query": "Sargasso Lee Bul",
+  "image_sha256": "5603e4218df3909061bdececf34b6cb6dc45f06e21eeb9d2bb92199226b69340",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "repeated_units"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "relief",
+      "title": "Relief / 从平面浮起：表面、厚度与阴影",
+      "text": "浮雕从一个基面向外伸出，凸出的体积与底面之间保持联系。侧光和阴影可让微小折角形成强烈的明暗差。沿边缘看它是否真的离开墙面，可以区别印刷的深度错觉与材料本身的厚度；换一个视点时阴影和轮廓也可能变化。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relief",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "wall_object"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

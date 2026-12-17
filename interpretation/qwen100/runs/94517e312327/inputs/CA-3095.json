@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "De lama lâmina (video)",
+    "artist": "Matthew Barney",
+    "year": "2004",
+    "visual_description": "A large, root-like figure stands in a parking lot. People stand around, some holding yellow objects. The ground is covered with ropes and a white substance."
+  },
+  "image_sha256": "406803376d1d2a4f299bab2fe791660bc0afca17ef19262ce2c08347d6f17468",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.144161
+    },
+    {
+      "id": "v2_condition",
+      "title": "The human condition in existential thought",
+      "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "status": "source_checked",
+      "similarity": 0.09624
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.081461
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:09.476303Z",
+    "message": {
+      "role": "assistant",
+      "content": "A large, root-like figure stands in a parking lot. People stand around, some holding yellow objects. The ground is covered with ropes and a white substance."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1493820583,
+    "load_duration": 4164541,
+    "prompt_eval_count": 1130,
+    "prompt_eval_duration": 1155359000,
+    "eval_count": 33,
+    "eval_duration": 310445000
+  }
+}

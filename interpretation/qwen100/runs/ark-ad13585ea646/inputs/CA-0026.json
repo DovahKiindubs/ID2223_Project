@@ -1,0 +1,66 @@
+{
+  "fields": {
+    "title": "House",
+    "artist": "Rachel Whiteread",
+    "year": "1993"
+  },
+  "query": "House Rachel Whiteread",
+  "image_sha256": "4f55abdf77df7fd1ba3e623b899a8f390cc0495bb553bd563d7d37d7d65b9557",
+  "retrieved": [
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 7.904,
+      "trace": {
+        "visible_features": [
+          "building_volume",
+          "outdoor_ground"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "land_art",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "score": 4.7792,
+      "trace": {
+        "visible_features": [
+          "outdoor_ground"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "site-specific",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "cast_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

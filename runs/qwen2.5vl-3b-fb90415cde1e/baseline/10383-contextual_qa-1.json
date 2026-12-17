@@ -1,0 +1,28 @@
+{
+  "id": "10383-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Return of the Dove to the Ark",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "aa8260bd91198358261bf660654a588f80a7ec8efa03fc56957f595c01b0b02f",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:45.243899Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 74718209,
+    "load_duration": 3127125,
+    "prompt_eval_count": 1200,
+    "prompt_eval_duration": 46369000,
+    "eval_count": 2,
+    "eval_duration": 9673000
+  }
+}

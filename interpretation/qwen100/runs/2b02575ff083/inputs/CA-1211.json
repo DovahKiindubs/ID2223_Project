@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Libreria Borges–World Bookstore: Unclear Past",
+    "artist": "Libreria Borges",
+    "year": "2002"
+  },
+  "query": "Libreria Borges–World Bookstore: Unclear Past Libreria Borges",
+  "image_sha256": "b550284a2d8c6e7d7f3e08d898f7f03a210b9aabf9410eae9df5f077cf653c7e",
+  "retrieved": [
+    {
+      "id": "individual_collective_memory",
+      "title": "Personal and collective memory: recollection, history and external records",
+      "text": "Episodic memory concerns events in a person's own past. Scholarship on collective memory challenges an exclusively individual account by examining social remembering; work on external memory also considers records and environments as parts of remembering practices. These approaches raise distinct questions about whose past is remembered and how it is maintained. An archive is not identical to a memory, and historical knowledge need not be a recollection of personal experience.",
+      "source": "https://plato.stanford.edu/entries/memory/",
+      "status": "source_checked",
+      "similarity": 0.149564
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.141157
+    },
+    {
+      "id": "v2_nostalgia",
+      "title": "Nostalgia for a place or time",
+      "text": "Nostalgia involves longing for an earlier condition remembered as better, or a place to which one feels attached. An artist can use old recordings to express such longing, to criticize the period they recall, or simply to document it. The distinction turns on how that past is valued in the work.",
+      "source": "https://dictionary.apa.org/nostalgia",
+      "status": "source_checked",
+      "similarity": 0.117057
+    }
+  ]
+}

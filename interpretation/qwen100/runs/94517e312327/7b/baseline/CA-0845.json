@@ -1,0 +1,41 @@
+{
+  "work": "CA-0845",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "e0b303c3f3d5445d249237a87f5ec34020f61416e2f288670aeef5b313917e9e",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a staged performance where a man in a suit is gesturing on stage, while another man lies on the floor, seemingly unconscious. The setting includes plants and a podium, suggesting a formal or religious context. The contrast between the standing man and the lying man could symbolize a dramatic or symbolic interaction, possibly related to themes of authority, power, or control.",
+    "I": 3,
+    "B": 3,
+    "M": 2,
+    "P": 3,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:07:05.310513Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The image depicts a staged performance where a man in a suit is gesturing on stage, while another man lies on the floor, seemingly unconscious. The setting includes plants and a podium, suggesting a formal or religious context. The contrast between the standing man and the lying man could symbolize a dramatic or symbolic interaction, possibly related to themes of authority, power, or control.\",\n\n \"I\": 3,\n \"B\": 3,\n \"M\": 2,\n \"P\": 3,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 3,\n \"N\": 0,\n \"F\": 3,\n \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3461243875,
+    "load_duration": 3488584,
+    "prompt_eval_count": 2053,
+    "prompt_eval_duration": 86038000,
+    "eval_count": 168,
+    "eval_duration": 3294749000
+  },
+  "format_retry": 0
+}

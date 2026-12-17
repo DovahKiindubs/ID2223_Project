@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Fire Painting, Butterfly",
+    "artist": "Frog King Kwok",
+    "year": "1978",
+    "visual_description": "A worn, yellowed paper with a blue and white butterfly illustration. The butterfly is centered, with blue wings and a white body. The paper shows signs of aging and wear, with brown edges and spots."
+  },
+  "image_sha256": "d0b0687c93be3dd0ffe7f4782464c9f55ca483141b0428c94e45e6f2ca13d00b",
+  "retrieved": [
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.119219
+    },
+    {
+      "id": "v2_lux3",
+      "title": "Luxury, adornment and restrictions of rank",
+      "text": "The V&A describes medieval European jewellery in a hierarchy of rank, with precious metals and gemstones worn by nobles and simpler materials common among lower ranks. Adornment could also carry protective meaning. Luxury can therefore concern socially restricted access to materials as well as display. A contemporary imitation of a jewel may invoke this distinction without itself being expensive.",
+      "source": "https://www.vam.ac.uk/articles/a-history-of-jewellery",
+      "status": "source_checked",
+      "similarity": 0.083337
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.081091
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:08.799443Z",
+    "message": {
+      "role": "assistant",
+      "content": "A worn, yellowed paper with a blue and white butterfly illustration. The butterfly is centered, with blue wings and a white body. The paper shows signs of aging and wear, with brown edges and spots."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1559072917,
+    "load_duration": 4398417,
+    "prompt_eval_count": 1099,
+    "prompt_eval_duration": 1096985000,
+    "eval_count": 43,
+    "eval_duration": 419896000
+  }
+}

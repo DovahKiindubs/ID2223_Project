@@ -1,0 +1,54 @@
+{
+  "id": "13639-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "La Parisienne",
+    "question": "what is the color of the woman's dress?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "6f77afec5672654ec5230b78b907065f953d90d244d7d94e729609a99d672b8e",
+  "source": null,
+  "answer": "White",
+  "raw": {
+    "created_at": 1797441388,
+    "id": "resp_03AaJ_2v3ZrBkvVAAAAAB9aFaGAQLNebKo5UoHQwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "White"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2wChrBkvVAAAAAB9aFaGAQJN3tePjMUGfwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 526,
+      "output_tokens": 1,
+      "total_tokens": 527,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

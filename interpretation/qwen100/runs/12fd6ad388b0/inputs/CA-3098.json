@@ -1,0 +1,69 @@
+{
+  "fields": {
+    "title": "Marcados",
+    "artist": "Claudia Andujar",
+    "year": "1981-83"
+  },
+  "query": "Marcados Claudia Andujar",
+  "image_sha256": "eef04fd5e667ed9d35735ac332aa5684e6f06ab84ee087ab8739c7cb8cadf8a9",
+  "retrieved": [
+    {
+      "id": "archive",
+      "title": "Archive / 档案、陈列与事件留存",
+      "text": "档案可以保存信函、草图、照片、经济记录和影音资料。对转瞬即逝的行动，记录有时成为机构日后能够展示的主要材料。看一组同规格照片时，先分清单件是什么、按何种规则排列、哪些身份信息被保留或删去。连续陈列能建立比较，但盒子和编号也可能只是收纳手段，记忆或监控的判断还要寻找具体使用条件。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/archive",
+      "score": 12.6845,
+      "trace": {
+        "visible_features": [
+          "numbered_portraits",
+          "photo_sequence"
+        ],
+        "catalog_features": [
+          "administrative_record",
+          "numbered_portraits"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/eixo-curatorial-3/",
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "portrait",
+      "title": "Portrait / 肖像中的姿态、观看者与地位",
+      "text": "肖像通过身体朝向、衣着、视点、尺度和背景塑造人物的公共形象。低视点和昂首姿态可能来自权力肖像的惯例；同一姿态换到另一位模特身上，意义可能改变。单人特写也可以只研究光照、轮廓或相似性。应区别人物自我呈现、作者的构图决定与观者猜测的人物心理。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/portrait",
+      "score": 9.6845,
+      "trace": {
+        "visible_features": [
+          "front_pose",
+          "numbered_portraits"
+        ],
+        "catalog_features": [
+          "numbered_portraits"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/eixo-curatorial-3/",
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "privacy_surveillance",
+      "title": "Privacy and surveillance: visibility, data profiling, autonomy and public space",
+      "text": "Contemporary privacy debates examine the collection of information about people, monitoring of behavior and the use of profiles for political or commercial purposes. Some accounts connect privacy with democratic freedom and the ability to deliberate without strategic observation. A public activity can therefore still raise surveillance concerns. Ordinary visibility and systematic monitoring are different: interpretation requires evidence of collection, observation, profiling or an asymmetric power relationship.",
+      "source": "https://plato.stanford.edu/entries/privacy/",
+      "score": 9.0082,
+      "trace": {
+        "visible_features": [
+          "numbered_portraits"
+        ],
+        "catalog_features": [
+          "administrative_record",
+          "numbered_portraits"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/eixo-curatorial-3/",
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "10383-visual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Return of the Dove to the Ark",
+    "question": "what is the girl on the left holding?",
+    "catalog_evidence": {
+      "creator": [
+        "John Everett Millais"
+      ],
+      "inception": [
+        "1851"
+      ],
+      "collection": [
+        "Ashmolean Museum"
+      ],
+      "location": [
+        "Ashmolean Museum"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Pre-Raphaelite Brotherhood"
+      ],
+      "genre": [
+        "religious art"
+      ],
+      "depicts": [
+        "Noah's Ark",
+        "woman",
+        "standing",
+        "dress",
+        "blond hair",
+        "waist-length hair",
+        "ponytail",
+        "dove",
+        "olive branch",
+        "kiss",
+        "turtledove",
+        "straw"
+      ],
+      "main subject": [
+        "Wives aboard Noah's Ark"
+      ]
+    }
+  },
+  "image_sha256": "aa8260bd91198358261bf660654a588f80a7ec8efa03fc56957f595c01b0b02f",
+  "source": "https://www.wikidata.org/wiki/Q465894",
+  "answer": "dove",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:24.615203Z",
+    "message": {
+      "role": "assistant",
+      "content": "dove"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 229980917,
+    "load_duration": 2633750,
+    "prompt_eval_count": 1336,
+    "prompt_eval_duration": 174612000,
+    "eval_count": 3,
+    "eval_duration": 35606000
+  }
+}

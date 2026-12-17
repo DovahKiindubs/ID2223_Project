@@ -1,0 +1,66 @@
+{
+  "fields": {
+    "title": "Ochún",
+    "artist": "Ana Mendieta",
+    "year": "1981"
+  },
+  "query": "Ochún Ana Mendieta",
+  "image_sha256": "fa4624e629b212e042ba9123e7d197b5e07ec896ce37d1a7578f5d9d877b2128",
+  "retrieved": [
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 6.9597,
+      "trace": {
+        "visible_features": [
+          "bench",
+          "projection"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "video",
+      "title": "Video / 录像、回路与展陈",
+      "text": "录像可以保存已经结束的行动，也可以把正在发生的事情送回展厅。两种情形有不同的时间关系。观察摄像机、监视器、被摄对象的位置，再判断它们能否构成同一回路。一帧画面通常无法独立证明播放是实时还是预录。多屏展览还需考虑各屏同时发声或先后亮起时，观者会走向哪里。",
+      "source": "https://www.tate.org.uk/art/art-terms/v/video",
+      "score": 4.7203,
+      "trace": {
+        "visible_features": [
+          "projection"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "installation",
+          "relation": "inverse_uses_medium"
+        }
+      }
+    },
+    {
+      "id": "sound-art",
+      "title": "Sound art / 声音作为空间材料",
+      "text": "声音能把一间空房组织成几个不同的聆听位置。检查声源是否分散布置，以及听者靠近单个声源时是否会从整体中分辨出不同部分。录音的内容、扩声设备的排列和听者的移动是三种不同证据。看见话筒能确认拾音装置的存在，能否听见反馈还取决于信号如何被送回现场。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sound-art",
+      "score": 4.3274,
+      "trace": {
+        "visible_features": [
+          "bench"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "installation",
+          "relation": "inverse_uses_medium"
+        }
+      }
+    }
+  ]
+}

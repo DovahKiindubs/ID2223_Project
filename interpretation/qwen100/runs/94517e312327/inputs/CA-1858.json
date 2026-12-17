@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Sémaphora III",
+    "artist": "Edmond Couchot",
+    "year": "1966",
+    "visual_description": "A digital artwork features a black frame with colorful, abstract shapes and lines. The central area has a mix of blue, purple, green, and orange hues. The left side has a circular shape with a white and purple segment, while the right side has a green and yellow rectangular shape. The background is dark, enhancing the vibrant colors."
+  },
+  "image_sha256": "e1fd7c6e330fcb3e6d9d2e5eaf3ca00838c36bdd2eb81149db8ca31373996ad2",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.135152
+    },
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "status": "source_checked",
+      "similarity": 0.119757
+    },
+    {
+      "id": "v2_hospitality",
+      "title": "Hospitality, welcome and the host's power",
+      "text": "Derrida's account of hospitality examines a tension between an unrestricted welcome and the power to set conditions on entry. Asking for papers or deciding who may cross a threshold makes that power visible. In participatory art, an invitation, its eligibility rules and the ability to refuse can shape the encounter as much as what happens once a guest enters.",
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "status": "source_checked",
+      "similarity": 0.06272
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:15.259804Z",
+    "message": {
+      "role": "assistant",
+      "content": "A digital artwork features a black frame with colorful, abstract shapes and lines. The central area has a mix of blue, purple, green, and orange hues. The left side has a circular shape with a white and purple segment, while the right side has a green and yellow rectangular shape. The background is dark, enhancing the vibrant colors."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1843697416,
+    "load_duration": 3863541,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1108018000,
+    "eval_count": 69,
+    "eval_duration": 711621000
+  }
+}

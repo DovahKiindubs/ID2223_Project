@@ -1,0 +1,40 @@
+{
+  "work": "CA-1652",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "5603e4218df3909061bdececf34b6cb6dc45f06e21eeb9d2bb92199226b69340",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "身份与再现：作品中没有明确的人物或作者身份，因此无法确定作品是否涉及身份的再现。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:59.721389Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"身份与再现：作品中没有明确的人物或作者身份，因此无法确定作品是否涉及身份的再现。\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1325833250,
+    "load_duration": 2853959,
+    "prompt_eval_count": 2045,
+    "prompt_eval_duration": 30458000,
+    "eval_count": 118,
+    "eval_duration": 1256229000
+  }
+}

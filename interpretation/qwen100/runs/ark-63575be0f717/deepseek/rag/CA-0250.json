@@ -1,0 +1,75 @@
+{
+  "work": "CA-0250",
+  "arm": "rag",
+  "model": "deepseek-v4-1-flash-261017",
+  "image_sha256": "a79edd12f4e4a4b9169eabf1a045d0bf9d2e15fb048c6a5cad0333a22ea86b9a",
+  "source_ids": [
+    "environmental_art",
+    "site-specific",
+    "arte_povera"
+  ],
+  "format_retry": 0,
+  "answer": {
+    "I": 0,
+    "B": 1,
+    "M": 1,
+    "P": 1,
+    "C": 1,
+    "G": 0,
+    "V": 0,
+    "A": 1,
+    "T": 1,
+    "E": 4,
+    "O": 2,
+    "N": 1,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "created_at": 1797464362,
+    "id": "resp_03AaKBOYt-rBgJUgAAAAB9aFaGAQK9gX6QWcCaaQCMaxxityUPPeU",
+    "max_output_tokens": 256,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"I\": 0, \"B\": 1, \"M\": 1, \"P\": 1, \"C\": 1, \"G\": 0, \"V\": 0, \"A\": 1, \"T\": 1, \"E\": 4, \"O\": 2, \"N\": 1, \"F\": 3, \"S\": 3}"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaKBOY4XrBgJUgAAAAB9aFaGAQKlGM-2RgPYhgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 1556,
+      "output_tokens": 84,
+      "total_tokens": 1640,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "text": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "store": false
+  }
+}

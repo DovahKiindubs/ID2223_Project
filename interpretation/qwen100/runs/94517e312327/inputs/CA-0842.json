@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Metro-Goldwyn-Mayer",
+    "artist": "Jack Goldstein",
+    "year": "1975",
+    "visual_description": "A roaring lion in a circular emblem on a red background."
+  },
+  "image_sha256": "b8b1adeaaa9b0656965c41cfed8e8ed8e1852105cae740b3ac2482c2def54a2d",
+  "retrieved": [
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.14556
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:35.817289Z",
+    "message": {
+      "role": "assistant",
+      "content": "A roaring lion in a circular emblem on a red background."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1287455833,
+    "load_duration": 1903541,
+    "prompt_eval_count": 1130,
+    "prompt_eval_duration": 1158974000,
+    "eval_count": 13,
+    "eval_duration": 110109000
+  }
+}

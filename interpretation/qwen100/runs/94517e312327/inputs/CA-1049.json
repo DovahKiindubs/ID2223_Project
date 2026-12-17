@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Ken Moody and Robert Sherman",
+    "artist": "Robert Mapplethorpe",
+    "year": "1984",
+    "visual_description": "Two figures, one human, one mannequin, side by side, black background, close-up, no visible expressions."
+  },
+  "image_sha256": "8839ebc40f9008f0f970b68d8f5431767db12301d8846ed1e8b4c5ee993d93f8",
+  "retrieved": [
+    {
+      "id": "v2_geo",
+      "title": "Anthropocene in geoscience and cultural analysis",
+      "text": "In 2024 the International Union of Geological Sciences and the International Commission on Stratigraphy approved the rejection of a proposed formal Anthropocene Epoch. Their statement also recognizes the term's continuing use to discuss human impacts on the Earth system. In an artistic context, planetary changes and human agency can be central to the term even when a work makes no stratigraphic claim.",
+      "source": "https://stratigraphy.org/news/152",
+      "status": "source_checked",
+      "similarity": 0.123196
+    },
+    {
+      "id": "v2_grief2",
+      "title": "Loss, mourning and bereavement",
+      "text": "Loss may be the event around which a memorial is organized. Grief describes a response, and bereavement denotes the period following the death of someone close. A public ritual can commemorate a death without revealing how any one participant feels. Evidence such as a dedication can establish whose absence the work marks.",
+      "source": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-pdq",
+      "status": "source_checked",
+      "similarity": 0.08197
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.066276
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:44.937023Z",
+    "message": {
+      "role": "assistant",
+      "content": "Two figures, one human, one mannequin, side by side, black background, close-up, no visible expressions."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1358062291,
+    "load_duration": 2664041,
+    "prompt_eval_count": 1099,
+    "prompt_eval_duration": 1093882000,
+    "eval_count": 26,
+    "eval_duration": 241261000
+  }
+}

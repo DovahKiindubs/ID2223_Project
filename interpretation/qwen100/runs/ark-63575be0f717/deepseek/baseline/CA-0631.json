@@ -1,0 +1,71 @@
+{
+  "work": "CA-0631",
+  "arm": "baseline",
+  "model": "deepseek-v4-1-flash-261017",
+  "image_sha256": "3687e33f1f8fd633da893bc84be6ca0239f551ebd4062d302a13f74640337399",
+  "source_ids": [],
+  "format_retry": 0,
+  "answer": {
+    "I": 2,
+    "B": 1,
+    "M": 2,
+    "P": 2,
+    "C": 1,
+    "G": 1,
+    "V": 1,
+    "A": 0,
+    "T": 2,
+    "E": 1,
+    "O": 3,
+    "N": 1,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "created_at": 1797464405,
+    "id": "resp_03AaKBOjRHrBgCRwAAAAB9aFaGAQK-oajChsS6EQCMaxxityUPPeU",
+    "max_output_tokens": 256,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"I\":2,\"B\":1,\"M\":2,\"P\":2,\"C\":1,\"G\":1,\"V\":1,\"A\":0,\"T\":2,\"E\":1,\"O\":3,\"N\":1,\"F\":3,\"S\":2}"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaKBOjbirBgCRwAAAAB9aFaGAQKo6xJ6um-v9ACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 1270,
+      "output_tokens": 57,
+      "total_tokens": 1327,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "text": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "store": false
+  }
+}

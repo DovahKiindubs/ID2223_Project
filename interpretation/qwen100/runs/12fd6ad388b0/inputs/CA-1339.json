@@ -1,0 +1,60 @@
+{
+  "fields": {
+    "title": "Obsessive Memories",
+    "artist": "Liu Jianhua",
+    "year": "2002"
+  },
+  "query": "Obsessive Memories Liu Jianhua",
+  "image_sha256": "c83465f47bf17ca0e91f002b19f283396a01482f65e5a7c441fc56929115dd49",
+  "retrieved": [
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "score": 8.033,
+      "trace": {
+        "visible_features": [
+          "body_crop",
+          "garment"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "glazed_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "body-art",
+      "title": "Body art / 身体作为材料及行动的记录",
+      "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+      "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "body_crop"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

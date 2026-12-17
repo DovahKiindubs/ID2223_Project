@@ -1,0 +1,52 @@
+{
+  "id": "17261-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Son of Man",
+    "question": "what has the man in front of his head?",
+    "catalog_evidence": {
+      "creator": [
+        "René Magritte"
+      ],
+      "inception": [
+        "1964"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "surrealism"
+      ],
+      "depicts": [
+        "man",
+        "overcoat",
+        "bowler hat",
+        "wall",
+        "sea",
+        "sky",
+        "cloud",
+        "necktie"
+      ]
+    }
+  },
+  "image_sha256": "6d7785a64250457200646f166e4580fe6c14247f45e90a965ddc50ed461e6217",
+  "source": "https://www.wikidata.org/wiki/Q1151384",
+  "answer": "apple",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:06.250894Z",
+    "message": {
+      "role": "assistant",
+      "content": "apple"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 128658500,
+    "load_duration": 1661125,
+    "prompt_eval_count": 1239,
+    "prompt_eval_duration": 98644000,
+    "eval_count": 2,
+    "eval_duration": 17788000
+  }
+}

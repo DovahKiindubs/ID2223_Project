@@ -1,0 +1,44 @@
+{
+  "work": "CA-0249",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "b02ec4222483583b851752b1ed6397f2d74627214d27fe5359d846109e6897bc",
+  "source_ids": [
+    "v2_disp2",
+    "v2_form",
+    "colonial_domination"
+  ],
+  "answer": {
+    "interpretation": "身份与再现",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:43:41.701598Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"身份与再现\",\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 0,\n  \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2455513125,
+    "load_duration": 2134708,
+    "prompt_eval_count": 2287,
+    "prompt_eval_duration": 1318036000,
+    "eval_count": 114,
+    "eval_duration": 1117944000
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "4737-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "are there any flowers ?",
+    "catalog_evidence": {
+      "creator": [
+        "Giuseppe Arcimboldo"
+      ],
+      "inception": [
+        "1591"
+      ],
+      "location": [
+        "Skokloster Castle"
+      ],
+      "material": [
+        "oil paint",
+        "panel"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Vertumnus",
+        "Emperor Rudolf II",
+        "fruit",
+        "flower",
+        "man"
+      ],
+      "main subject": [
+        "Emperor Rudolf II"
+      ]
+    }
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": "https://www.wikidata.org/wiki/Q16333797",
+  "answer": "yes",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:01.763558Z",
+    "message": {
+      "role": "assistant",
+      "content": "yes"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 148235291,
+    "load_duration": 4633208,
+    "prompt_eval_count": 1320,
+    "prompt_eval_duration": 101444000,
+    "eval_count": 2,
+    "eval_duration": 17837000
+  }
+}

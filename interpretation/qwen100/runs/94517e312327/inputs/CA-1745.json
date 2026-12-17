@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Centrifuge",
+    "artist": "Sarah Sze",
+    "year": "2017",
+    "visual_description": "A dark room with colorful flags hanging from the ceiling. Projected images on the walls. Various objects scattered on the floor, including a large white object and a red object."
+  },
+  "image_sha256": "a62dfc015656c3f3a2d1a88b54104142ddc780609d06def4b89a97be74dcc080",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.126905
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.115928
+    },
+    {
+      "id": "appropriation",
+      "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+      "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+      "status": "source_checked",
+      "similarity": 0.113612
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:13.396909Z",
+    "message": {
+      "role": "assistant",
+      "content": "A dark room with colorful flags hanging from the ceiling. Projected images on the walls. Various objects scattered on the floor, including a large white object and a red object."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1574113667,
+    "load_duration": 4038083,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1170131000,
+    "eval_count": 36,
+    "eval_duration": 380133000
+  }
+}

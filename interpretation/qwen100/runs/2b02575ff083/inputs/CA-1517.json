@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Lighting Object T",
+    "artist": "Katsuhiro Yamaguchi",
+    "year": "1967"
+  },
+  "query": "Lighting Object T Katsuhiro Yamaguchi",
+  "image_sha256": "866e904153e55d4107b9fdd35f07ad31950fb40b7fe04d71d77571c7d8657b61",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.198306
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.147018
+    },
+    {
+      "id": "v2_capital",
+      "title": "Cultural capital and recognition in institutions",
+      "text": "In Bourdieu's sociology, cultural knowledge acquired through family and education can confer advantages when institutions recognize it. OpenStax describes how implicit expectations in schools reward familiarity with particular codes. An analogous question in a museum is whose prior knowledge an exhibition assumes. An expensive object alone does not show how learned cultural competencies translate into unequal access.",
+      "source": "https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education",
+      "status": "source_checked",
+      "similarity": 0.106069
+    }
+  ]
+}

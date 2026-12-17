@@ -1,0 +1,28 @@
+{
+  "id": "3795-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Portrait of Bia de' Medici",
+    "question": "what is the color of her hair?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "37f27d8fe6e6bd8890d1243b8104ca2277c160aea8184c6d44e6149e985ba92f",
+  "source": null,
+  "answer": "brown",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:13.127033Z",
+    "message": {
+      "role": "assistant",
+      "content": "brown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 122851292,
+    "load_duration": 3176292,
+    "prompt_eval_count": 1200,
+    "prompt_eval_duration": 82443000,
+    "eval_count": 2,
+    "eval_duration": 17722000
+  }
+}

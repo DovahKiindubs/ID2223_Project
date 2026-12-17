@@ -1,0 +1,66 @@
+{
+  "fields": {
+    "title": "Le Mur s'en va (The wall goes away)",
+    "artist": "Craig Kauffman",
+    "year": "1969"
+  },
+  "query": "Le Mur s'en va (The wall goes away) Craig Kauffman",
+  "image_sha256": "f21b7ce3166fd81c949e70d9815fe20bf481516c71e96e045ca7517a4059f94a",
+  "retrieved": [
+    {
+      "id": "relief",
+      "title": "Relief / 从平面浮起：表面、厚度与阴影",
+      "text": "浮雕从一个基面向外伸出，凸出的体积与底面之间保持联系。侧光和阴影可让微小折角形成强烈的明暗差。沿边缘看它是否真的离开墙面，可以区别印刷的深度错觉与材料本身的厚度；换一个视点时阴影和轮廓也可能变化。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relief",
+      "score": 8.5845,
+      "trace": {
+        "visible_features": [
+          "projected_shadow",
+          "raised_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "v2_form",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 4.8813,
+      "trace": {
+        "visible_features": [
+          "raised_plane"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "relief",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "score": 1.476,
+      "trace": {
+        "visible_features": [],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "wall"
+        ],
+        "graph_path": null
+      }
+    }
+  ]
+}

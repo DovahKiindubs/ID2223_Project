@@ -1,0 +1,54 @@
+{
+  "id": "3795-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Portrait of Bia de' Medici",
+    "question": "is she young?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "37f27d8fe6e6bd8890d1243b8104ca2277c160aea8184c6d44e6149e985ba92f",
+  "source": null,
+  "answer": "Yes",
+  "raw": {
+    "created_at": 1797441674,
+    "id": "resp_03AaJ_31vnrBgHfAAAAAB9aFaGAQFZiLlgDMmj7gCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yes"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_314irBgHfAAAAAB9aFaGAQFG7WO1NsqznACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 626,
+      "output_tokens": 1,
+      "total_tokens": 627,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

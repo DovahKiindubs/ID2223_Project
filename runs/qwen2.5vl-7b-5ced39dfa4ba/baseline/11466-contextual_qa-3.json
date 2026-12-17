@@ -1,0 +1,28 @@
+{
+  "id": "11466-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "what is the collection this painting is in?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:05.144786Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 122356250,
+    "load_duration": 3686292,
+    "prompt_eval_count": 1167,
+    "prompt_eval_duration": 82325000,
+    "eval_count": 2,
+    "eval_duration": 17777000
+  }
+}

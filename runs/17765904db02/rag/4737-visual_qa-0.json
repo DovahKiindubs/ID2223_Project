@@ -1,0 +1,81 @@
+{
+  "id": "4737-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "what is his face is made of?",
+    "catalog_evidence": {
+      "creator": [
+        "Giuseppe Arcimboldo"
+      ],
+      "inception": [
+        "1591"
+      ],
+      "location": [
+        "Skokloster Castle"
+      ],
+      "material": [
+        "oil paint",
+        "panel"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Vertumnus",
+        "Emperor Rudolf II",
+        "fruit",
+        "flower",
+        "man"
+      ],
+      "main subject": [
+        "Emperor Rudolf II"
+      ]
+    }
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": "https://www.wikidata.org/wiki/Q16333797",
+  "answer": "Fruit and vegetables",
+  "raw": {
+    "created_at": 1797441804,
+    "id": "resp_03AaJ_4Vd-rBXUEgAAAAB9aFaGAQG9XHtjQ7Si0wCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Fruit and vegetables"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4VoErBXUEgAAAAB9aFaGAQEezSP2WflMYgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 728,
+      "output_tokens": 4,
+      "total_tokens": 732,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

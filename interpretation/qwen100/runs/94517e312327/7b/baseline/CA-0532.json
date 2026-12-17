@@ -1,0 +1,41 @@
+{
+  "work": "CA-0532",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "b9243e829534428ee60518048f99f7c759c14bd00aa8662cad5f12daedd9dad4",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这幅画作《Albino》由Marlene Dumas创作于1986年，描绘了一张白皙的脸，带有蓝色的色调，眼睛睁得很大，嘴唇闭着，头发是黑色的。背景是渐变的浅绿到深绿。这幅画作可能探讨了种族、身份和视觉再现的主题。",
+    "I": 3,
+    "B": 3,
+    "M": 2,
+    "P": 1,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 1,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:08:47.216462Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这幅画作《Albino》由Marlene Dumas创作于1986年，描绘了一张白皙的脸，带有蓝色的色调，眼睛睁得很大，嘴唇闭着，头发是黑色的。背景是渐变的浅绿到深绿。这幅画作可能探讨了种族、身份和视觉再现的主题。\",\n\n \"I\": 3,\n \"B\": 3,\n \"M\": 2,\n \"P\": 1,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 4,\n \"N\": 1,\n \"F\": 3,\n \"S\": 2\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5367782917,
+    "load_duration": 2912417,
+    "prompt_eval_count": 2053,
+    "prompt_eval_duration": 2137521000,
+    "eval_count": 168,
+    "eval_duration": 3183672000
+  },
+  "format_retry": 0
+}

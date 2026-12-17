@@ -1,0 +1,28 @@
+{
+  "id": "11065-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "what is she holding?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "bowl",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:05.231907Z",
+    "message": {
+      "role": "assistant",
+      "content": "bowl"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 89138875,
+    "load_duration": 4503208,
+    "prompt_eval_count": 1274,
+    "prompt_eval_duration": 45748000,
+    "eval_count": 3,
+    "eval_duration": 18678000
+  }
+}

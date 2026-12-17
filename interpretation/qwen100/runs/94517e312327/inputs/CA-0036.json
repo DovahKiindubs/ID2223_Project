@@ -1,0 +1,26 @@
+{
+  "fields": {
+    "title": "Wheatfield - A Confrontation",
+    "artist": "Agnes Denes",
+    "year": "1982",
+    "visual_description": "1. Garbage pile. 2. Grass and skyscrapers. 3. Statue of Liberty. 4. Wheat field with skyscrapers. 5. Woman in wheat field. 6. Wheat field with skyscrapers. 7. Path and water. 8. Wheat field with skyscrapers. 9. Tractor in wheat field."
+  },
+  "image_sha256": "883804a753e7e1d0cd6771a1e3bc0c36afc6c33bdfef24591ad2f731044778c6",
+  "retrieved": [],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:56.640889Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. Garbage pile. 2. Grass and skyscrapers. 3. Statue of Liberty. 4. Wheat field with skyscrapers. 5. Woman in wheat field. 6. Wheat field with skyscrapers. 7. Path and water. 8. Wheat field with skyscrapers. 9. Tractor in wheat field."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1910404125,
+    "load_duration": 3705750,
+    "prompt_eval_count": 1095,
+    "prompt_eval_duration": 1092660000,
+    "eval_count": 77,
+    "eval_duration": 782744000
+  }
+}

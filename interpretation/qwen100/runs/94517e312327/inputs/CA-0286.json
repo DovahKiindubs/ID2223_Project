@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Panorama of Mount Lu",
+    "artist": "Zhang Daqian",
+    "year": "1981",
+    "visual_description": "A mountainous landscape with a large waterfall cascading down. Trees and buildings are scattered along the base. The sky is cloudy."
+  },
+  "image_sha256": "a6c38af6606b585480aab940226e5bc283fd471c18ca7dcc497f632a068c4164",
+  "retrieved": [
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "status": "source_checked",
+      "similarity": 0.168449
+    },
+    {
+      "id": "environmental_art",
+      "title": "Environmental art: natural and urban environments, social and political issues",
+      "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+      "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+      "status": "source_checked",
+      "similarity": 0.103083
+    },
+    {
+      "id": "v2_ext4",
+      "title": "Extinction, species loss and geological scale",
+      "text": "Extinction concerns the loss of a species. The Natural History Museum characterizes a mass extinction as a geologically rapid episode in which an exceptionally large fraction of species disappears globally. This scale matters in art about biodiversity. A locally absent plant, an endangered species and a species extinct worldwide mark different kinds of loss.",
+      "source": "https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html",
+      "status": "source_checked",
+      "similarity": 0.102221
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:42.832854Z",
+    "message": {
+      "role": "assistant",
+      "content": "A mountainous landscape with a large waterfall cascading down. Trees and buildings are scattered along the base. The sky is cloudy."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1429207958,
+    "load_duration": 3869417,
+    "prompt_eval_count": 1105,
+    "prompt_eval_duration": 1135670000,
+    "eval_count": 27,
+    "eval_duration": 267850000
+  }
+}

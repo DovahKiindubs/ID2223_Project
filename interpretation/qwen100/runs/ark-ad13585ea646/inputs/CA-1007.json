@@ -1,0 +1,71 @@
+{
+  "fields": {
+    "title": "Munir",
+    "artist": "Emily Jacir",
+    "year": "2001–2003"
+  },
+  "query": "Munir Emily Jacir",
+  "image_sha256": "426b70a531626c9cb52e8c981de5008a30d75b038dffcb6c0bc2def6d0f69c99",
+  "retrieved": [
+    {
+      "id": "testimony_witnessing",
+      "title": "Testimony and witnessing: knowledge, credibility and epistemic injustice",
+      "text": "Testimony is a major route through which people learn about history and one another, but its epistemic role raises questions about trust, justification and credibility. Scholarship also examines injustice when a speaker receives less credibility than they deserve. Eyewitness evidence, moral testimony and aesthetic testimony pose different issues. A work that presents a voice or document should therefore be examined for who is speaking, under what conditions and with what claim to knowledge, rather than assumed to provide unmediated truth.",
+      "source": "https://plato.stanford.edu/entries/testimony-episprob/",
+      "score": 11.3634,
+      "trace": {
+        "visible_features": [
+          "document_photo",
+          "inscription",
+          "text_panel"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "archive",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "archive",
+      "title": "Archive / 档案、陈列与事件留存",
+      "text": "档案可以保存信函、草图、照片、经济记录和影音资料。对转瞬即逝的行动，记录有时成为机构日后能够展示的主要材料。看一组同规格照片时，先分清单件是什么、按何种规则排列、哪些身份信息被保留或删去。连续陈列能建立比较，但盒子和编号也可能只是收纳手段，记忆或监控的判断还要寻找具体使用条件。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/archive",
+      "score": 7.9845,
+      "trace": {
+        "visible_features": [
+          "document_photo",
+          "text_panel"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "testimony_witnessing",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "documentary-photography",
+      "title": "Documentary photography / 纪实照片、选取与观看距离",
+      "text": "纪实摄影记录人物、地点和事件，也可通过选取被忽视的处境介入公共讨论。画面中谁位于中央、什么被裁出边框、照片是否以相同机位组成序列，都会改变证据的用途。拍摄地点和日期有助于定位一次观看，但作者立场、事件前因和现场人物的想法需要其他材料印证。",
+      "source": "https://www.tate.org.uk/art/art-terms/d/documentary-photography",
+      "score": 4.0108,
+      "trace": {
+        "visible_features": [
+          "document_photo"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "archive",
+          "relation": "inverse_related"
+        }
+      }
+    }
+  ]
+}

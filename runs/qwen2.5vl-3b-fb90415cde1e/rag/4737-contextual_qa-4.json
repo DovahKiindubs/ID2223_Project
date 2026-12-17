@@ -1,0 +1,55 @@
+{
+  "id": "4737-contextual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "where this painting is ?",
+    "catalog_evidence": {
+      "creator": [
+        "Giuseppe Arcimboldo"
+      ],
+      "inception": [
+        "1591"
+      ],
+      "location": [
+        "Skokloster Castle"
+      ],
+      "material": [
+        "oil paint",
+        "panel"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Vertumnus",
+        "Emperor Rudolf II",
+        "fruit",
+        "flower",
+        "man"
+      ],
+      "main subject": [
+        "Emperor Rudolf II"
+      ]
+    }
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": "https://www.wikidata.org/wiki/Q16333797",
+  "answer": "Skokloster Castle",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:50.891013Z",
+    "message": {
+      "role": "assistant",
+      "content": "Skokloster Castle"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 129567125,
+    "load_duration": 4468041,
+    "prompt_eval_count": 1320,
+    "prompt_eval_duration": 56826000,
+    "eval_count": 6,
+    "eval_duration": 46327000
+  }
+}

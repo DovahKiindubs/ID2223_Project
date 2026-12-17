@@ -1,0 +1,28 @@
+{
+  "id": "14152-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "August Blue",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "e1a1f60fb77dac51839b405ccdd8c23f536cd1a420ad61c14866df2b7a933448",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:04.859614Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 73944209,
+    "load_duration": 3158584,
+    "prompt_eval_count": 1208,
+    "prompt_eval_duration": 46179000,
+    "eval_count": 2,
+    "eval_duration": 9734000
+  }
+}

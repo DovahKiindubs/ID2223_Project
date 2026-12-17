@@ -1,0 +1,83 @@
+{
+  "id": "9449-contextual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Portrait of Caroline Murat, Queen of Naples",
+    "question": "who was Caroline Murat?",
+    "catalog_evidence": {
+      "creator": [
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "inception": [
+        "1814"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Neoclassicism"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Caroline Bonaparte",
+        "dress",
+        "table",
+        "window",
+        "curtain",
+        "Gulf of Naples",
+        "Mount Vesuvius"
+      ],
+      "main subject": [
+        "Caroline Bonaparte"
+      ]
+    }
+  },
+  "image_sha256": "3c4e324ea3061c40372ebce117048b07f0bca75c355a2c2b347f42823bb4a8a7",
+  "source": "https://www.wikidata.org/wiki/Q37755726",
+  "answer": "Queen of Naples",
+  "raw": {
+    "created_at": 1797441579,
+    "id": "resp_03AaJ_3eiOrBgHfAAAAAB9aFaGAQJOcsqaxzGr9wCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Queen of Naples"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3er2rBgHfAAAAAB9aFaGAQIaRT5kZ6sOpgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 670,
+      "output_tokens": 3,
+      "total_tokens": 673,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

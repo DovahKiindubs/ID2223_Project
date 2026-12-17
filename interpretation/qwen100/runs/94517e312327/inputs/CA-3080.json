@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "World Class Society",
+    "artist": "Lee Wen",
+    "year": "1999",
+    "visual_description": "Six images of a man in a white shirt and red tie, making various gestures and facial expressions against a plain background."
+  },
+  "image_sha256": "843b401c6791b7031993769fb771f2b1603caa0247656239ed92942c5a5000e0",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.15509
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.089249
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.068152
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:56.347582Z",
+    "message": {
+      "role": "assistant",
+      "content": "Six images of a man in a white shirt and red tie, making various gestures and facial expressions against a plain background."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1355335042,
+    "load_duration": 2432709,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1105993000,
+    "eval_count": 25,
+    "eval_duration": 226031000
+  }
+}

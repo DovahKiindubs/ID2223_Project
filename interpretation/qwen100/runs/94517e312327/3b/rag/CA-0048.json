@@ -1,0 +1,44 @@
+{
+  "work": "CA-0048",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "2f9b89553e68abcf53798b7f21972accb54b86acc43b730f88b5ad89102e7230",
+  "source_ids": [
+    "testimony_witnessing",
+    "v2_censor",
+    "installation"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a stage with orange curtains, two speakers, a podium, and three people. Two people are taking photos, one is speaking into a microphone. The audience is seated, watching the stage.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:44.643629Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The image depicts a stage with orange curtains, two speakers, a podium, and three people. Two people are taking photos, one is speaking into a microphone. The audience is seated, watching the stage.\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1557275792,
+    "load_duration": 3028750,
+    "prompt_eval_count": 2371,
+    "prompt_eval_duration": 157559000,
+    "eval_count": 132,
+    "eval_duration": 1374322000
+  }
+}

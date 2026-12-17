@@ -1,0 +1,88 @@
+{
+  "id": "10963-visual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "In a Roman Osteria",
+    "question": "what is the color of the man belt?",
+    "catalog_evidence": {
+      "creator": [
+        "Carl Bloch"
+      ],
+      "inception": [
+        "1866"
+      ],
+      "collection": [
+        "National Gallery of Denmark"
+      ],
+      "location": [
+        "National Gallery of Denmark"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "osteria",
+        "man",
+        "woman",
+        "cat",
+        "tablecloth",
+        "sitting",
+        "red wine",
+        "fork",
+        "knife",
+        "Moritz G. Melchior",
+        "Carl Bloch",
+        "bread"
+      ]
+    }
+  },
+  "image_sha256": "a23a28c66d6de0c2f522cf4868ca37debde3c185b326a4977745347aff99501d",
+  "source": "https://www.wikidata.org/wiki/Q16965482",
+  "answer": "red",
+  "raw": {
+    "created_at": 1797441534,
+    "id": "resp_03AaJ_3TierBgCRwAAAAB9aFaGAQJMzJ4FTKFS1QCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "red"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3TtdrBgCRwAAAAB9aFaGAQIcL2zalGg-SwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 686,
+      "output_tokens": 1,
+      "total_tokens": 687,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

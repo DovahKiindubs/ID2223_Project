@@ -1,0 +1,41 @@
+{
+  "work": "CA-1745",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "a62dfc015656c3f3a2d1a88b54104142ddc780609d06def4b89a97be74dcc080",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这件作品名为《Centrifuge》，由艺术家Sarah Sze创作于2017年。作品展示了一个昏暗的房间，天花板上悬挂着彩色的旗帜，墙壁上投射着各种图像。地面上散落着各种物品，包括一个大型白色物体和一个红色物体。作品整体氛围较为昏暗，但彩色旗帜和投影图像为作品增添了一些视觉元素。作品似乎在探讨空间、形式与视觉语言的主题。",
+    "I": 2,
+    "B": 3,
+    "M": 1,
+    "P": 0,
+    "C": 2,
+    "G": 0,
+    "V": 1,
+    "A": 0,
+    "T": 1,
+    "E": 0,
+    "O": 4,
+    "N": 2,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:04:34.322766Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"interpretation\": \"这件作品名为《Centrifuge》，由艺术家Sarah Sze创作于2017年。作品展示了一个昏暗的房间，天花板上悬挂着彩色的旗帜，墙壁上投射着各种图像。地面上散落着各种物品，包括一个大型白色物体和一个红色物体。作品整体氛围较为昏暗，但彩色旗帜和投影图像为作品增添了一些视觉元素。作品似乎在探讨空间、形式与视觉语言的主题。\",\n\n\"I\": 2,\n\"B\": 3,\n\"M\": 1,\n\"P\": 0,\n\"C\": 2,\n\"G\": 0,\n\"V\": 1,\n\"A\": 0,\n\"T\": 1,\n\"E\": 0,\n\"O\": 4,\n\"N\": 2,\n\"F\": 3,\n\"S\": 3}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5585900042,
+    "load_duration": 4076333,
+    "prompt_eval_count": 2054,
+    "prompt_eval_duration": 2099455000,
+    "eval_count": 176,
+    "eval_duration": 3439413000
+  },
+  "format_retry": 0
+}

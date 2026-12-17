@@ -1,0 +1,28 @@
+{
+  "id": "10383-contextual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Return of the Dove to the Ark",
+    "question": "what the painting portrays?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "aa8260bd91198358261bf660654a588f80a7ec8efa03fc56957f595c01b0b02f",
+  "source": null,
+  "answer": "The Return of the Dove to the Ark",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:42.233342Z",
+    "message": {
+      "role": "assistant",
+      "content": "The Return of the Dove to the Ark"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 136171708,
+    "load_duration": 2567083,
+    "prompt_eval_count": 1199,
+    "prompt_eval_duration": 45968000,
+    "eval_count": 9,
+    "eval_duration": 73095000
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "17490-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Singing Butler",
+    "question": "what The Singing Butler has been criticised for?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "f0e13c6a9d97781ae9750c7ed4e2723d7b1fbc1571bb1be9379158e109c52aea",
+  "source": null,
+  "answer": "being kitsch",
+  "raw": {
+    "created_at": 1797441817,
+    "id": "resp_03AaJ_4YibrBgCRwAAAAB9aFaGAQKhDaR-BeHguwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "being kitsch"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4YsBrBgCRwAAAAB9aFaGAQJxlLZ6otsv7gCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 319,
+      "output_tokens": 3,
+      "total_tokens": 322,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

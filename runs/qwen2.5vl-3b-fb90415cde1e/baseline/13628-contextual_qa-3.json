@@ -1,0 +1,28 @@
+{
+  "id": "13628-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Inger on the Beach",
+    "question": "where thisn painting was created?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "a8c796bc7be31d40fe72fe9f6f69a364982f074ca811d1aff42d8a3b8039e9f4",
+  "source": null,
+  "answer": "Sweden",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:50.356343Z",
+    "message": {
+      "role": "assistant",
+      "content": "Sweden"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 76528125,
+    "load_duration": 3625541,
+    "prompt_eval_count": 1205,
+    "prompt_eval_duration": 46686000,
+    "eval_count": 2,
+    "eval_duration": 9653000
+  }
+}

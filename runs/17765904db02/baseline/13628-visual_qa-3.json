@@ -1,0 +1,54 @@
+{
+  "id": "13628-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Inger on the Beach",
+    "question": "what is the color of the hat?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "a8c796bc7be31d40fe72fe9f6f69a364982f074ca811d1aff42d8a3b8039e9f4",
+  "source": null,
+  "answer": "Yellow",
+  "raw": {
+    "created_at": 1797441588,
+    "id": "resp_03AaJ_3gmmrBds0QAAAAB9aFaGAQFB0r1Gk2ucEQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Yellow"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3gyFrBds0QAAAAB9aFaGAQFy1BBhN6xRUwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 558,
+      "output_tokens": 1,
+      "total_tokens": 559,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

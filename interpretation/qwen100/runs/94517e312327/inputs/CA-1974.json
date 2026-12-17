@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Gaussian-Quadratic",
+    "artist": "A. Michael Noll",
+    "year": "1963",
+    "visual_description": "Abstract geometric lines form a vertical structure, intersecting and overlapping, creating a complex, intricate pattern."
+  },
+  "image_sha256": "3f46d9ada93c7433ba6e79c26b4eef93366f99ad5f6190490a2246e0e2eaaf39",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.153568
+    },
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.102274
+    },
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "status": "source_checked",
+      "similarity": 0.087438
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:26.080782Z",
+    "message": {
+      "role": "assistant",
+      "content": "Abstract geometric lines form a vertical structure, intersecting and overlapping, creating a complex, intricate pattern."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1341159584,
+    "load_duration": 2196000,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1128805000,
+    "eval_count": 21,
+    "eval_duration": 188691000
+  }
+}

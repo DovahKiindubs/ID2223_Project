@@ -1,0 +1,74 @@
+{
+  "work": "CA-1508",
+  "arm": "rag",
+  "model": "deepseek-v4-1-flash-261017",
+  "image_sha256": "224db953a0313f1f5813df34e5a63924ba5959b524fc1d00862a3ec7d6d23923",
+  "source_ids": [
+    "documentary-photography",
+    "v2_form"
+  ],
+  "format_retry": 0,
+  "answer": {
+    "I": 1,
+    "B": 1,
+    "M": 2,
+    "P": 2,
+    "C": 2,
+    "G": 2,
+    "V": 1,
+    "A": 0,
+    "T": 1,
+    "E": 2,
+    "O": 3,
+    "N": 1,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "created_at": 1797464406,
+    "id": "resp_03AaKBOjWZrBW2nwAAAAB9aFaGAQFeiA5QXy32hQCMaxxityUPPeU",
+    "max_output_tokens": 256,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"I\": 1, \"B\": 1, \"M\": 2, \"P\": 2, \"C\": 2, \"G\": 2, \"V\": 1, \"A\": 0, \"T\": 1, \"E\": 2, \"O\": 3, \"N\": 1, \"F\": 3, \"S\": 2}"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaKBOjhnrBW2nwAAAAB9aFaGAQGqyRcho74mpQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 1490,
+      "output_tokens": 84,
+      "total_tokens": 1574,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "text": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "store": false
+  }
+}

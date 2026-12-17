@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Ken Moody and Robert Sherman",
+    "artist": "Robert Mapplethorpe",
+    "year": "1984"
+  },
+  "query": "Ken Moody and Robert Sherman Robert Mapplethorpe",
+  "image_sha256": "8839ebc40f9008f0f970b68d8f5431767db12301d8846ed1e8b4c5ee993d93f8",
+  "retrieved": []
+}

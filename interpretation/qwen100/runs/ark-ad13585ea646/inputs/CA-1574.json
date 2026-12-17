@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "Fire Painting, Butterfly",
+    "artist": "Frog King Kwok",
+    "year": "1978"
+  },
+  "query": "Fire Painting, Butterfly Frog King Kwok",
+  "image_sha256": "d0b0687c93be3dd0ffe7f4782464c9f55ca483141b0428c94e45e6f2ca13d00b",
+  "retrieved": [
+    {
+      "id": "abstract-art",
+      "title": "Abstract art / 抽象形式与再现的边界",
+      "text": "抽象艺术既可能从风景、建筑或身体形态简化而来，也可能采用没有外部原型的形和笔迹。可以观察还有哪些线索让人辨认对象，哪些颜色或比例已经独立组织画面。网格、圆形和重复线段并不自动具有同一文化含义，比较应落在具体构图关系上。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/abstract-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "symmetric_shape"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "collage",
+      "title": "Collage / 拼贴：剪取、接缝与重新组合",
+      "text": "拼贴把已有纸片、照片、布料等贴到同一承载面。可以沿边缘追踪来源之间的错接：一种印刷尺度忽然变大，一段文字被遮盖，或一条图案穿过不同图像。它们之间的新关系往往比识别单个片段更重要。还应分清真正附着的材料与绘画模拟的胶贴效果。",
+      "source": "https://www.tate.org.uk/art/art-terms/c/collage",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "scorched_paper"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_condition",
+      "title": "The human condition in existential thought",
+      "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "score": 1.2183,
+      "trace": {
+        "visible_features": [],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "painting"
+        ],
+        "graph_path": null
+      }
+    }
+  ]
+}

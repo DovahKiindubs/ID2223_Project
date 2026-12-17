@@ -1,0 +1,65 @@
+{
+  "id": "15038-contextual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "who acquired this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "Henri Matisse"
+      ],
+      "inception": [
+        "1900s (qualified date)"
+      ],
+      "collection": [
+        "Hermitage Museum"
+      ],
+      "location": [
+        "General Staff Building, Saint Petersburg"
+      ],
+      "material": [
+        "distemper",
+        "canvas"
+      ],
+      "movement": [
+        "Fauvism",
+        "modernism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "conversation",
+        "male",
+        "female",
+        "pyjamas",
+        "tree",
+        "trunk",
+        "Amélie Parayre",
+        "Henri Matisse"
+      ],
+      "main subject": [
+        "conversation"
+      ]
+    }
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": "https://www.wikidata.org/wiki/Q7727514",
+  "answer": "Hermitage Museum",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:50.158135Z",
+    "message": {
+      "role": "assistant",
+      "content": "Hermitage Museum"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 136909041,
+    "load_duration": 2578458,
+    "prompt_eval_count": 1293,
+    "prompt_eval_duration": 83837000,
+    "eval_count": 5,
+    "eval_duration": 36904000
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "Poetry Machine",
+    "artist": "David Link",
+    "year": "2001"
+  },
+  "query": "Poetry Machine David Link",
+  "image_sha256": "3cf5f6c767fe0e6f9b76d8f1c1dc066a158cdb5ef21a513f245885e4403b80fc",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.154084
+    },
+    {
+      "id": "ai_ethics",
+      "title": "AI ethics: data, surveillance, automated decisions and human control",
+      "text": "AI ethics examines privacy, autonomy, automated decisions, human-machine relations, employment and wider social effects. Data-intensive systems may enable surveillance, targeted influence and commercial exploitation of behavioral information. These problems concern socio-technical arrangements, not just a technical artifact. An assessment should identify who gathers data, who decides, and who benefits or loses control. The use of computation alone is insufficient evidence that a work concerns AI or criticizes surveillance.",
+      "source": "https://plato.stanford.edu/entries/ethics-ai/",
+      "status": "source_checked",
+      "similarity": 0.120299
+    }
+  ]
+}

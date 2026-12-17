@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Museum of Modern Art, Department of Eagles",
+    "artist": "Marcel Broodthaers",
+    "year": "1968"
+  },
+  "query": "Museum of Modern Art, Department of Eagles Marcel Broodthaers",
+  "image_sha256": "3de165982702c458d2af22488b67c9c0bb5a606857da5442f6c6a1a81a92e8b7",
+  "retrieved": [
+    {
+      "id": "v2_sing",
+      "title": "Southeast Asian contemporary art and public collections",
+      "text": "Singapore Art Museum describes its collecting and exhibition program from a Southeast Asian perspective. It presents contemporary work across several venues and uses public programs to connect collections with audiences. This offers a regional example of how collecting, exhibition sites and programming shape public encounters with contemporary art. An institutional mission provides context for those choices but cannot determine a particular artist's intention.",
+      "source": "https://www.singaporeartmuseum.sg/about",
+      "status": "source_checked",
+      "similarity": 0.167524
+    },
+    {
+      "id": "v2_ext4",
+      "title": "Extinction, species loss and geological scale",
+      "text": "Extinction concerns the loss of a species. The Natural History Museum characterizes a mass extinction as a geologically rapid episode in which an exceptionally large fraction of species disappears globally. This scale matters in art about biodiversity. A locally absent plant, an endangered species and a species extinct worldwide mark different kinds of loss.",
+      "source": "https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html",
+      "status": "source_checked",
+      "similarity": 0.137891
+    },
+    {
+      "id": "v2_hk",
+      "title": "Hong Kong visual culture across media",
+      "text": "M+ in Hong Kong brings visual art, design, architecture, moving image and Hong Kong visual culture into a common collecting remit for the twentieth and twenty-first centuries. This institutional framing is useful when a collection juxtaposes a design object and a moving-image installation. Their placement in the same museum does not erase the differences in how they were produced or viewed.",
+      "source": "https://www.mplus.org.hk/en/about/",
+      "status": "source_checked",
+      "similarity": 0.13293
+    }
+  ]
+}

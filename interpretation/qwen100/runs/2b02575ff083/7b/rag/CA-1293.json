@@ -1,0 +1,42 @@
+{
+  "work": "CA-1293",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "69bc39e42053cf22e4977c1dabb8f402760b45d6a6e029eb6dc23f9f1b43f1a1",
+  "source_ids": [
+    "v2_geo",
+    "environmental_ethics"
+  ],
+  "answer": {
+    "I": 2,
+    "B": 3,
+    "M": 2,
+    "P": 2,
+    "C": 1,
+    "G": 1,
+    "V": 1,
+    "A": 1,
+    "T": 1,
+    "E": 1,
+    "O": 2,
+    "N": 1,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:34:26.347874Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 2,\n  \"B\": 3,\n  \"M\": 2,\n  \"P\": 2,\n  \"C\": 1,\n  \"G\": 1,\n  \"V\": 1,\n  \"A\": 1,\n  \"T\": 1,\n  \"E\": 1,\n  \"O\": 2,\n  \"N\": 1,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3900218875,
+    "load_duration": 3239834,
+    "prompt_eval_count": 2191,
+    "prompt_eval_duration": 2037545000,
+    "eval_count": 101,
+    "eval_duration": 1833480000
+  }
+}

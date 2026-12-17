@@ -1,0 +1,28 @@
+{
+  "id": "7569-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Mistress and Maid",
+    "question": "what is the color of the table cloth?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7041f5a3377d713a7086ab00dc58533acbba5955f2905a3045b7cc828cad6603",
+  "source": null,
+  "answer": "blue",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:52.084118Z",
+    "message": {
+      "role": "assistant",
+      "content": "blue"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 92548709,
+    "load_duration": 5757042,
+    "prompt_eval_count": 1318,
+    "prompt_eval_duration": 46434000,
+    "eval_count": 2,
+    "eval_duration": 10637000
+  }
+}

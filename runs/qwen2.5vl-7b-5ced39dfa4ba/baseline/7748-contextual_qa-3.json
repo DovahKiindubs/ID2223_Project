@@ -1,0 +1,28 @@
+{
+  "id": "7748-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "where is the painting now?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:25.577211Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 126340000,
+    "load_duration": 3026208,
+    "prompt_eval_count": 1242,
+    "prompt_eval_duration": 85177000,
+    "eval_count": 2,
+    "eval_duration": 18574000
+  }
+}

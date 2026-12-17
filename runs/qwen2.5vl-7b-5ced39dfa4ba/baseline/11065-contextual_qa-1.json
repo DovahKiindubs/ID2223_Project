@@ -1,0 +1,28 @@
+{
+  "id": "11065-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "1893",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:52:24.758611Z",
+    "message": {
+      "role": "assistant",
+      "content": "1893"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1732253459,
+    "load_duration": 5058625,
+    "prompt_eval_count": 1275,
+    "prompt_eval_duration": 1634547000,
+    "eval_count": 5,
+    "eval_duration": 69657000
+  }
+}

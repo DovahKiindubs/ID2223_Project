@@ -1,0 +1,28 @@
+{
+  "id": "17261-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Son of Man",
+    "question": "is the man wearing a tie?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "6d7785a64250457200646f166e4580fe6c14247f45e90a965ddc50ed461e6217",
+  "source": null,
+  "answer": "yes",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:20.216637Z",
+    "message": {
+      "role": "assistant",
+      "content": "yes"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 113010958,
+    "load_duration": 1555833,
+    "prompt_eval_count": 1167,
+    "prompt_eval_duration": 84829000,
+    "eval_count": 2,
+    "eval_duration": 17635000
+  }
+}

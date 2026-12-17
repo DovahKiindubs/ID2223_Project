@@ -1,0 +1,54 @@
+{
+  "id": "12855-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "Henri Fantin-Latour",
+  "raw": {
+    "created_at": 1797441627,
+    "id": "resp_03AaJ_3qKsrBU6GAAAAAB9aFaGAQFCu8I6TGryiwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Henri Fantin-Latour"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3qV3rBU6GAAAAAB9aFaGAQGGU9FKXPo2KQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 340,
+      "output_tokens": 7,
+      "total_tokens": 347,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

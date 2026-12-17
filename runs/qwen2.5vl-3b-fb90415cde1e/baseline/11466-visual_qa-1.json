@@ -1,0 +1,28 @@
+{
+  "id": "11466-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "how many people are on the boat?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": null,
+  "answer": "2",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:00.490856Z",
+    "message": {
+      "role": "assistant",
+      "content": "2"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 75254917,
+    "load_duration": 3423750,
+    "prompt_eval_count": 1166,
+    "prompt_eval_duration": 45129000,
+    "eval_count": 2,
+    "eval_duration": 9684000
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "work": "CA-2043",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "99cf5c2748fb0cd7ba66c19fd77870ecf64d4d23d8b7c336674d9bd13da1b0d0",
+  "source_ids": [
+    "environmental_art",
+    "digital_art",
+    "activist_art"
+  ],
+  "answer": {
+    "interpretation": "身份与再现",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:36.731528Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"身份与再现\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1311619667,
+    "load_duration": 4871584,
+    "prompt_eval_count": 2362,
+    "prompt_eval_duration": 190369000,
+    "eval_count": 98,
+    "eval_duration": 1048084000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "17261-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Son of Man",
+    "question": "what is the man wearing on the head?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "6d7785a64250457200646f166e4580fe6c14247f45e90a965ddc50ed461e6217",
+  "source": null,
+  "answer": "hat",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:08.499977Z",
+    "message": {
+      "role": "assistant",
+      "content": "hat"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 110677500,
+    "load_duration": 1319291,
+    "prompt_eval_count": 1169,
+    "prompt_eval_duration": 82360000,
+    "eval_count": 2,
+    "eval_duration": 17993000
+  }
+}

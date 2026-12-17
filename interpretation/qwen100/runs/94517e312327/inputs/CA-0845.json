@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "The Holy Artwork",
+    "artist": "Christian Jankowski",
+    "year": "2001",
+    "visual_description": "A man in a suit stands on stage, gesturing. Another man lies on the floor, seemingly unconscious. The stage is decorated with plants and a podium."
+  },
+  "image_sha256": "e0b303c3f3d5445d249237a87f5ec34020f61416e2f288670aeef5b313917e9e",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.132177
+    },
+    {
+      "id": "migration_borders",
+      "title": "Immigration: borders, exclusion, citizenship, refugees and sovereignty",
+      "text": "Immigration generally concerns moving to another country for an indefinite stay, distinct from brief visits. Philosophical disputes concern states' rights to exclude and individuals' claims to admission or movement. Refugee protection, family reunion, labor recruitment and irregular migration introduce different obligations and vulnerabilities. The entry presents competing arguments rather than a single settled solution. Border crossing alone does not establish that a person is a refugee or in exile.",
+      "source": "https://plato.stanford.edu/entries/immigration/",
+      "status": "source_checked",
+      "similarity": 0.104169
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.103969
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:37.312695Z",
+    "message": {
+      "role": "assistant",
+      "content": "A man in a suit stands on stage, gesturing. Another man lies on the floor, seemingly unconscious. The stage is decorated with plants and a podium."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1476650625,
+    "load_duration": 2444875,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1123493000,
+    "eval_count": 33,
+    "eval_duration": 333334000
+  }
+}

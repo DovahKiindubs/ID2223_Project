@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Volunteer",
+    "artist": "James Rosenquist",
+    "year": "1963/64",
+    "visual_description": "A colorful ice cream with a missing blue puzzle piece, a spoon, and a person in a lab coat."
+  },
+  "image_sha256": "0ef8474114db32199c744b474974348f62dc82b2f3b0485b53bcf998c1f4662a",
+  "retrieved": [
+    {
+      "id": "v2_trauma2",
+      "title": "Trauma and its aftermath",
+      "text": "In psychology, trauma refers to an overwhelming experience with enduring effects on a person's sense of safety or functioning. In a work of testimony, distinguish the narrated event from its aftermath, such as an account of recurring distress. A violent scene can document what happened while leaving the psychological effects on a particular person unknown.",
+      "source": "https://dictionary.apa.org/trauma",
+      "status": "source_checked",
+      "similarity": 0.128123
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.127392
+    },
+    {
+      "id": "v2_police",
+      "title": "Policing mobility under South African pass laws",
+      "text": "South African pass laws made identification and employment documents instruments for regulating Black residents' movement. Under apartheid a missing pass could lead to arrest. Organized resistance included refusal to carry passes. This history explains how a photograph, register or official stamp can acquire coercive force through police enforcement. Connecting a particular document to that system requires its place, date and function.",
+      "source": "https://sahistory.org.za/article/pass-laws-south-africa-1800-1994",
+      "status": "source_checked",
+      "similarity": 0.115725
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:12.433366Z",
+    "message": {
+      "role": "assistant",
+      "content": "A colorful ice cream with a missing blue puzzle piece, a spoon, and a person in a lab coat."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1338694750,
+    "load_duration": 4134458,
+    "prompt_eval_count": 1109,
+    "prompt_eval_duration": 1107506000,
+    "eval_count": 23,
+    "eval_duration": 201693000
+  }
+}

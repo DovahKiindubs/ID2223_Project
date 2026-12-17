@@ -1,0 +1,28 @@
+{
+  "id": "10778-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "what the woman in the foreground is wearing on her feet?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": null,
+  "answer": "slippers",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:57.600497Z",
+    "message": {
+      "role": "assistant",
+      "content": "slippers"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 140857208,
+    "load_duration": 2743625,
+    "prompt_eval_count": 1215,
+    "prompt_eval_duration": 82698000,
+    "eval_count": 3,
+    "eval_duration": 35804000
+  }
+}

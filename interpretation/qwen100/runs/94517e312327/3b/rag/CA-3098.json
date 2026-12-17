@@ -1,0 +1,44 @@
+{
+  "work": "CA-3098",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "eef04fd5e667ed9d35735ac332aa5684e6f06ab84ee087ab8739c7cb8cadf8a9",
+  "source_ids": [
+    "activist_art",
+    "migration_borders",
+    "identity_politics"
+  ],
+  "answer": {
+    "interpretation": "这组黑白照片展示了不同个体的肖像，每个个体都有一个编号，从1到12。这些肖像可能是由艺术家Claudia Andujar在1981年至1983年间拍摄的，可能与政治或社会议题有关。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:27.779438Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这组黑白照片展示了不同个体的肖像，每个个体都有一个编号，从1到12。这些肖像可能是由艺术家Claudia Andujar在1981年至1983年间拍摄的，可能与政治或社会议题有关。\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2858505417,
+    "load_duration": 3419917,
+    "prompt_eval_count": 2313,
+    "prompt_eval_duration": 1295816000,
+    "eval_count": 149,
+    "eval_duration": 1529763000
+  }
+}

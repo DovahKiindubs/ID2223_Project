@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Groc",
+    "artist": "Antoni Llena",
+    "year": "1980",
+    "visual_description": "A beige paper with a cut-out shape resembling a flower. The cut-out is partially visible, revealing a shadow on the paper."
+  },
+  "image_sha256": "26945666b886f54c86e3b7161b54c8a85155ce2190d27707c25a930ce3d7bd9d",
+  "retrieved": [
+    {
+      "id": "v2_affect3",
+      "title": "Affect, fear and perceived danger",
+      "text": "Accounts of emotion distinguish bodily arousal, whether a feeling is pleasant or unpleasant, and how a situation is appraised. Fear involves a perceived threat that may turn out to be harmless. In a sound installation, a sudden crescendo might be described as a cue for alarm. Establishing that visitors actually felt afraid requires evidence of their responses. This distinction also matters when a work evokes a less specific affect.",
+      "source": "https://plato.stanford.edu/entries/emotion/",
+      "status": "source_checked",
+      "similarity": 0.11494
+    },
+    {
+      "id": "v2_hospitality",
+      "title": "Hospitality, welcome and the host's power",
+      "text": "Derrida's account of hospitality examines a tension between an unrestricted welcome and the power to set conditions on entry. Asking for papers or deciding who may cross a threshold makes that power visible. In participatory art, an invitation, its eligibility rules and the ability to refuse can shape the encounter as much as what happens once a guest enters.",
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "status": "source_checked",
+      "similarity": 0.097684
+    },
+    {
+      "id": "v2_grief2",
+      "title": "Loss, mourning and bereavement",
+      "text": "Loss may be the event around which a memorial is organized. Grief describes a response, and bereavement denotes the period following the death of someone close. A public ritual can commemorate a death without revealing how any one participant feels. Evidence such as a dedication can establish whose absence the work marks.",
+      "source": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-pdq",
+      "status": "source_checked",
+      "similarity": 0.078938
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:59.847294Z",
+    "message": {
+      "role": "assistant",
+      "content": "A beige paper with a cut-out shape resembling a flower. The cut-out is partially visible, revealing a shadow on the paper."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1711794750,
+    "load_duration": 3430959,
+    "prompt_eval_count": 1350,
+    "prompt_eval_duration": 1431802000,
+    "eval_count": 27,
+    "eval_duration": 250054000
+  }
+}

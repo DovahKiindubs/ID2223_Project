@@ -1,0 +1,43 @@
+{
+  "work": "CA-3128",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "3cecafce79ebbf481c94f6108a14bde6a95385f801a7d080fe3c3a9609db2238",
+  "source_ids": [
+    "land_art",
+    "site-specific",
+    "op-art"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 2,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T23:32:07.81207Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 2,\n  \"S\": 2\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4257530417,
+    "load_duration": 3634625,
+    "prompt_eval_count": 2275,
+    "prompt_eval_duration": 2230499000,
+    "eval_count": 101,
+    "eval_duration": 1995183000
+  }
+}

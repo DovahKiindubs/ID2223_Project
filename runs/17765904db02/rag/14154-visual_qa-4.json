@@ -1,0 +1,68 @@
+{
+  "id": "14154-visual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Dogs Playing Poker",
+    "question": "are there any people ?",
+    "catalog_evidence": {
+      "creator": [
+        "Cassius Marcellus Coolidge"
+      ],
+      "inception": [
+        "1894",
+        "1903",
+        "1910"
+      ],
+      "depicts": [
+        "anthropomorphic dog",
+        "card game",
+        "card player"
+      ]
+    }
+  },
+  "image_sha256": "52e34e4bfb475e0a2d776f28c1c654023eeb16dfb77d8a38ec26c9e9fb23f467",
+  "source": "https://www.wikidata.org/wiki/Q2963501",
+  "answer": "No",
+  "raw": {
+    "created_at": 1797441595,
+    "id": "resp_03AaJ_3iTrrBXrgAAAAAB9aFaGAQI0_8lk3fzE2QCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "No"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3ieorBXrgAAAAAB9aFaGAQIm_EfQIhENwQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 576,
+      "output_tokens": 1,
+      "total_tokens": 577,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

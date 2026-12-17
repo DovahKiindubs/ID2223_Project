@@ -1,0 +1,28 @@
+{
+  "id": "14057-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Le Lit",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "801a92fcf06e9c93be8d690696527af4ff439e649da5eb12d17bb2f41f156655",
+  "source": null,
+  "answer": "1892",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:49.65755Z",
+    "message": {
+      "role": "assistant",
+      "content": "1892"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 180811250,
+    "load_duration": 3162000,
+    "prompt_eval_count": 1201,
+    "prompt_eval_duration": 84878000,
+    "eval_count": 5,
+    "eval_duration": 70219000
+  }
+}

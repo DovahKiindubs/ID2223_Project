@@ -1,0 +1,54 @@
+{
+  "id": "9449-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Portrait of Caroline Murat, Queen of Naples",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3c4e324ea3061c40372ebce117048b07f0bca75c355a2c2b347f42823bb4a8a7",
+  "source": null,
+  "answer": "1814",
+  "raw": {
+    "created_at": 1797441592,
+    "id": "resp_03AaJ_3hl3rBgHfAAAAAB9aFaGAQK5wx8ILMtXJACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1814"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3hw0rBgHfAAAAAB9aFaGAQKKIGu2HlWCpQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 579,
+      "output_tokens": 2,
+      "total_tokens": 581,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "6226-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Charles I with M. de St Antoine",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "8ae70e64540a2d58ddd5780c36c775c2fb7497a9f6e4157542826d1841695896",
+  "source": null,
+  "answer": "1633",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:46.812995Z",
+    "message": {
+      "role": "assistant",
+      "content": "1633"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 105755792,
+    "load_duration": 3339292,
+    "prompt_eval_count": 1198,
+    "prompt_eval_duration": 46439000,
+    "eval_count": 5,
+    "eval_duration": 37545000
+  }
+}

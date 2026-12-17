@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Light Sentence",
+    "artist": "Mona Hatoum",
+    "year": "1992",
+    "visual_description": "A large, grid-like structure stands in a dimly lit room with a dark floor. The structure is composed of interconnected metal frames, creating a series of interconnected boxes. The room has high ceilings with grid-like patterns, and the lighting casts long shadows on the floor."
+  },
+  "image_sha256": "7af90a5c50df92571888b8213136aaf0ef2b63822fa5d7b8510967e053fb92f6",
+  "retrieved": [
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.141924
+    },
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.097674
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.079474
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:04.729384Z",
+    "message": {
+      "role": "assistant",
+      "content": "A large, grid-like structure stands in a dimly lit room with a dark floor. The structure is composed of interconnected metal frames, creating a series of interconnected boxes. The room has high ceilings with grid-like patterns, and the lighting casts long shadows on the floor."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1699495833,
+    "load_duration": 2848291,
+    "prompt_eval_count": 1128,
+    "prompt_eval_duration": 1137148000,
+    "eval_count": 55,
+    "eval_duration": 541732000
+  }
+}

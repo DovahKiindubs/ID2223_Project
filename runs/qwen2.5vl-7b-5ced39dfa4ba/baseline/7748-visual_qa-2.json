@@ -1,0 +1,28 @@
+{
+  "id": "7748-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "what is inside the basket?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": null,
+  "answer": "apples",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:16.971159Z",
+    "message": {
+      "role": "assistant",
+      "content": "apples"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 141505917,
+    "load_duration": 2835208,
+    "prompt_eval_count": 1242,
+    "prompt_eval_duration": 84937000,
+    "eval_count": 3,
+    "eval_duration": 35143000
+  }
+}

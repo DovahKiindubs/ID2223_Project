@@ -1,0 +1,58 @@
+{
+  "id": "4891-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "what is hanging on the wall?",
+    "catalog_evidence": {
+      "creator": [
+        "Caravaggio"
+      ],
+      "inception": [
+        "1600s (qualified date)"
+      ],
+      "collection": [
+        "Heritage Malta"
+      ],
+      "location": [
+        "St. John's Co-Cathedral"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Baroque"
+      ],
+      "genre": [
+        "religious art"
+      ],
+      "depicts": [
+        "Jerome",
+        "writing"
+      ],
+      "main subject": [
+        "Jerome"
+      ]
+    }
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": "https://www.wikidata.org/wiki/Q510799",
+  "answer": "mirror",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:43.909551Z",
+    "message": {
+      "role": "assistant",
+      "content": "mirror"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 85153375,
+    "load_duration": 2868250,
+    "prompt_eval_count": 1269,
+    "prompt_eval_duration": 57589000,
+    "eval_count": 2,
+    "eval_duration": 9724000
+  }
+}

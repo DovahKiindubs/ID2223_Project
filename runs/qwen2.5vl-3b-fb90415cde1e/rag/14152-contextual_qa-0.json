@@ -1,0 +1,68 @@
+{
+  "id": "14152-contextual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "August Blue",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "Henry Scott Tuke"
+      ],
+      "inception": [
+        "1890s (qualified date)"
+      ],
+      "collection": [
+        "Tate",
+        "National Gallery"
+      ],
+      "location": [
+        "Tate"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Newlyn School"
+      ],
+      "genre": [
+        "marine art",
+        "genre art"
+      ],
+      "depicts": [
+        "young adult man",
+        "sea",
+        "fishing",
+        "fishing vessel",
+        "fishing net",
+        "cloud",
+        "bather",
+        "nudity",
+        "outdoor",
+        "bathing"
+      ],
+      "country of origin": [
+        "United Kingdom of Great Britain and Ireland"
+      ]
+    }
+  },
+  "image_sha256": "e1a1f60fb77dac51839b405ccdd8c23f536cd1a420ad61c14866df2b7a933448",
+  "source": "https://www.wikidata.org/wiki/Q4820652",
+  "answer": "Henry Scott Tuke",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:17.882731Z",
+    "message": {
+      "role": "assistant",
+      "content": "Henry Scott Tuke"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1196539042,
+    "load_duration": 3895167,
+    "prompt_eval_count": 1340,
+    "prompt_eval_duration": 1133212000,
+    "eval_count": 5,
+    "eval_duration": 38064000
+  }
+}

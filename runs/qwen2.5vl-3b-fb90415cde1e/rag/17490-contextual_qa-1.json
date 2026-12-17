@@ -1,0 +1,35 @@
+{
+  "id": "17490-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Singing Butler",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Jack Vettriano"
+      ],
+      "inception": [
+        "1992"
+      ]
+    }
+  },
+  "image_sha256": "f0e13c6a9d97781ae9750c7ed4e2723d7b1fbc1571bb1be9379158e109c52aea",
+  "source": "https://www.wikidata.org/wiki/Q7764407",
+  "answer": "1992",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:24.359522Z",
+    "message": {
+      "role": "assistant",
+      "content": "1992"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 92740042,
+    "load_duration": 1190917,
+    "prompt_eval_count": 1198,
+    "prompt_eval_duration": 46600000,
+    "eval_count": 5,
+    "eval_duration": 36929000
+  }
+}

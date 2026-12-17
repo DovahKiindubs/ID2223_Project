@@ -1,0 +1,54 @@
+{
+  "id": "7569-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Mistress and Maid",
+    "question": "what the girl on the left is wearing on her neck?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7041f5a3377d713a7086ab00dc58533acbba5955f2905a3045b7cc828cad6603",
+  "source": null,
+  "answer": "White collar",
+  "raw": {
+    "created_at": 1797441400,
+    "id": "resp_03AaJ_2ys1rBgyGAAAAAB9aFaGAQFr_xsaVeWDhgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "White collar"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2y5grBgyGAAAAAB9aFaGAQHq_mS-SPj3awCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 705,
+      "output_tokens": 2,
+      "total_tokens": 707,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

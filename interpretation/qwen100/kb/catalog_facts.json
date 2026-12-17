@@ -1,0 +1,81 @@
+{
+  "CA-0052": {
+    "fact": "closed-circuit camera feeds a live image of the statue to a television",
+    "cues": [
+      "live_video_loop"
+    ],
+    "source": "https://www.pbs.org/wnet/americanmasters/the-buddha-on-tv-nam-june-paiks-fraught-relationship-to-buddhism/27482/",
+    "page_title": "The Buddha on TV: Nam June Paik's fraught relationship to Buddhism | American Masters | PBS",
+    "text_snapshot_sha256": "984fe00f8cd79be3ac6d0cc13978f5b14903637bf572ce3e1bcf5648c8cbfd48"
+  },
+  "CA-0036": {
+    "fact": "wheat was cultivated on a Manhattan landfill next to the World Trade Center",
+    "cues": [
+      "field_crop",
+      "urban_land_use"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wheatfield_%E2%80%94_A_Confrontation",
+    "page_title": "Wheatfield — A Confrontation - Wikipedia",
+    "text_snapshot_sha256": "2f8bc12559583b06d8ac8cd344bdf14289c78df10551cfdaa8380fe14d73f5b0"
+  },
+  "CA-0570": {
+    "fact": "fifteen gelatin silver prints compare pithead towers by building type",
+    "cues": [
+      "serial_photography",
+      "industrial_frame"
+    ],
+    "source": "https://api.artic.edu/api/v1/artworks/109688?fields=id,title,artist_display,description,medium_display,date_display",
+    "page_title": "Pitheads–Perspective Views",
+    "text_snapshot_sha256": "485297b3f689dc5893376f11bfec264656ea2240447f1448460bdb5d69b3c3b0"
+  },
+  "CA-0909": {
+    "fact": "repeated black bars were inkjet printed onto folded canvas; misregistration is visible",
+    "cues": [
+      "inkjet_process",
+      "stripe_misalignment"
+    ],
+    "source": "https://whitney.org/collection/works/36706",
+    "page_title": "Wade Guyton | Untitled | Whitney Museum of American Art",
+    "text_snapshot_sha256": "54e02c4776478eee5103e4bbec846e40ce8a4d02ff9d39859c4e6d3166737571"
+  },
+  "CA-3043": {
+    "fact": "two video sequences projected on opposite sides of a screen use family and occupation-era records",
+    "cues": [
+      "archival_photo",
+      "dual_projection"
+    ],
+    "source": "https://www.singaporeartmuseum.sg/about/our-collection/dollah-jawa",
+    "page_title": "'Dollah Jawa' (2016) by Faizal Hamdan | Singapore Art Museum",
+    "text_snapshot_sha256": "9874123fd0a53636b8434502ce931c40cd2ec54136792f0bea6317e0485bb84a"
+  },
+  "CA-3100": {
+    "fact": "forty separate loudspeakers each reproduce one recorded choir member",
+    "cues": [
+      "multichannel_sound",
+      "speaker_array"
+    ],
+    "source": "https://www.inhotim.org.br/en/item-do-acervo/forty-part-motet-janet-cardiff/",
+    "page_title": "Forty Part Motet - Inhotim",
+    "text_snapshot_sha256": "2b2f61470867241f0c831a4a457a5be9dd16035bbc153564ef4e0bb04e4feab0"
+  },
+  "CA-3137": {
+    "fact": "a Scottish-built boat made of South American mahogany is inverted and displayed in a tropical garden",
+    "cues": [
+      "inverted_boat",
+      "timber_transport"
+    ],
+    "source": "https://www.inhotim.org.br/en/item-do-acervo/the-mahogany-pavilion-simon-starling/",
+    "page_title": "The Mahogany Pavilion (Mobile Architecture nº1) - Inhotim",
+    "text_snapshot_sha256": "5d8ef3b7adeee2212fa7f3035cc73698a0b0f00e3dcd4c4717068b6cb89bf34f"
+  },
+  "CA-3098": {
+    "fact": "numbered portraits of Yanomami people were used in a health campaign",
+    "cues": [
+      "numbered_portraits",
+      "administrative_record"
+    ],
+    "source": "https://www.inhotim.org.br/en/item-do-acervo/eixo-curatorial-3/",
+    "page_title": "Eixo Curatorial 3 - Inhotim",
+    "text_snapshot_sha256": "a7416bd96033d400056075ce24941e9865eb7c401b846702df0cbfe0eb9f71f6"
+  }
+}

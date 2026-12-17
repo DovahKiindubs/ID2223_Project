@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Untitled (A Correct Chart of Hispaniola with the Windward Passage)",
+    "artist": "Firelei Báez",
+    "year": "2020",
+    "visual_description": "A colorful, abstract sculpture of feet and toes sits atop an old map, blending modern art with historical geography."
+  },
+  "image_sha256": "d568ce01b4aae7c5393d08dc9df11af49a80bd2b99de85e600b9f1068ae093fd",
+  "retrieved": [
+    {
+      "id": "v2_exile3",
+      "title": "Exile, banishment and continued absence",
+      "text": "Exile can involve formal banishment or a prolonged absence from a homeland under compelling circumstances. Its legal consequences have differed across historical settings. An account of a prohibited or dangerous return supports a different reading from an account of voluntary travel. A map showing departure, by itself, leaves that distinction open.",
+      "source": "https://en.wikipedia.org/wiki/Exile",
+      "status": "source_checked",
+      "similarity": 0.144939
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.123899
+    },
+    {
+      "id": "v2_nostalgia",
+      "title": "Nostalgia for a place or time",
+      "text": "Nostalgia involves longing for an earlier condition remembered as better, or a place to which one feels attached. An artist can use old recordings to express such longing, to criticize the period they recall, or simply to document it. The distinction turns on how that past is valued in the work.",
+      "source": "https://dictionary.apa.org/nostalgia",
+      "status": "source_checked",
+      "similarity": 0.103988
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:33.709751Z",
+    "message": {
+      "role": "assistant",
+      "content": "A colorful, abstract sculpture of feet and toes sits atop an old map, blending modern art with historical geography."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1345119167,
+    "load_duration": 5475208,
+    "prompt_eval_count": 1095,
+    "prompt_eval_duration": 1087296000,
+    "eval_count": 23,
+    "eval_duration": 229272000
+  }
+}

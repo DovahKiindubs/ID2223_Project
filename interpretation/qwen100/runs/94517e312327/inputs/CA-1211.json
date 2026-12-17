@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Libreria Borges–World Bookstore: Unclear Past",
+    "artist": "Libreria Borges",
+    "year": "2002",
+    "visual_description": "A room with scattered papers, metal frames, stools, and tables. Two bookcases with books, a projection screen, and a window with a view of a city."
+  },
+  "image_sha256": "b550284a2d8c6e7d7f3e08d898f7f03a210b9aabf9410eae9df5f077cf653c7e",
+  "retrieved": [
+    {
+      "id": "individual_collective_memory",
+      "title": "Personal and collective memory: recollection, history and external records",
+      "text": "Episodic memory concerns events in a person's own past. Scholarship on collective memory challenges an exclusively individual account by examining social remembering; work on external memory also considers records and environments as parts of remembering practices. These approaches raise distinct questions about whose past is remembered and how it is maintained. An archive is not identical to a memory, and historical knowledge need not be a recollection of personal experience.",
+      "source": "https://plato.stanford.edu/entries/memory/",
+      "status": "source_checked",
+      "similarity": 0.103289
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.097483
+    },
+    {
+      "id": "v2_hospitality",
+      "title": "Hospitality, welcome and the host's power",
+      "text": "Derrida's account of hospitality examines a tension between an unrestricted welcome and the power to set conditions on entry. Asking for papers or deciding who may cross a threshold makes that power visible. In participatory art, an invitation, its eligibility rules and the ability to refuse can shape the encounter as much as what happens once a guest enters.",
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "status": "source_checked",
+      "similarity": 0.085373
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:55.836216Z",
+    "message": {
+      "role": "assistant",
+      "content": "A room with scattered papers, metal frames, stools, and tables. Two bookcases with books, a projection screen, and a window with a view of a city."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1539818000,
+    "load_duration": 2644875,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1194237000,
+    "eval_count": 35,
+    "eval_duration": 320981000
+  }
+}

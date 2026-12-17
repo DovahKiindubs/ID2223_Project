@@ -1,0 +1,2797 @@
+[
+  {
+    "id": "activist_art",
+    "cues": [],
+    "aliases": [
+      "Activist art"
+    ],
+    "topics": [
+      "Activism",
+      "Resistance",
+      "Community",
+      "Public Engagement",
+      "Public Space"
+    ],
+    "source_hash": "e4935df5ca046c0b7a5ab2c23997fc06e881333f0b86cef5322e2c2d5127c5d7",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "bb20a8f26a01e745947cd26e007e52d6352a1eca79ead42d3cbcb45d1beb54b9",
+        "locator_prefix": "Activist art is a term used to describe art that is grounded in the act of ‘doing’ and addresses pol"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "57966fa6caf9df5a1f53dd8132a443968300d80d4775b5eae26ba816d6f9af6f",
+        "locator_prefix": "The aim of activist artists is to create art that is a form of political or social currency, activel"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "ac537b002267bfe9f23b88422f231c839b5c4001405d49bb4e3c745637c07f29",
+        "locator_prefix": "Activist art is about empowering individuals and communities and is generally situated in the public"
+      }
+    ]
+  },
+  {
+    "id": "ai_ethics",
+    "cues": [],
+    "aliases": [
+      "AI ethics"
+    ],
+    "topics": [
+      "Artificial Intelligence",
+      "Algorithm",
+      "Data",
+      "Automation",
+      "Surveillance",
+      "Control",
+      "Market"
+    ],
+    "source_hash": "124da09074b1f96222411d853d125205ffb2463ee85f35bba7f19271be395aaf",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "c3b26ab7203d8834ee7fdc00d28a56581d03ed879663381b70947db1403857f8",
+        "locator_prefix": "After around 70 years of development, it is now clear that AI and robotics do have substantial impac"
+      },
+      {
+        "block_index": 71,
+        "paragraph_sha256": "eec458933d16e5c898a6b92085e5f23918c1b5fb5d5c1f1839ad396c3867ce26",
+        "locator_prefix": "Privacy has several well recognised aspects, e.g. “the right to be let alone”, control over informat"
+      },
+      {
+        "block_index": 82,
+        "paragraph_sha256": "a63a9e83c542c6bbd1dacd8a4885a50ebdfabe1634d95ff6e223bbfa6b1d04f1",
+        "locator_prefix": "With sufficient prior data, algorithms can be used to target individuals or small groups with just t"
+      }
+    ]
+  },
+  {
+    "id": "appropriation",
+    "cues": [
+      "print_fragments",
+      "logo_frame",
+      "horse_rider",
+      "screen_words",
+      "found_letters",
+      "advertising_text"
+    ],
+    "aliases": [
+      "Appropriation"
+    ],
+    "topics": [
+      "Originality",
+      "Authenticity",
+      "Image",
+      "Authorship",
+      "Meaning",
+      "Representation"
+    ],
+    "source_hash": "c535c43bd838826af41a606388f7fbcf70ae2300dcbf7b57f6f7f36d6c1a0289",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "e97792a9b7cb6c4f62adcc90d73fa984aaaaa3ac0203d807eb7c112b5d5d5037",
+        "locator_prefix": "Appropriation in art and art history refers to the practice of artists using pre-existing objects or"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "65cf407173dfbba8d74a6bc0ebb6f3940958703813732df0a9a7aaa1b934ce9d",
+        "locator_prefix": "However, the term seems to have come into use specifically in relation to certain American artists i"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "fa15b1cdafe77b6ef96b986544c56db1f4a18e1ff0f6ec341af27022959af39a",
+        "locator_prefix": "Appropriation art raises questions of originality, authenticity and authorship, and belongs to the l"
+      }
+    ]
+  },
+  {
+    "id": "arte_povera",
+    "cues": [
+      "floor_object",
+      "mineral_surface",
+      "plant_matter",
+      "rope"
+    ],
+    "aliases": [
+      "Arte povera"
+    ],
+    "topics": [
+      "Materiality",
+      "Medium",
+      "Value",
+      "Commodity",
+      "Art Market",
+      "Critique"
+    ],
+    "source_hash": "88760948fa27f7ead313ae16c21442d2bc37fecc282e479481bbe1ba53dc5d53",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "24c18382ba0cb3caf1f620dd41c7ee67a1d96e043a44fd2e4d7f96ed23987e9a",
+        "locator_prefix": "Arte povera was a radical Italian art movement from the late 1960s to 1970s whose artists explored a"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "d7e7b30928017a81f552da84ec27f32402f8df935ae5d3aeb30f37833f705c81",
+        "locator_prefix": "Arte povera means literally ‘poor art’ but the word poor here refers to the movement’s signature exp"
+      },
+      {
+        "block_index": 3,
+        "paragraph_sha256": "1660521c15601eed5b556a710ff56bc99b9c14382f3f417496051fd3e6481f3a",
+        "locator_prefix": "The term was introduced by the Italian art critic and curator, Germano Celant, in 1967. When referri"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "dae8d7b4d7826c28b1f5ce6a836bd2a1e0c6e06bf5caf2a52b6909679583b31d",
+        "locator_prefix": "The heyday of the movement was from 1967–1972, but its influence on later art has been enduring. It "
+      }
+    ]
+  },
+  {
+    "id": "colonial_domination",
+    "cues": [],
+    "aliases": [
+      "Colonialism and imperialism"
+    ],
+    "topics": [
+      "Colonialism",
+      "Oppression",
+      "Erasure",
+      "Territory",
+      "Sovereignty",
+      "Land",
+      "Resource Extraction"
+    ],
+    "source_hash": "3767e3f75699cae9acce833967989d02ec90d6cdc23634ea2c9bea35da40f2a9",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "f88be9d5c7ad3662f3c75f0330f2aafaba77e9c5d7b3f952c1d4c7594bc26bd5",
+        "locator_prefix": "Colonialism is a practice of domination, which involves the subjugation of one people to another. At"
+      },
+      {
+        "block_index": 38,
+        "paragraph_sha256": "d353049ffb571ad782a93d4f741bb89f657cd7a69bcda7d6559df713e4672fd1",
+        "locator_prefix": "Colonialism is not a modern phenomenon. World history is full of examples of one society gradually e"
+      },
+      {
+        "block_index": 39,
+        "paragraph_sha256": "6c0b49d4ebce9940b3ed715b6410d5d4a5ae14d1e9f69e696b6566cae900ec54",
+        "locator_prefix": "The difficulty of defining colonialism stems from the fact that the term is often used as a synonym "
+      }
+    ]
+  },
+  {
+    "id": "conceptual_art",
+    "cues": [
+      "diagram",
+      "written_marks",
+      "grid_layout",
+      "repeated_units",
+      "wall_pattern"
+    ],
+    "aliases": [
+      "Conceptual art"
+    ],
+    "topics": [
+      "Concept",
+      "Art Object",
+      "Medium",
+      "Meaning",
+      "Value",
+      "Art Market"
+    ],
+    "source_hash": "9054c47257df544e9780cad417086b85ba2d6d699219e300fff6928074878ccd",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "c212e771f4895309e69b1eb72a0b81ad4fc88e32356609f79daf7c78a16964d3",
+        "locator_prefix": "Conceptual art is art for which the idea (or concept) behind the work is more important than the fin"
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "7d92c66eff1ec35e207f5cd6becfdcb7b1ce1d1a84425ef6fa4193898072bbc8",
+        "locator_prefix": "Conceptual art can be – and can look like – almost anything. This is because, unlike a painter or sc"
+      },
+      {
+        "block_index": 12,
+        "paragraph_sha256": "864c4a1a2d2e833571d952a32cd8e3068cc9f3a322d7a8d1a57fd38ee912baa4",
+        "locator_prefix": "The movement that emerged in the mid 1960s and continued until the mid 1970s was international, happ"
+      },
+      {
+        "block_index": 13,
+        "paragraph_sha256": "94e45ada41e34291727408a4957e0df3c2b229f88a8179dd8248d466e91623e5",
+        "locator_prefix": "Artists associated with the movement attempted to bypass the increasingly commercialised art world b"
+      },
+      {
+        "block_index": 14,
+        "paragraph_sha256": "0dc289741bd7fcbe56829c5a45af888a6e7f47794ee0f520126761c422415c43",
+        "locator_prefix": "It was not just the structures of the art world that many conceptual artists questioned, there was o"
+      }
+    ]
+  },
+  {
+    "id": "digital_art",
+    "cues": [
+      "plotted_line",
+      "rendered_scene",
+      "game_interface",
+      "multiple_monitors",
+      "screen_words",
+      "light_array",
+      "inkjet_process"
+    ],
+    "aliases": [
+      "Digital art"
+    ],
+    "topics": [
+      "Digitality",
+      "Algorithm",
+      "Artificial Intelligence",
+      "Automation",
+      "Image",
+      "Interaction",
+      "Medium"
+    ],
+    "source_hash": "805f44e8ca56832bcfacc5e6d3d05a2c8b677612766ba1a1ab603879e6ee4c6d",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "cd045618072ae0e2bceb08b114a2f72be8e2ca49b47d88b748e3853094f20609",
+        "locator_prefix": "Digital art is a term used to describe art that is made or presented using digital technology"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "009eb188f1b08c9b4432270ca81256253282cd3c892c6f039235837593b36000",
+        "locator_prefix": "The first use of the term digital art was in the early 1980s when computer engineers devised a paint"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "066ed3c3af5dc4566be84666f07b4261f8854dacbfd6756da7d8e51c3333f760",
+        "locator_prefix": "Digital art can be computer generated, scanned or drawn using a tablet and a mouse. In the 1990s, th"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "c14f0c6beafb5bb8bcdf57792e2cb30dae3c6487e5cf9a83d23ab396a0d01834",
+        "locator_prefix": "In recent times some digital art has become interactive, allowing the audience a certain amount of c"
+      }
+    ]
+  },
+  {
+    "id": "disability_access",
+    "cues": [],
+    "aliases": [
+      "Disability"
+    ],
+    "topics": [
+      "Disability",
+      "Embodiment",
+      "Access",
+      "Community",
+      "Public Engagement",
+      "Representation"
+    ],
+    "source_hash": "764e9417b989089d97ecdc54a20ca14de5e10527679e18bba41b613825d28603",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 50,
+        "paragraph_sha256": "43801d79e728a99ba08e07fbdacfeca3de3882b56f17c16b650a3c92eb4936b9",
+        "locator_prefix": "The medical model explains disability disadvantage in terms of pathological states of the body and m"
+      },
+      {
+        "block_index": 51,
+        "paragraph_sha256": "e27e53bfd9542d843a7fd1ceb6de446dedd072a103429f6dc2caaff2a8258685",
+        "locator_prefix": "In contrast, the social model explains the characteristic features of disability in terms of a relat"
+      },
+      {
+        "block_index": 61,
+        "paragraph_sha256": "ec929eb3c85c6c2a83958aa69fce596a162a2bfad599b62f3d9041b3232164cb",
+        "locator_prefix": "Another objection is that the social as well as the medical model both rest on a false dichotomy bet"
+      }
+    ]
+  },
+  {
+    "id": "environmental_art",
+    "cues": [
+      "field_crop",
+      "plant_matter",
+      "raised_container",
+      "industrial_frame",
+      "water_surface",
+      "urban_land_use",
+      "timber_transport"
+    ],
+    "aliases": [
+      "Environmental art"
+    ],
+    "topics": [
+      "Environment",
+      "Land",
+      "Public Space",
+      "Medium"
+    ],
+    "source_hash": "3f38fae095e341dbdbfd47c2a9c2a4ba1830626afe3c5780db7d5c7ca2dbfcd5",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "50c6ecf150b0f651b2762f14267ddc7ab6768b6207107efd1b8bb369d53f935c",
+        "locator_prefix": "Environmental art is art that addresses social and political issues relating to the natural and urba"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "bdb3dfe4e8560e3eb3e4bd295398c15b8dc9e869c8f47c985739c19222cb3be8",
+        "locator_prefix": "Environmental art often takes the form of installation . The term came into use in the late 1960s an"
+      }
+    ]
+  },
+  {
+    "id": "environmental_ethics",
+    "cues": [],
+    "aliases": [
+      "Environmental ethics"
+    ],
+    "topics": [
+      "Nonhuman Agency",
+      "Environment",
+      "Sustainability",
+      "Climate Change",
+      "Land",
+      "Resource Extraction"
+    ],
+    "source_hash": "08e145b95e71eca21c16ee200964ab3736eb75bc574186924359fdaa7bb1e964",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "7d41c63ad89ddc017a0e2597863aa9c4ea37c952ac9b4598e4b3c7c12e936a9d",
+        "locator_prefix": "Environmental ethics is the discipline in philosophy that studies the moral relationship of human be"
+      },
+      {
+        "block_index": 45,
+        "paragraph_sha256": "16055e9c56adf3d09358b3d1b6d04897e3e4ba71eadce84e41f1c24e2d154377",
+        "locator_prefix": "In the literature on environmental ethics the distinction between instrumental value and intrinsic v"
+      },
+      {
+        "block_index": 115,
+        "paragraph_sha256": "5fbeb81065c1c5dad4009e5f74461f433448bbbce8deb3576f7f870a2ebcb056",
+        "locator_prefix": "Other interdisciplinary approaches link environmental ethics with biology, policy studies, public ad"
+      }
+    ]
+  },
+  {
+    "id": "feminist_aesthetics",
+    "cues": [],
+    "aliases": [
+      "Feminist aesthetics"
+    ],
+    "topics": [
+      "Gender",
+      "Race",
+      "Representation",
+      "Perception",
+      "Canon",
+      "Visibility",
+      "Aesthetic Experience"
+    ],
+    "source_hash": "62727067fa88df9829e2902b6b1f92e7ae4181fa9cd3228c761bedad1e1b5c5d",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "aa4af5dfa9b4139a3b6b277f792d1066dd238e7a8f77fdd85a9eef1b6605eeca",
+        "locator_prefix": "“Feminist aesthetics” does not label a variety of aesthetics in the way that, for example, the terms"
+      },
+      {
+        "block_index": 53,
+        "paragraph_sha256": "a9462720e8103564a2937ed9e12730a9096592d506d247d395c6a9cafc0dde6c",
+        "locator_prefix": "In addition to principles of selection, another bias infuses gender into the idea of fine art: the v"
+      },
+      {
+        "block_index": 72,
+        "paragraph_sha256": "57d61ea4476d12fc162dadb8f9bc675095857884f2ff72602678ca26c60e573b",
+        "locator_prefix": "Criticisms of theories that mandate disinterested or distanced aesthetic enjoyment have given rise t"
+      }
+    ]
+  },
+  {
+    "id": "feminist_art",
+    "cues": [
+      "split_image",
+      "overlaid_words",
+      "body_crop",
+      "garment"
+    ],
+    "aliases": [
+      "Feminist art"
+    ],
+    "topics": [
+      "Gender",
+      "Representation",
+      "Sexuality",
+      "Canon",
+      "Authorship"
+    ],
+    "source_hash": "366a5e52e10a1de996801a1b319856623389dcf54074ee3a83fbe8789c696ea4",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 2,
+        "paragraph_sha256": "1664eb6de6dc7016fceddaeb86ad65fcdd93320792a2bc7f5705682a908a9646",
+        "locator_prefix": "In 1971 the art historian Linda Nochlin published a groundbreaking essay Why Have There Been No Grea"
+      },
+      {
+        "block_index": 3,
+        "paragraph_sha256": "4ffa090ad1985866b5e7fe4a7c6a98666f948f8fe8a199a6b93af6b633240b9e",
+        "locator_prefix": "By the 1980s art historians such as Griselda Pollock and Rozsika Parker were going further, to exami"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "95fab4f395f74cc370c2bba256aa9598968e837643d6c2420b760f0a881b4158",
+        "locator_prefix": "In what is sometimes known as First Wave feminist art, women artists revelled in feminine experience"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "767f58906c1e04ea08bab8c4d0aa6d4f3d1f1a2c8319f4fd9bd862bff38bfa08",
+        "locator_prefix": "Later feminist artists rejected this approach and attempted to reveal the origins of our ideas of fe"
+      }
+    ]
+  },
+  {
+    "id": "identity_politics",
+    "cues": [
+      "numbered_portraits",
+      "costume_change",
+      "masked_face",
+      "body_row"
+    ],
+    "aliases": [
+      "Identity politics"
+    ],
+    "topics": [
+      "Gender",
+      "Race",
+      "Queerness",
+      "Representation",
+      "Otherness",
+      "Belonging",
+      "Oppression"
+    ],
+    "source_hash": "83dd5dbe483440de4ddf294cb18dabb7757da5c9d33d99037a3682f1088b017c",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "3478d1ebf74c414ecef9ccdf7c7435737a109c0a5605497b8c28a7ec06307ac1",
+        "locator_prefix": "Identity politics is the term used to describe an anti-authoritarian political and cultural movement"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "d20fb24cab8387d2a8b503748024af11a9d85eb6c69a823519c07f933b8c468b",
+        "locator_prefix": "Identity politics emerged out of the 1960s Black Civil Rights Movement, second wave feminism and gay"
+      }
+    ]
+  },
+  {
+    "id": "individual_collective_memory",
+    "cues": [
+      "archival_photo",
+      "family_portrait",
+      "document_photo",
+      "boxes"
+    ],
+    "aliases": [
+      "Personal and collective memory"
+    ],
+    "topics": [
+      "Personal Memory",
+      "Collective Memory",
+      "History",
+      "Archive",
+      "Temporality",
+      "Cultural Transmission",
+      "Selfhood"
+    ],
+    "source_hash": "6c61e116d9ca40cd54a56ec181cb34442f35c31d198230d87c83bfec26698733",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 90,
+        "paragraph_sha256": "1ebc89d278d3b90b79ef6004d40b08ec0c5e94d64d5d193fe09275e65b6fb928",
+        "locator_prefix": "The particular kind of memory on which most recent work has focused has gone by a number of names, b"
+      },
+      {
+        "block_index": 91,
+        "paragraph_sha256": "c491ab6acd8f10ade3fc83c1f89cfcc7ee8273e61054114465773d18f103d6cc",
+        "locator_prefix": "Due, perhaps, to their focus on episodic memory, philosophers have generally approached memory as a "
+      }
+    ]
+  },
+  {
+    "id": "installation",
+    "cues": [
+      "mirror_space",
+      "multiple_monitors",
+      "speaker_array",
+      "exhibition_room",
+      "projection",
+      "bench",
+      "industrial_hall",
+      "scaffolding",
+      "mesh_grid"
+    ],
+    "aliases": [
+      "Installation art"
+    ],
+    "topics": [
+      "Immersion",
+      "Perception",
+      "Presence",
+      "Aesthetic Experience",
+      "Medium",
+      "Audience"
+    ],
+    "source_hash": "b3c0f29f0e113e942349ac6ceaef7d09170f45103e7773a5aa459fc3d82c956f",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "11df3f8328efd55d299c90c19b5a28a981e4a593bb09acdb288a4131b6a75a84",
+        "locator_prefix": "The term installation art is used to describe large-scale, mixed-media constructions, often designed"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "654238fc6f0f6ba209e7659db6cf5965afb6ba4c6eff09620ba00036bc195586",
+        "locator_prefix": "Installation artworks (also sometimes described as ‘ environments ’) often occupy an entire room or "
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "ff4e0c1689a1565d8dd2f87383b00daa8f45e4c8ccee27425005f02cbec3051b",
+        "locator_prefix": "The main actor in the total installation, the main centre toward which everything is addressed, for "
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "b35d78a0246c53760a51db699a3d712a9a2edff68ef6e0bd66596c6763328904",
+        "locator_prefix": "From the 1960s the creation of installations has become a major strand in modern art. This was incre"
+      }
+    ]
+  },
+  {
+    "id": "institutional_critique",
+    "cues": [
+      "display_case",
+      "display_shelf",
+      "stage_podium",
+      "exhibition_room"
+    ],
+    "aliases": [
+      "Institutional critique"
+    ],
+    "topics": [
+      "Critique",
+      "Curating",
+      "Patronage",
+      "Legitimation",
+      "Authority",
+      "Art Market"
+    ],
+    "source_hash": "adde70e1cf0a7df33b2eaae02f7eba8d59a9cd55048edd6744db04151b09e3ab",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "b42da60d15445462b8baf42af76da07e3260100b621412fe68ee285612193547",
+        "locator_prefix": "Institutional critique is the act of critiquing an institution as artistic practice, the institution"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "e5c0758a978b076d83119a902735e16c06c9c9dc84d87b2ac2f1ab8fbb5435a0",
+        "locator_prefix": "Institutional criticism began in the late 1960s when artists began to create art in response to the "
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "5ab57a87c301dcda9d42f725d4795861cbef191d8ff4f445e10c9fc5eb6a0f5e",
+        "locator_prefix": "During the 1990s it became a fashion for critical discussions to be held by curators and directors w"
+      }
+    ]
+  },
+  {
+    "id": "internet_art",
+    "cues": [
+      "game_interface",
+      "broken_words",
+      "keyboard",
+      "screen_words"
+    ],
+    "aliases": [
+      "Internet and software art"
+    ],
+    "topics": [
+      "Network",
+      "Interface",
+      "Algorithm",
+      "Virtuality",
+      "Digitality",
+      "Interaction",
+      "Medium",
+      "Access"
+    ],
+    "source_hash": "998fc0abf74c1f00957f67537fda4f2e9ad0bbab13b9d419ab50e98f24e4f5db",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "230b8d16f44d1a206d14990506a8adf64dfd995e706ded96a90291df39c78cdd",
+        "locator_prefix": "Internet art is art that is made on and for the internet, also known as net art. It encompasses vari"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "891fe6f744923da841848c84b070fa57cfdcfb1928d53740bcbf3f3299e93ab1",
+        "locator_prefix": "The term is used to describe a process of making art using a computer in some form or other, whether"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "619993ca8a6cdef544052bd510ff036ab449eb6c356d13534851ec872ecffbe5",
+        "locator_prefix": "A sub-genre of internet art, browser art is a renegade artwork made as part of a URL that uses the c"
+      },
+      {
+        "block_index": 9,
+        "paragraph_sha256": "340da4a972d94623a8e0f4bce57ca7863cd68bb754176eb3cbdd7fbc4bf66897",
+        "locator_prefix": "In the 1960s, software programs were the digital tool with which artists could create art on compute"
+      },
+      {
+        "block_index": 10,
+        "paragraph_sha256": "df49a9c5fd6405737dc4f8c11824ef7f210d9c0cc9194f966fff7b720f0cb9d4",
+        "locator_prefix": "Often software art parodies or re-configures existing computer programs. Web Stalker , created by th"
+      },
+      {
+        "block_index": 12,
+        "paragraph_sha256": "749f853bd6f87685fa562cceeab6c1c9451b46fc2ebb9a8d4399044b9508ebb5",
+        "locator_prefix": "The term telematic art was coined by British artist and theorist Roy Ascott in the early 1990s to de"
+      },
+      {
+        "block_index": 13,
+        "paragraph_sha256": "00337fe7f20c298ab97f1ebe3260d2c6b1bf27b5820f554400d76778cbc41dd8",
+        "locator_prefix": "Much of the writing surrounding telematic art focuses on the human aspect of the medium, the desire "
+      }
+    ]
+  },
+  {
+    "id": "labor_capital",
+    "cues": [
+      "industrial_frame",
+      "field_crop",
+      "industrial_hall"
+    ],
+    "aliases": [
+      "Marxian analysis"
+    ],
+    "topics": [
+      "Labor",
+      "Commodity",
+      "Production",
+      "Value",
+      "Class",
+      "Ideology",
+      "Oppression"
+    ],
+    "source_hash": "b971162e65ec208409d52baf6763f0b59d32b3b8bfa6836e2288d6a7c04cd631",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 27,
+        "paragraph_sha256": "192159183cc5aadb2cc9f93d48694ebe5dc094b8547d59c7a378e2f0ebfd536a",
+        "locator_prefix": "Marx’s early writings are dominated by an understanding of alienation, a distinct social ill the dia"
+      },
+      {
+        "block_index": 122,
+        "paragraph_sha256": "06b1317e932f267967bf76aa9571571a6bde3ba6e0c67237e83d99b7840ffb96",
+        "locator_prefix": "Capitalism can be distinguished from other forms of commodity exchange, Marx argues, in that it invo"
+      }
+    ]
+  },
+  {
+    "id": "land_art",
+    "cues": [
+      "body_outline",
+      "field_crop",
+      "water_surface",
+      "outdoor_ground",
+      "urban_land_use"
+    ],
+    "aliases": [
+      "Land art"
+    ],
+    "topics": [
+      "Land",
+      "Environment",
+      "Materiality",
+      "Medium",
+      "Image",
+      "Archive"
+    ],
+    "source_hash": "1d45f9f2f36116ad1eb9dc4bf03eac50f19fe7b020da8a64659268531084f311",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "19e21104385ac43570164017d3f9763868233ebaa1c14678eb4d984031f26b29",
+        "locator_prefix": "Land art or earth art is art that is made directly in the landscape, sculpting the land itself into "
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "e0756655f4a58c954c7ae338354de76d2f839c6caf53af6d41e75b847e82164f",
+        "locator_prefix": "Land art was part of the wider conceptual art movement in the 1960s and 1970s. The most famous land "
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "fbed3aa7032698a4b92570f0e3541e9efbccfda2fa1cb40f503e7eaec03c9204",
+        "locator_prefix": "Land art, which is also known as earth art, was usually documented in artworks using photographs and"
+      }
+    ]
+  },
+  {
+    "id": "migration_borders",
+    "cues": [
+      "route_lines"
+    ],
+    "aliases": [
+      "Immigration"
+    ],
+    "topics": [
+      "Border",
+      "Mobility",
+      "Citizenship",
+      "Refugee",
+      "Refuge",
+      "Sovereignty",
+      "Belonging"
+    ],
+    "source_hash": "e5851bb6d31e80a57f0c9a59977ad63bc022b4383272408828c58960603431c5",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "7ad752d8e54f1923bd1d369e8fa30280eb78e8da46bc5fdcf8400ae94568669d",
+        "locator_prefix": "Immigration occurs when someone moves to another country in order to stay indefinitely. Thus, becaus"
+      },
+      {
+        "block_index": 75,
+        "paragraph_sha256": "f18c0fa2a927ccc9ecf79fb4935ce6f5dcf4bc62633c21762741f8645ea52444",
+        "locator_prefix": "There are a number of ways in which one might contest this line of argument (Fine 2010; Wellman and "
+      },
+      {
+        "block_index": 104,
+        "paragraph_sha256": "bb91d3ff7196accd9c9c68d7dfa81b85fa5894ed1eff6ceee427fae7acbc48b3",
+        "locator_prefix": "As the preceding discussion shows, there are a variety of promising arguments in favor of a state’s "
+      }
+    ]
+  },
+  {
+    "id": "performance",
+    "cues": [
+      "body_action",
+      "stage_podium",
+      "costume_change",
+      "subtitles",
+      "frame_sequence"
+    ],
+    "aliases": [
+      "Performance art"
+    ],
+    "topics": [
+      "Performance",
+      "Embodiment",
+      "Presence",
+      "Temporality",
+      "Interaction",
+      "Medium"
+    ],
+    "source_hash": "74610bd0c94ae8d2d299c730a3c02ca1dd5bb101a5856d2e784b2b2cc06e7d06",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "02ea48fb24591b7299c73749458625d8be8c189c69659fe97db9bd2f6afde5b4",
+        "locator_prefix": "Artworks that are created through actions performed by the artist or other participants, which may b"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "9474f7e9e00ee85e52fdaed178e2f72b5f6d7b48d484cd86c276fdb799ed2294",
+        "locator_prefix": "While the terms ‘performance’ and ‘performance art’ only became widely used in the 1970s, the histor"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "389d8edb327bf534c50e804ff909b25c6f36cd3dc3bf6e74a451e4552461e9f1",
+        "locator_prefix": "Throughout the twentieth century performance was often seen as a non-traditional way of making art. "
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "906ef403697dcfa44b4693dcd290b49c9d689ff78d271a8e64ddac73369a966a",
+        "locator_prefix": "In the post-war period performance became aligned with conceptual art, because of its often immateri"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "b8a2f20e861b89f0943e38ad7878b4474b778fecb6f28391b7615e573946758c",
+        "locator_prefix": "Now an accepted part of the visual art world, the term has since been used to also describe film, vi"
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "00625a1f67d8aac665c67c916be33af4d61c4c4beab9a850c384869a606f6527",
+        "locator_prefix": "More recently, performance has been understood as a way of engaging directly with social reality, th"
+      }
+    ]
+  },
+  {
+    "id": "postcolonial_art",
+    "cues": [],
+    "aliases": [
+      "Postcolonial art"
+    ],
+    "topics": [
+      "Colonialism",
+      "Oppression",
+      "Race",
+      "Otherness",
+      "Homeland",
+      "Sovereignty",
+      "Ideology"
+    ],
+    "source_hash": "1aa9dcc7830a83c23aa2d40f6c197604f6d34ae7bcf16a634ebf8fb8bfd3e90e",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "35eab5133f8e0a16e2fd299484daff5004f38104bd71d67856bc56b78e49dadf",
+        "locator_prefix": "Postcolonial art refers to art produced in response to the aftermath of colonial rule, frequently ad"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "2aa4fd1a48441aee4c14f3a17f8c4a710a9b740865c5259285354047c6096d6c",
+        "locator_prefix": "Postcolonial theory, which underpins postcolonial art, does not simply relate to the time after whic"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "801903478de6004b1d4c57cdd5f91317f30feef3adadd964fb30cb1e83f6a84c",
+        "locator_prefix": "Martinique-born intellectual Frantz Fanon was one of the leading anti-colonial thinkers of the twent"
+      }
+    ]
+  },
+  {
+    "id": "privacy_surveillance",
+    "cues": [
+      "wearable_device",
+      "game_interface",
+      "numbered_portraits",
+      "administrative_record"
+    ],
+    "aliases": [
+      "Privacy and surveillance"
+    ],
+    "topics": [
+      "Surveillance",
+      "Visibility",
+      "Control",
+      "Public Space",
+      "Data",
+      "Governance",
+      "Selfhood"
+    ],
+    "source_hash": "45dbc1bbd432796822c391876ff728282f6d2646cd4fc3e22830f7d95680dda3",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "70efc5e7da24bd46d76bb9861b43d965efe2eab45c96dcceeb31b613d1240849",
+        "locator_prefix": "Early debates on privacy began at the end of the nineteenth century, when the potential intrusion of"
+      },
+      {
+        "block_index": 230,
+        "paragraph_sha256": "c486a6d15d97db2cddb25e26401b9e776fad98af6d15bf1cedcbf92990282c13",
+        "locator_prefix": "Mokrosinska emphasizes privacy as a democratic value, thus strengthening that value when it comes in"
+      },
+      {
+        "block_index": 231,
+        "paragraph_sha256": "e638ddbd8f262e4120d9a41b5f31e8518dea874cf8c460b840f93eb2ed729a2a",
+        "locator_prefix": "strategic surveillance of the public sphere can undermine the capacity of citizens to freely deliber"
+      }
+    ]
+  },
+  {
+    "id": "relational_aesthetics",
+    "cues": [
+      "viewer_present",
+      "audience",
+      "bench"
+    ],
+    "aliases": [
+      "Relational aesthetics"
+    ],
+    "topics": [
+      "Interaction",
+      "Collaboration",
+      "Collectivity",
+      "Public Engagement",
+      "Audience"
+    ],
+    "source_hash": "29a615ba079b88d895dd350b0ff5b16f92fab847fb635ff54b933a93cca81fea",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "4d8e77db8b1ec7e88b8ec22f72ebe85925ade1eb83dfb2c7e0345c3b1743baf6",
+        "locator_prefix": "Term created by curator Nicolas Bourriaud in the 1990s to describe the tendency to make art based on"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "274a1cebd2fbf501ee75bd3ad5b0ad6d3a43c8badedef7296fce29c70e255552",
+        "locator_prefix": "The French curator Nicolas Bourriaud published a book called Relational Aesthetics in 1998 in which "
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "3bd861f5a74449734ca6274fe7e256b19ebe83cd9308791f3f34b27a9d11a3c4",
+        "locator_prefix": "A set of artistic practices which take as their theoretical and practical point of departure the who"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "cc31a3fa923e813a058177504d515f02b7cf93352ee2611144924ee3d4053512",
+        "locator_prefix": "He saw artists as facilitators rather than makers and regarded art as information exchanged between "
+      }
+    ]
+  },
+  {
+    "id": "social_practice",
+    "cues": [
+      "audience",
+      "crowd",
+      "stage_podium",
+      "streetside_structure",
+      "furnished_room"
+    ],
+    "aliases": [
+      "Socially engaged practice"
+    ],
+    "topics": [
+      "Community",
+      "Collaboration",
+      "Social Practice",
+      "Care",
+      "Pedagogy",
+      "Public Engagement",
+      "Activism"
+    ],
+    "source_hash": "e1b3fc0df401605bafef1da5ffae88ea75f79fc2c8b0e452845dc3e4cf5192ab",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "719c6f635b6db821279737f8123c56e690d7eb58ff2a7a56982b5f79caa49672",
+        "locator_prefix": "Socially engaged practice describes art that is collaborative, often participatory and involves peop"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "cccd13c5db64096bee88ee55b981bae23ec040c9ba7d050ead40788b420224df",
+        "locator_prefix": "Socially engaged practice, also referred to as social practice or socially engaged art, can include "
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "17f478236205ad643b686f39309cad3bdb2095508838c327281d0dc7affc6ea3",
+        "locator_prefix": "The participatory element of socially engaged practice, is key, with the artworks created often hold"
+      },
+      {
+        "block_index": 9,
+        "paragraph_sha256": "4e9de90878bedc75b1fcec52765a0e3ae1717b45c841a5d3bdb312b23529c4bb",
+        "locator_prefix": "Socially engaged practice can be associated with activism because it often deals with political issu"
+      },
+      {
+        "block_index": 11,
+        "paragraph_sha256": "c55c7b3a4743e3f19645fbccc2d1ed8c771aef7351089d38d6863b2101841d52",
+        "locator_prefix": "The artists’ aim could be to help this community work towards a common goal, raise awareness and enc"
+      }
+    ]
+  },
+  {
+    "id": "testimony_witnessing",
+    "cues": [
+      "text_panel",
+      "document_photo",
+      "archival_photo",
+      "inscription"
+    ],
+    "aliases": [
+      "Testimony and witnessing"
+    ],
+    "topics": [
+      "Witnessing",
+      "History",
+      "Visibility",
+      "Erasure",
+      "Oppression"
+    ],
+    "source_hash": "f0df3d6d8137e5fb214a34ece62fe6056f1e4c001711319f3dba7e5636851fa4",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "0887f578ad029d94a5c82b5fd735c5f98549d6231325efc933d4fa7ba272dc78",
+        "locator_prefix": "So much of what we know about the world, e.g., history, science, politics, one another, etc., comes "
+      },
+      {
+        "block_index": 36,
+        "paragraph_sha256": "6e8d96ca8aa1de8158bd78844628d24513250007b37584965d39e023ed1a3a75",
+        "locator_prefix": "Before moving on, it is important to note that these are certainly not the only important questions "
+      }
+    ]
+  },
+  {
+    "id": "v2_affect3",
+    "cues": [],
+    "aliases": [
+      "Affect, fear and perceived danger"
+    ],
+    "topics": [
+      "Affect",
+      "Fear"
+    ],
+    "source_hash": "1496ec30482a5caad80ca87b578bf48886080a79fe185c399e6f487406128ee1",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "dcd335363de0447c5d9d46d0dfb30b4e41260d1f697860675c430f543c41dc90",
+        "locator_prefix": "No aspect of our mental life is more important to the quality and meaning of our existence than the "
+      },
+      {
+        "block_index": 102,
+        "paragraph_sha256": "ab72be43f8490159b0ac53a0a24b7cf8a79927c7735455e9abc84594df9e7a74",
+        "locator_prefix": "First, it is argued that judgmentalism does not explain how emotions can motivate, because one can h"
+      },
+      {
+        "block_index": 133,
+        "paragraph_sha256": "8d43cca2b0260f9183e3fab1c7672278195f4c7e41fa0ad568c2c2a212a67664",
+        "locator_prefix": "Prinz adds that emotions are not just perceptions of bodily changes, from which it follows that two "
+      },
+      {
+        "block_index": 224,
+        "paragraph_sha256": "41cfca779de61df7f1ae0d8d1005a1ea1b970ba55535af56ca6632f63bc215e4",
+        "locator_prefix": "Suppose now that fear is elicited by something that is not dangerous. Fear could still manifest rati"
+      }
+    ]
+  },
+  {
+    "id": "v2_capital",
+    "cues": [
+      "display_case"
+    ],
+    "aliases": [
+      "Cultural capital and recognition in institutions"
+    ],
+    "topics": [
+      "Cultural Capital"
+    ],
+    "source_hash": "d714371fd623466400135c30f2b8ce6d8b5a82ee3b7cb5d8580a8caa7edd36aa",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 22,
+        "paragraph_sha256": "3acbc34f6fc8958a7074acf26b1e8edc53f94c9818d1346bf3192d2de9d07a59",
+        "locator_prefix": "Such a situation leads to social class reproduction, extensively studied by French sociologist Pierr"
+      },
+      {
+        "block_index": 23,
+        "paragraph_sha256": "8f074aad2ac77a620af25b8044dadd250cc986e9b2139a6f7faacb5e217dbdba",
+        "locator_prefix": "The cycle of rewarding those who possess cultural capital is found in formal educational curricula a"
+      }
+    ]
+  },
+  {
+    "id": "v2_censor",
+    "cues": [],
+    "aliases": [
+      "Censorship, removal and public access"
+    ],
+    "topics": [
+      "Censorship"
+    ],
+    "source_hash": "498b8060d379f42f33c15afb3ae074d966a11d480fd8e3d4bba2cd4b9afafc28",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 4,
+        "paragraph_sha256": "c0a0127e09bb37e6dd1365a10cb038602826a52da449587182f6baee21c938ba",
+        "locator_prefix": "The right to speak and the right to publish under the First Amendment has been interpreted widely to"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "12a75d354231eab55de7087565ca45cb393c71a9cd2890b99b11c0ec79edabb4",
+        "locator_prefix": "Public schools and public libraries, as public institutions, have been the setting for legal battles"
+      },
+      {
+        "block_index": 17,
+        "paragraph_sha256": "d37869951455c17999f2ea1f24df3d5273c8bfca85a26a4ac4e370cc13da9772",
+        "locator_prefix": "Censorship is the suppression of ideas and information that some individuals, groups, or government "
+      }
+    ]
+  },
+  {
+    "id": "v2_chile",
+    "cues": [],
+    "aliases": [
+      "Chile"
+    ],
+    "topics": [
+      "Collective Memory",
+      "Archive",
+      "State Violence"
+    ],
+    "source_hash": "31872adf8d37b3e649ecd3d39c91494fa6c8ffd5703a395537d92f99afa08369",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 2,
+        "paragraph_sha256": "ef940058186c66513154b11be2e8c81510cf971c4134373858a5e0b49c9d8ba6",
+        "locator_prefix": "El Museo de la Memoria y los Derechos Humanos es un espacio destinado a dar visibilidad a las violac"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "7f4b349cd2d601632307de130387e28491200d28b1231e430357dab727dec274",
+        "locator_prefix": "El patrimonio de sus archivos contempla testimonios orales y escritos, documentos jurídicos, cartas,"
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "a732844b65548ac5d8d6ad02f500960c47e7050892df61c6ec9ff6de0948ab62",
+        "locator_prefix": "Nuestras colecciones representan la multiplicidad de relatos que componen la memoria histórica, en s"
+      }
+    ]
+  },
+  {
+    "id": "v2_condition",
+    "cues": [],
+    "aliases": [
+      "The human condition in existential thought"
+    ],
+    "topics": [
+      "Human Condition"
+    ],
+    "source_hash": "8e5c7ae154f3f254b91cc9371874e5b330cf4177a9193dc1459bb7be56b646e6",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 30,
+        "paragraph_sha256": "58cf94f7f1317121302fdc7b29dfec4812877ce5613a27f8859c048ecf47f78e",
+        "locator_prefix": "Engagement vs. Detachment : Against a philosophical tradition that privileges the standpoint of theo"
+      },
+      {
+        "block_index": 31,
+        "paragraph_sha256": "fce20997297dda22246f72d8c1630d5a881ad463f60d2a91c4be84992deacbd9",
+        "locator_prefix": "Existence Precedes Essence : Existentialists forward a novel conception of the self not as a substan"
+      },
+      {
+        "block_index": 32,
+        "paragraph_sha256": "53138c4487012349b22985d0f470a08e8e0c2388c5e3f568451df02af83d5e00",
+        "locator_prefix": "Freedom : Existentialists agree that what distinguishes our existence from that of other beings is t"
+      }
+    ]
+  },
+  {
+    "id": "v2_conscious",
+    "cues": [],
+    "aliases": [
+      "Consciousness and the experiencing subject"
+    ],
+    "topics": [
+      "Consciousness"
+    ],
+    "source_hash": "9e814583974e4f217fa4957dbea263e49385abb554a9ce1abffcfbb86038476a",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "0e2a3375d8274468dbbba2171edf8969386d76cdd638653061fa2de7773a7dcf",
+        "locator_prefix": "Perhaps no aspect of mind is more familiar or more puzzling than consciousness and our conscious exp"
+      },
+      {
+        "block_index": 84,
+        "paragraph_sha256": "0b67c30d4b16964b5a76ba82c9b6e4cdde9bef720410c8ec2c5fcbe701248455",
+        "locator_prefix": "The purely associationist approach was critiqued in the late eighteenth century by Immanuel Kant (17"
+      }
+    ]
+  },
+  {
+    "id": "v2_consume",
+    "cues": [
+      "advertising_text",
+      "logo_frame",
+      "handprint",
+      "found_letters"
+    ],
+    "aliases": [
+      "Pop art and the imagery of consumption"
+    ],
+    "topics": [
+      "Consumption"
+    ],
+    "source_hash": "de3b3e87f7d8f551c27ffb7001a6893abfe9170d9fe60599de303f8791ae9ee5",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "d965db7eb8d62fbe02dffdf388f8bbe31dd34e964380dd7784ef9934fa2e2e40",
+        "locator_prefix": "Pop art is an art movement that emerged in the 1950s and flourished in the 1960s in America and Brit"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "25c15eaf0446a1fe42309c56a62a5423f51a392c88f182070ddf4749e4e819d1",
+        "locator_prefix": "Emerging in the mid 1950s in Britain and late 1950s in America, pop art reached its peak in the 1960"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "fd04aaa9afa1da501d813b76b6183e16899beda1c3a5d3e5b03397a8c33f7c54",
+        "locator_prefix": "Pop Art is: Popular (designed for a mass audience), Transient (short-term solution), Expendable (eas"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "e723279e42fe08db27c8f11e8aefe415ddd33594c9ac5bffd4d97eb2da3f00a8",
+        "locator_prefix": "Modernist critics were horrified by the pop artists’ use of such ‘low’ subject matter and by their a"
+      },
+      {
+        "block_index": 10,
+        "paragraph_sha256": "c414938212b3873967772c8e6571ff6047eec2b00022336deda0e0aac936c745",
+        "locator_prefix": "Early pop art in Britain was fuelled by American popular culture viewed from a distance, while the A"
+      },
+      {
+        "block_index": 12,
+        "paragraph_sha256": "bc8d97013fd5a0798dee939f46ed5c64b914b96478a88c944b65fa1348b35477",
+        "locator_prefix": "In Britain, the movement was more academic in its approach. While employing irony and parody, it foc"
+      }
+    ]
+  },
+  {
+    "id": "v2_cyber2",
+    "cues": [
+      "camera_monitor",
+      "touch_surface",
+      "microphone",
+      "wearable_device",
+      "keyboard",
+      "live_video_loop"
+    ],
+    "aliases": [
+      "Cybernetics, feedback and control"
+    ],
+    "topics": [
+      "Cybernetics"
+    ],
+    "source_hash": "0930640ed5b25d7fba8691be1d33187390300d2d29d25de3e09e15e4f69b39b3",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 68,
+        "paragraph_sha256": "aa3ebc2bbbffb8c76df432006ddee15738de04c2995bbfdc8d6fc0158a00865f",
+        "locator_prefix": "“So a great variety of systems in technology and in living nature follow the feedback scheme, and it"
+      },
+      {
+        "block_index": 83,
+        "paragraph_sha256": "f0fd8fc4992970da472e6be230e4d582fc8d7ddeaf17f15fff6345b3b2b248de",
+        "locator_prefix": "“The science of cybernetics is not about thermostats or machines; that characterization is a caricat"
+      },
+      {
+        "block_index": 95,
+        "paragraph_sha256": "48ee935d16bd04eb65a0739c9e271cd54b8ca45f2c05ec0b4ebabeadfe6be085",
+        "locator_prefix": "“[C]ybernetics studies organization, communication and control in complex systems by focusing on cir"
+      }
+    ]
+  },
+  {
+    "id": "v2_debt3",
+    "cues": [],
+    "aliases": [
+      "Debt as an obligation between borrower and lender"
+    ],
+    "topics": [
+      "Debt"
+    ],
+    "source_hash": "ca2c7b2151e92819a1bb460d673988c8af7ff031008dc6f73e1f58bb2113decc",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 4,
+        "paragraph_sha256": "421d2a1afefe8f5a184e427f441d7b6b0ba741124baed79ae9f3e494da06ed36",
+        "locator_prefix": "A bond is a debt security, like an IOU. Borrowers issue bonds to raise money from investors willing "
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "0042c30de427e8500d66f903b8f8c72497e3b9d6a9140944febab971970f08cb",
+        "locator_prefix": "When you buy a bond, you are lending to the issuer, which may be a government, municipality, or corp"
+      }
+    ]
+  },
+  {
+    "id": "v2_diaspora",
+    "cues": [
+      "map_surface",
+      "route_lines"
+    ],
+    "aliases": [
+      "Diaspora and cultural belonging"
+    ],
+    "topics": [
+      "Diaspora"
+    ],
+    "source_hash": "57d7485042d9ef9b60587499a900ebd7addee6aee7183f170808a0215e27317f",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "8f4ad89d9a61fe42fa7a79441d38a801e0ec6ab56ece42ee360faeca9651b5f8",
+        "locator_prefix": "Diaspora is a term used to describe movements in population from one country to another and is often"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "fc8aa040d2e5947e786b87704fd7d6a83cccdce61f58f6ee55e7d81ebf0bd419",
+        "locator_prefix": "In relation to art, the term diaspora is used to discuss artists who have migrated from one part of "
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "685d97783041184fe6e2b20113bae996559b61d146e1fb981fb25b2d0c208a93",
+        "locator_prefix": "Jamaican-born cultural theorist and sociologist Stuart Hall, Widely known as ‘godfather of multicult"
+      }
+    ]
+  },
+  {
+    "id": "v2_disp2",
+    "cues": [
+      "route_lines",
+      "map_surface"
+    ],
+    "aliases": [
+      "Displacement within national borders"
+    ],
+    "topics": [
+      "Displacement"
+    ],
+    "source_hash": "be67debad68d16f38a1f0113afa081eda0a7903ead82668a22e19f6b49a016ce",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 4,
+        "paragraph_sha256": "a4d4bb4ec8da1d0ff20c2afef9005560ffe7f552e9e4e3164b28bc194d2dc5da",
+        "locator_prefix": "Internally displaced people, referred to as IDPs, have been forced to flee their homes by conflict, "
+      },
+      {
+        "block_index": 17,
+        "paragraph_sha256": "c7f0138af2325d4c926f268906dcc44f4a9b5cc116929a17cae89f838d16b8eb",
+        "locator_prefix": "An IDP has been forced to flee their home to escape conflict, persecution or disasters, however, the"
+      }
+    ]
+  },
+  {
+    "id": "v2_exile3",
+    "cues": [],
+    "aliases": [
+      "Exile, banishment and continued absence"
+    ],
+    "topics": [
+      "Exile"
+    ],
+    "source_hash": "7a0a287c66cb6ab4b938e2f46fb73c300dc90fe338caa29d315fc128c66d5794",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 0,
+        "paragraph_sha256": "e1ae06b90f25348d54b0bce246422ad41e1169c8ab0f0c59fa7d6d9120a0bead",
+        "locator_prefix": "Exile or banishment is primarily penal expulsion from one's native country , and secondarily expatri"
+      },
+      {
+        "block_index": 1,
+        "paragraph_sha256": "7e8d1acab719707f08cbc4d8ba01b4c12a980e1ccda9fb31240ea5b6d7d7d874",
+        "locator_prefix": "In Roman law , exsilium denoted both voluntary exile and banishment as a capital punishment alternat"
+      }
+    ]
+  },
+  {
+    "id": "v2_ext4",
+    "cues": [],
+    "aliases": [
+      "Extinction, species loss and geological scale"
+    ],
+    "topics": [
+      "Extinction"
+    ],
+    "source_hash": "103b1cd49b52cbdbcfd479203ce07411ada6f0f1a499c337d4cbe9a404951479",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 3,
+        "paragraph_sha256": "324dee6505ab1fb77e41ffd694bc0218ec1f09ba37fae38c967e899eab35904c",
+        "locator_prefix": "Human activity is killing nature at an unprecedented rate. We’re now experiencing the consequences i"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "32ce8f2acf72784af5cc7f52855b474bba362f4642fe9bc1e1f86671529c415e",
+        "locator_prefix": "A mass extinction event is when species vanish much faster than they’re replaced. This is usually de"
+      },
+      {
+        "block_index": 12,
+        "paragraph_sha256": "041f5686e6d90b0ef8282937cb4eb821f068c100249980364fa0f82b173f1b9b",
+        "locator_prefix": "The Ordovician-Silurian mass extinction occurred 443 million years ago and wiped out approximately 8"
+      }
+    ]
+  },
+  {
+    "id": "v2_form",
+    "cues": [
+      "geometric_object",
+      "geometric_plane",
+      "open_ring",
+      "transparent_tower",
+      "inverted_boat",
+      "curved_shell",
+      "raised_plane"
+    ],
+    "aliases": [
+      "Form at the scale of an object and within an image"
+    ],
+    "topics": [
+      "Form"
+    ],
+    "source_hash": "b6a6da704c3f2eda994f51d48e5402aabe45123ca0c1cb56c2e7908e92af9510",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "029ebc538b0a35ce4fee7891c73e7d5a9c646a26cf5a092e639a228170001971",
+        "locator_prefix": "In relation to art the term form has two meanings: it can refer to the overall form taken by the wor"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "926489ce1c4246daf89995d3057443802427349824020a55870068ce9a9115cd",
+        "locator_prefix": "Until the emergence of modern art , when colour became its rival, form was the most important elemen"
+      }
+    ]
+  },
+  {
+    "id": "v2_geo",
+    "cues": [],
+    "aliases": [
+      "Anthropocene in geoscience and cultural analysis"
+    ],
+    "topics": [
+      "Anthropocene"
+    ],
+    "source_hash": "f790dc5f70deafa758037289579a9da4889829042567dc21380e7b53ef023e5a",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 0,
+        "paragraph_sha256": "92260d7b39978962254c70ffe7c355c5f326e6e0a81abfd3fb6ef122c0d38ed1",
+        "locator_prefix": "Joint statement by the IUGS and ICS on the vote by the ICS Subcommission on Quaternary Stratigraphy"
+      },
+      {
+        "block_index": 1,
+        "paragraph_sha256": "39565660b05d2ed1c1ad40a4211e23b7bf988152337ef62ed4109c4a07ff160f",
+        "locator_prefix": "It is with the delegated authority of the IUGS President and Secretary General and on behalf of the "
+      }
+    ]
+  },
+  {
+    "id": "v2_global2",
+    "cues": [
+      "timber_transport"
+    ],
+    "aliases": [
+      "Globalization and relations across distance"
+    ],
+    "topics": [
+      "Globalization"
+    ],
+    "source_hash": "18639ff07f910c3d251b0814f338cca846960525ab357d17f72ce3d2da638746",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "4f73b39b6aec930809e958f9ae015e13c7a26cb53c242a0d1827b6399b86b79d",
+        "locator_prefix": "Covering a wide range of distinct political, economic, and cultural trends, the term “globalization”"
+      },
+      {
+        "block_index": 27,
+        "paragraph_sha256": "1334dfcd90d9dbeafcd2b8e9861d952e05790d0cfaa68c089a92bc7f24555bd0",
+        "locator_prefix": "Fortunately, recent social theory has formulated a more precise concept of globalization than those "
+      }
+    ]
+  },
+  {
+    "id": "v2_grief2",
+    "cues": [
+      "archival_photo",
+      "inscription"
+    ],
+    "aliases": [
+      "Loss, mourning and bereavement"
+    ],
+    "topics": [
+      "Loss"
+    ],
+    "source_hash": "66727badb0fd7de9d2c280660c321b572d7626780abd6bd9b2da1c0b01086a49",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 2,
+        "paragraph_sha256": "d7e7753e7c35a82965f1a0a236556af7b9a4a89209c0c59786de676a0721e8df",
+        "locator_prefix": "Grief and mourning are part of the normal process of dealing with a loss. Bereavement is the period "
+      },
+      {
+        "block_index": 3,
+        "paragraph_sha256": "20765a8db1db5fdaef94de1764a5bb2416d6a6951f779b0b331ec33fda9a4d97",
+        "locator_prefix": "This summary explains how grief, mourning, and bereavement are different and describes the different"
+      },
+      {
+        "block_index": 19,
+        "paragraph_sha256": "e581999753c97cde835bfe01a0f5d0b1d79e89d140c1ad8e34f272180d1b9639",
+        "locator_prefix": "Grief and mourning occur during the period of bereavement. People who are grieving are described as "
+      }
+    ]
+  },
+  {
+    "id": "v2_hk",
+    "cues": [],
+    "aliases": [
+      "Hong Kong visual culture across media"
+    ],
+    "topics": [
+      "Curating",
+      "Medium"
+    ],
+    "source_hash": "e47770ef26c94c1112b76af55551b83ceef311b7cc7af5ddddd2df187f147e5f",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 5,
+        "paragraph_sha256": "ebc2bc6044e770daa70ffdebcc7f34d73633bf351cab00e944a3abfb514eba69",
+        "locator_prefix": "We are Asia’s global museum of contemporary art in Hong Kong."
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "ebb69aad3051ce96932e1a1e9ed12c2ce87f9f51ee7eb4efbc566f678ff0f70c",
+        "locator_prefix": "M+ is Asia’s global museum of contemporary art. Located in Hong Kong’s West Kowloon Cultural Distric"
+      }
+    ]
+  },
+  {
+    "id": "v2_hospitality",
+    "cues": [],
+    "aliases": [
+      "Hospitality, welcome and the host's power"
+    ],
+    "topics": [
+      "Hospitality"
+    ],
+    "source_hash": "20a12f56413d88fd83aa2a7af44712fccdc55d4d0bcb8c4dd3db79344e14ca18",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 67,
+        "paragraph_sha256": "dc5f4d9dc8af278780600c16ccc52d4f26469eab2a9be592eaa3c78cab1a99be",
+        "locator_prefix": "As I said, Derrida always uses the basic argumentation that we have laid out against the idea of the"
+      },
+      {
+        "block_index": 68,
+        "paragraph_sha256": "3ace53d048af60b503f0782c0e95fc334e934e15d1ac7927ed2c51611bf1bf8f",
+        "locator_prefix": "This danger explains why unconditional openness of the borders is not the best (as opposed to what w"
+      }
+    ]
+  },
+  {
+    "id": "v2_lux3",
+    "cues": [],
+    "aliases": [
+      "Luxury, adornment and restrictions of rank"
+    ],
+    "topics": [
+      "Luxury"
+    ],
+    "source_hash": "fa464b639dbb7e73422d1b1d37b88befeb695644aef2b7683c708af7c3c5c252",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 3,
+        "paragraph_sha256": "b01192a6f6fe2e70eeabd9d02c86dc5093ea2b318fd6a58929c2b87565c59500",
+        "locator_prefix": "Jewellery is a universal form of adornment. Ancient jewellery was made from shells, stone and bones."
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "52b1749c25ffa210d7e71fdc6c50a3525ee093f8203566806624c8872c61ddc6",
+        "locator_prefix": "The jewellery worn in medieval Europe reflected an intensely hierarchical and status-conscious socie"
+      }
+    ]
+  },
+  {
+    "id": "v2_nostalgia",
+    "cues": [],
+    "aliases": [
+      "Nostalgia for a place or time"
+    ],
+    "topics": [
+      "Nostalgia"
+    ],
+    "source_hash": "c93fcf3c45233e80e52e0077fe5c7b48f46f7812633e68c52bcdbd7c91eb3618",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "acaea2fac57e0a4cc2189b13e43894be1b3412617f846c9b4ea7394d64efc67c",
+        "locator_prefix": "a longing to return to an earlier period or condition of life recalled as being better than the pres"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "fc37963e640bc6d27a3ce536ab18af0034c0b1a23cb30ef09f8f9b02b5f610cc",
+        "locator_prefix": "a longing to return to a place to which one feels emotionally bound (e.g., home or a native land). S"
+      }
+    ]
+  },
+  {
+    "id": "v2_pain3",
+    "cues": [],
+    "aliases": [
+      "Pain and the limits of visible evidence"
+    ],
+    "topics": [
+      "Pain"
+    ],
+    "source_hash": "81adae821ec6fcd82c79d40d63480fb51526f14180a5845bc1f7eadc1e43f399",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 26,
+        "paragraph_sha256": "c45e68c02d1f19a395fd9c539e3e329fe4ed0846ab6c89a4c1789727dcf888cd",
+        "locator_prefix": "Pain is the most prominent member of a class of sensations known as bodily sensations, which include"
+      }
+    ]
+  },
+  {
+    "id": "v2_police",
+    "cues": [],
+    "aliases": [
+      "Policing mobility under South African pass laws"
+    ],
+    "topics": [
+      "Policing"
+    ],
+    "source_hash": "ba9411088443da263784409c7e87d64eb8d9a214e603f7eab3a8bda83684e2f5",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 23,
+        "paragraph_sha256": "87b8688436cdc5948d0dd23cbe85b0c69d423a78373aeda71bd4dda2700763ea",
+        "locator_prefix": "Only White people were allowed to vote and own property in the Transvaal and expected Black people t"
+      },
+      {
+        "block_index": 51,
+        "paragraph_sha256": "273467ddc6c5ceabef8e6cb411ee032b4116da0ace09602a019fc94ec3f6b23b",
+        "locator_prefix": "A hated law passed during this period was the Natives (Abolition of Passes and Co-ordination of Docu"
+      },
+      {
+        "block_index": 61,
+        "paragraph_sha256": "d2e1f6fcd4a352beb7ad59890eaf7ad83dbe8a6ab586ac6fba59726c566ffb0d",
+        "locator_prefix": "Black protest escalated and Botha declared a State of Emergency in July 1985 to crush the violence. "
+      },
+      {
+        "block_index": 63,
+        "paragraph_sha256": "f65842159919be961eb4a848ad03e2be92ace81e512c7555b5bbe445622290c5",
+        "locator_prefix": "Pass laws inspired several resistance campaigns. Before South Africa’s transition to a union in 1910"
+      }
+    ]
+  },
+  {
+    "id": "v2_pollution",
+    "cues": [
+      "raised_container"
+    ],
+    "aliases": [
+      "Air pollution and pathways of exposure"
+    ],
+    "topics": [
+      "Pollution"
+    ],
+    "source_hash": "76cf737a8c463c84e904005316bbea0682d5ae76bd1b153bc34f30efbab64a6a",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 0,
+        "paragraph_sha256": "e879cba3a10c80a4d090c5868e36f9ee600dbdd939ed5ee2925f6dd9394bf5e1",
+        "locator_prefix": "Air pollution is contamination of the indoor or outdoor environment by any chemical, physical or bio"
+      },
+      {
+        "block_index": 1,
+        "paragraph_sha256": "a880ce7887a9a7cb0bf496e9874916ebef08318d6e36be69665c82b0a0fff719",
+        "locator_prefix": "Household combustion devices, motor vehicles, industrial facilities and forest fires are common sour"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "b0517ffa9bcf46ccc7ef9ed9a44ae37b58a2e1081bff29f42a7ce133869bc54e",
+        "locator_prefix": "WHO data show that almost all of the global population (99%) breathe air that exceeds WHO guideline "
+      }
+    ]
+  },
+  {
+    "id": "v2_precarity",
+    "cues": [],
+    "aliases": [
+      "Non-standard employment and income security"
+    ],
+    "topics": [
+      "Precarity"
+    ],
+    "source_hash": "658bf5930b5cb0e8d94dd21de145b5d0f3e03d6a25a52b85ccd825098d260904",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 13,
+        "paragraph_sha256": "0b95707310480468f2aa0b8510c17f39d9d29d3eeeacec89bac6d46f5d9166cf",
+        "locator_prefix": "Temporary employment"
+      },
+      {
+        "block_index": 14,
+        "paragraph_sha256": "525872e82ef29fea5b91725955241af2132e1b190ffb6a9145e5e452fd1d784b",
+        "locator_prefix": "Part-time and on-call work"
+      },
+      {
+        "block_index": 15,
+        "paragraph_sha256": "2968d8c12595c0ef5e139743430a7bb2ada27d5718ad1c958871d50bf1b24684",
+        "locator_prefix": "Multi-party employment"
+      },
+      {
+        "block_index": 16,
+        "paragraph_sha256": "26e1f1aefb5180520e8f53622ed6555c3a602a03a719c7d53dba8505bfbe2d4d",
+        "locator_prefix": "Disguised employment / Dependent self-employment"
+      },
+      {
+        "block_index": 28,
+        "paragraph_sha256": "572a0bb9c9f287c6b71da1c5d22de975a86226774ccf82521de269238f411c77",
+        "locator_prefix": "Income security in the on-demand economy: Findings and policy lessons from a survey of crowdworkers"
+      }
+    ]
+  },
+  {
+    "id": "v2_ruin",
+    "cues": [
+      "building_volume",
+      "concrete_block"
+    ],
+    "aliases": [
+      "Ruins, picturesque decay and abrupt destruction"
+    ],
+    "topics": [
+      "Ruin"
+    ],
+    "source_hash": "fc562eccc65f7616f7ee03804109b20ad71ba2cfc369d24e66dc751d2750e978",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 5,
+        "paragraph_sha256": "247fa97de573b743ec9577c95db2497aabefb2d32ab2a94c6cf0c72470349eed",
+        "locator_prefix": "Ruin Lust , an exhibition at Tate Britain from 4 March 2014, offers a guide to the mournful, thrilli"
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "5faa7f55797c6432edbf8118443015ad3b779bc2e297f4188bb867aa20619a0c",
+        "locator_prefix": "The exhibition begins in the midst of the craze for ruins that overtook artists, writers and archite"
+      },
+      {
+        "block_index": 9,
+        "paragraph_sha256": "efb1d4472edae1426f8667a2da048cd6cfd4fc3085f98ccf0a3e06f73a0bb4ef",
+        "locator_prefix": "This ruinous heritage has been revisited – and sometimes mocked – by later artists such as Keith Arn"
+      },
+      {
+        "block_index": 10,
+        "paragraph_sha256": "6eb59a105b3031dd4a2f3140f6c6c5bbd12069828a9b6dc0361d6da6afbb1a65",
+        "locator_prefix": "The exhibition explores ruination through both the slow picturesque decay and abrupt apocalypse. Joh"
+      }
+    ]
+  },
+  {
+    "id": "v2_sing",
+    "cues": [
+      "exhibition_room"
+    ],
+    "aliases": [
+      "Southeast Asian contemporary art and public collections"
+    ],
+    "topics": [
+      "Curating",
+      "Audience"
+    ],
+    "source_hash": "1d9e40956e3dae7a0b8a24c85ba83785d9c11825d10aed1b7f6d7d6d38caa522",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "999ea5a03b7ace96912bb382d5468b40c1ece118139b48b4ea7d6866e84df452",
+        "locator_prefix": "Singapore Art Museum opened in 1996 as the first art museum in Singapore. Also known as SAM, we pres"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "cf1c47567a00e95119fa8af781f0581302012ea6d55e03fe590cb785ef42c6f6",
+        "locator_prefix": "SAM is building one of the world's most important public collections of Southeast Asian contemporary"
+      }
+    ]
+  },
+  {
+    "id": "v2_toxicity",
+    "cues": [],
+    "aliases": [
+      "Toxicity, lead and delayed injury"
+    ],
+    "topics": [
+      "Toxicity"
+    ],
+    "source_hash": "ecfbee724399e08fa35ad3ef7a6edfd81342db3f322e2724c5b48ceb491c92fc",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 7,
+        "paragraph_sha256": "27ffda1ea1e77f53cb9550388d7aaf8c9278b16a044ec502a10f32ed1a599ffd",
+        "locator_prefix": "The harmful impacts on health from lead exposure are entirely preventable."
+      },
+      {
+        "block_index": 11,
+        "paragraph_sha256": "93da4330e33ce0801f59ded223b40a9f839124f1a96c95cd31571c1080e109fd",
+        "locator_prefix": "Young children are particularly vulnerable to the toxic effects of lead and can suffer permanent adv"
+      },
+      {
+        "block_index": 19,
+        "paragraph_sha256": "44c020fc3197a58627625f8fa5338e250784a2279e4895f108ce2154cd911a16",
+        "locator_prefix": "Lead exposure can have serious consequences for the health of children. Exposure to very high levels"
+      }
+    ]
+  },
+  {
+    "id": "v2_trauma2",
+    "cues": [
+      "archival_photo"
+    ],
+    "aliases": [
+      "Trauma and its aftermath"
+    ],
+    "topics": [
+      "Trauma"
+    ],
+    "source_hash": "cfb338c2315fed6d5f1e2a2edcd6789523267e9fe198986ecf649fd260b4f61a",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "4d11ac729e4e9ddb878b374b425d1665250fda36ee578ae463e729a93399332f",
+        "locator_prefix": "any disturbing experience that results in significant fear, helplessness, dissociation , confusion, "
+      }
+    ]
+  },
+  {
+    "id": "v2_viol2",
+    "cues": [],
+    "aliases": [
+      "Structural violence and unequal exposure to harm"
+    ],
+    "topics": [
+      "Structural Violence"
+    ],
+    "source_hash": "1e18cdd5596f81a4a8c1889e623a990c57ea3fcb80393a159b716b62e495f954",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 18,
+        "paragraph_sha256": "162a66c337c09da84b825adc9034917a7a2c55e670dc7ba3876784f28adbf954",
+        "locator_prefix": "Structural violence , a term coined by Johan Galtung and by liberation theologians during the 1960s,"
+      },
+      {
+        "block_index": 20,
+        "paragraph_sha256": "82281d2affb180d6a96f382804d9bdd9e6fb3b94c9ff6fc1c74e12a1ff6fc88c",
+        "locator_prefix": "The term “structural violence” is one way of describing social arrangements that put individuals and"
+      },
+      {
+        "block_index": 21,
+        "paragraph_sha256": "3d4c4bd2397cd0ca9377f39042533fdef46b677ea758583f566a268d3d588e28",
+        "locator_prefix": "The good news is that such biosocial understandings are far more “actionable” than is widely recogni"
+      }
+    ]
+  },
+  {
+    "id": "v2_vision",
+    "cues": [
+      "wearable_device",
+      "rendered_scene"
+    ],
+    "aliases": [
+      "Machine vision and making images actionable"
+    ],
+    "topics": [
+      "Machine Vision"
+    ],
+    "source_hash": "36fe83881cfc41560c84ec0e69e04f6176e660c68693969d2b4cb8ea9f5ef0b7",
+    "checked": "2026-12-14",
+    "anchors": [
+      {
+        "block_index": 2,
+        "paragraph_sha256": "5295f15727a1a2537d2d1f3c06e23bda12b592497fbc003ebf18c8686899e65c",
+        "locator_prefix": "Computer vision is a subfield of artificial intelligence (AI) that equips machines with the ability "
+      },
+      {
+        "block_index": 3,
+        "paragraph_sha256": "77e25c6f7bba47ea7bdc3dadae6af88af5cfcd8e776da4209a89450e4c52c7c0",
+        "locator_prefix": "Computer vision can be pictured as the interaction between three broad processes, each working toget"
+      }
+    ]
+  },
+  {
+    "id": "war_ethical_distinctions",
+    "cues": [],
+    "aliases": [
+      "War and violence"
+    ],
+    "topics": [
+      "War",
+      "Militarization",
+      "State Violence",
+      "Conflict",
+      "Destruction",
+      "Witnessing"
+    ],
+    "source_hash": "331d22e066c1ccb22e1d8a4533cbedb8ecc23198a9513645bc01310ddfc810cf",
+    "checked": "2026-12-12",
+    "anchors": [
+      {
+        "block_index": 27,
+        "paragraph_sha256": "7e78d91c06d7d45a3b21e45c7c9334fe5cfcd3fac661399919097659adf50dff",
+        "locator_prefix": "However, this entry explores the middle path between realism and pacifism. It begins by outlining th"
+      },
+      {
+        "block_index": 53,
+        "paragraph_sha256": "3b8cfe4719f167732ad954db54379ca6428e4683c0e939f580c63589bdecdb03",
+        "locator_prefix": "Contemporary just war theory is dominated by two camps: traditionalist and revisionist. [ 3 ] The tr"
+      },
+      {
+        "block_index": 95,
+        "paragraph_sha256": "beb0d4d5c1001635f5ef2506b0c8b8f7297f0b836412db17e495b596ab438cea",
+        "locator_prefix": "These all matter to the ethics of war, and will be addressed below. However, it is unhelpful to view"
+      }
+    ]
+  },
+  {
+    "id": "video",
+    "title": "Video / 录像、回路与展陈",
+    "text": "录像可以保存已经结束的行动，也可以把正在发生的事情送回展厅。两种情形有不同的时间关系。观察摄像机、监视器、被摄对象的位置，再判断它们能否构成同一回路。一帧画面通常无法独立证明播放是实时还是预录。多屏展览还需考虑各屏同时发声或先后亮起时，观者会走向哪里。",
+    "source": "https://www.tate.org.uk/art/art-terms/v/video",
+    "status": "source_checked",
+    "cues": [
+      "camera_monitor",
+      "multiple_monitors",
+      "projection",
+      "frame_sequence",
+      "frame_still",
+      "screen_words",
+      "screen",
+      "live_video_loop",
+      "dual_projection"
+    ],
+    "aliases": [
+      "real-time video",
+      "closed circuit",
+      "television",
+      "录像",
+      "闭路",
+      "摄像机",
+      "屏幕"
+    ],
+    "topics": [],
+    "source_hash": "61bcc923f57b80d7faf183c2113d81fb3d6ee0c11de6a17c484dfea3a270f204",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "bb544eab94a5a45bc63cfdc12fa6f33f4b307d8f7414da2bc99851532c1572a5",
+        "locator_prefix": "Art that involves the use of video and /or audio data and relies on moving pictures"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "6c9ccbc5a4860cc8c32358cafb32676493cb79e65552f0e9783190e8f9618f9c",
+        "locator_prefix": "The introduction of video in the 1960s radically altered the progress of art. The mos"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "cb0fce9ca8a9bef8819ebe8a380e8570a4bfb3b572b5a934d8f62e4f27302c72",
+        "locator_prefix": "One of the early pioneers of video was Bruce Nauman who used video to reveal the hidd"
+      }
+    ]
+  },
+  {
+    "id": "sound-art",
+    "title": "Sound art / 声音作为空间材料",
+    "text": "声音能把一间空房组织成几个不同的聆听位置。检查声源是否分散布置，以及听者靠近单个声源时是否会从整体中分辨出不同部分。录音的内容、扩声设备的排列和听者的移动是三种不同证据。看见话筒能确认拾音装置的存在，能否听见反馈还取决于信号如何被送回现场。",
+    "source": "https://www.tate.org.uk/art/art-terms/s/sound-art",
+    "status": "source_checked",
+    "cues": [
+      "speaker_array",
+      "microphone",
+      "bench",
+      "multichannel_sound"
+    ],
+    "aliases": [
+      "audio",
+      "sound",
+      "speaker",
+      "motet",
+      "音箱",
+      "声道",
+      "听觉",
+      "麦克风"
+    ],
+    "topics": [],
+    "source_hash": "b9902d53a98f5b1efb2240fd49a082c90bfb740226d982e61b7b36a2fcdad610",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "c57fdabad90d70835fea60b81a53028773f3cfc7976ad360ef9d78b0aa4e215b",
+        "locator_prefix": "Art which uses sound both as its medium (what it is made out of) and as its subject ("
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "5a3f19dca5c0f38866c7a3780830b5a06e9f74b1a5b2ebc4670496350f92c419",
+        "locator_prefix": "By the 1950s and 1960s visual artists and composers like Bill Fontana were using kine"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "40f2e970f82c8db3f2e69b1e2e2f97088e1bf4272ea9986adb45fc796d8ed89b",
+        "locator_prefix": "Sound is materially invisible but very visceral and emotive. It can define a space at"
+      }
+    ]
+  },
+  {
+    "id": "site-specific",
+    "title": "Site-specific / 场所特定性：地点改变了什么",
+    "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+    "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+    "status": "source_checked",
+    "cues": [
+      "field_crop",
+      "city_skyline",
+      "streetside_structure",
+      "outdoor_ground",
+      "industrial_hall",
+      "building_volume",
+      "shoreline",
+      "water_surface",
+      "urban_land_use",
+      "inverted_boat"
+    ],
+    "aliases": [
+      "site specific",
+      "field",
+      "site",
+      "garden",
+      "lake",
+      "场域",
+      "场所",
+      "城市",
+      "湖面"
+    ],
+    "topics": [],
+    "source_hash": "d80d3b88b4d486713bdd2cecbb06fd1e55c4c3026f7af3d40e2323c5de5bbc33",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "956e755b410594821fd3b39e87add8befb231227a859ac3358fa80103abd42a4",
+        "locator_prefix": "The term site-specific refers to a work of art designed specifically for a particular"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "51a4650502697a08099fc9db66a796e91597a7f3c1a07cc79153a1ccffe76842",
+        "locator_prefix": "As a site-specific work of art is designed for a specific location, if removed from t"
+      }
+    ]
+  },
+  {
+    "id": "archive",
+    "title": "Archive / 档案、陈列与事件留存",
+    "text": "档案可以保存信函、草图、照片、经济记录和影音资料。对转瞬即逝的行动，记录有时成为机构日后能够展示的主要材料。看一组同规格照片时，先分清单件是什么、按何种规则排列、哪些身份信息被保留或删去。连续陈列能建立比较，但盒子和编号也可能只是收纳手段，记忆或监控的判断还要寻找具体使用条件。",
+    "source": "https://www.tate.org.uk/art/art-terms/a/archive",
+    "status": "source_checked",
+    "cues": [
+      "archival_photo",
+      "photo_sequence",
+      "boxes",
+      "printed_pages",
+      "display_case",
+      "numbered_portraits",
+      "family_portrait",
+      "document_photo",
+      "text_panel",
+      "administrative_record"
+    ],
+    "aliases": [
+      "archive",
+      "register",
+      "record",
+      "testimony",
+      "档案",
+      "文件",
+      "证件",
+      "照片序列"
+    ],
+    "topics": [],
+    "source_hash": "dd60fb07dd7500d1cb035462a54ea71ddef54ff66e71079cac89966fcf34c795",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "26702f4e00fb6f444c680e866ee2b38c0dbe7329149928b85e481216ddffd13f",
+        "locator_prefix": "An archive is a collection of records, preserved and made available for research"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "253c78bdadee135f451d950cc143432dc5e6eba667f37413c1cfdebe70bde4ac",
+        "locator_prefix": "An artists’ archive usually consists of documentation and ‘secondary material’. This "
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "c13ca8f931298a336a28bc6f3f3a10985749c58635676a654e991c891d94a2e0",
+        "locator_prefix": "Documentation has become very important for art practices such as performance , land "
+      }
+    ]
+  },
+  {
+    "id": "portrait",
+    "title": "Portrait / 肖像中的姿态、观看者与地位",
+    "text": "肖像通过身体朝向、衣着、视点、尺度和背景塑造人物的公共形象。低视点和昂首姿态可能来自权力肖像的惯例；同一姿态换到另一位模特身上，意义可能改变。单人特写也可以只研究光照、轮廓或相似性。应区别人物自我呈现、作者的构图决定与观者猜测的人物心理。",
+    "source": "https://www.tate.org.uk/art/art-terms/p/portrait",
+    "status": "source_checked",
+    "cues": [
+      "single_portrait",
+      "double_portrait",
+      "family_portrait",
+      "front_pose",
+      "face_closeup",
+      "numbered_portraits",
+      "horse_rider",
+      "standing_figure",
+      "plain_backdrop"
+    ],
+    "aliases": [
+      "portrait",
+      "sitter",
+      "equestrian",
+      "肖像",
+      "正面",
+      "骑马像"
+    ],
+    "topics": [],
+    "source_hash": "72e8a6c3919b9c10fb897d8f1c051854ebd165d5ffe61df3daf7b54efbe81790",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "2c14b9ec7f17a80fc842ef38d2caeafc8432c9f1e80b3d92add7c99faddcde54",
+        "locator_prefix": "A portrait is a representation of a particular person. A self-portrait is a portrait "
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "c920b32af0fec71b7605cc680623d0946e27c5bd14c56e84ba79131758b5d1a1",
+        "locator_prefix": "But portraits have always been more than just a record. They have been used to show t"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "de0f652d4af6b974bec68be30bbd4de7f76233a0da4f65d4f3f2909abb4e25ab",
+        "locator_prefix": "Among leading modern artists portrait painting on commission, that is to order, becam"
+      }
+    ]
+  },
+  {
+    "id": "collage",
+    "title": "Collage / 拼贴：剪取、接缝与重新组合",
+    "text": "拼贴把已有纸片、照片、布料等贴到同一承载面。可以沿边缘追踪来源之间的错接：一种印刷尺度忽然变大，一段文字被遮盖，或一条图案穿过不同图像。它们之间的新关系往往比识别单个片段更重要。还应分清真正附着的材料与绘画模拟的胶贴效果。",
+    "source": "https://www.tate.org.uk/art/art-terms/c/collage",
+    "status": "source_checked",
+    "cues": [
+      "print_fragments",
+      "printed_pages",
+      "overlaid_shapes",
+      "folded_paper",
+      "woven_grid",
+      "scorched_paper"
+    ],
+    "aliases": [
+      "collage",
+      "cut paper",
+      "paper fragments",
+      "拼贴",
+      "剪贴",
+      "纸面"
+    ],
+    "topics": [],
+    "source_hash": "403a8e7074803f9b050481a5cfa945aa6a898448c4bdd47485f6d0e266656f0a",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "b18d759ace9784d25d71eb491e3c7abd885f268f7ddcf2cd5c5a87d9e617ffb5",
+        "locator_prefix": "Collage describes both the technique and the resulting work of art in which pieces of"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "5604d42286cae0fc841125459820c3a1c04fd7ac4279fd36664e03d3a2a76edc",
+        "locator_prefix": "The term collage derives from the French term papiers collés (or découpage), used to "
+      }
+    ]
+  },
+  {
+    "id": "photomontage",
+    "title": "Photomontage / 摄影蒙太奇与图文编辑",
+    "text": "摄影蒙太奇将分别拍摄的图像剪接到同一图面，使彼此没有共同现场的对象形成新的视觉关系。达达主义和后来的政治图像曾利用这种办法制造反差。区分“照片记录过某件事”和“编排在此表达某种立场”，需检查裁切、尺度冲突、文字覆盖与接缝。政治意图必须有具体线索。",
+    "source": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+    "status": "source_checked",
+    "cues": [
+      "split_image",
+      "overlaid_words",
+      "print_fragments",
+      "frame_sequence",
+      "map_surface"
+    ],
+    "aliases": [
+      "montage",
+      "halftone",
+      "printed photograph",
+      "蒙太奇",
+      "印刷图像",
+      "反相"
+    ],
+    "topics": [],
+    "source_hash": "4821876e830c8ef69feb72460671588c736a3333542c61f0194e548037c6043c",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "a5870566742550618de3c8e0bb5d1de2f6136d79bf4b323737cc6fafd9c5dc85",
+        "locator_prefix": "A photomontage is a collage constructed from photographs"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "bf83beee8cb66bc926cb047d69f998868e475d3ca4b91a802b09da9ac4d99534",
+        "locator_prefix": "Photomontage is often used as a means of expressing political dissent."
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "36cf275063b907b8ed2b47686fa6073bec6f29abfba5097207d5074cce64e482",
+        "locator_prefix": "It was first used as a technique by the dadaists in 1915 in their protests against th"
+      }
+    ]
+  },
+  {
+    "id": "assemblage",
+    "title": "Assemblage / 现成部件的拼装与原有用途",
+    "text": "拼装把彼此异质的实体放在同一结构中。部件原先的用途可能仍然可辨，例如招牌字母还保留商业字体，家居物件仍指向日常使用。新组合可以让这些用途相互冲突。分析时应分别指出旧功能、物件在新结构中的位置，以及组合是否允许触摸、进入或操作。",
+    "source": "https://www.tate.org.uk/art/art-terms/a/assemblage",
+    "status": "source_checked",
+    "cues": [
+      "found_letters",
+      "furnished_room",
+      "display_shelf",
+      "boxes",
+      "miniature_figure",
+      "carved_figure",
+      "floor_object",
+      "colored_components"
+    ],
+    "aliases": [
+      "assemblage",
+      "salvaged",
+      "found objects",
+      "拼装",
+      "组装",
+      "现成部件"
+    ],
+    "topics": [],
+    "source_hash": "71493f79d587f13f0f320e4e7c951c8e700e282bbbbb57fb565ae0af9deb6890",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "1476f553dde861e0b0e9eea23cfd682e04edd4f71f024f11645a144d2de6dd2d",
+        "locator_prefix": "Assemblage is art that is made by assembling disparate elements – often everyday obje"
+      },
+      {
+        "block_index": 2,
+        "paragraph_sha256": "a5ccf80fb9cc7389f952c01b0ac4dd1fafd19c7bb55ab2638f70dead8c8a6daf",
+        "locator_prefix": "The use of assemblage as an approach to making art goes back to Pablo Picasso ’s cubi"
+      },
+      {
+        "block_index": 3,
+        "paragraph_sha256": "7e39d7cc47eb7e87c1a66e4faaef9e97e6f7bd582895f27355b3f874f80c95d2",
+        "locator_prefix": "In 1918 dada artist Kurt Schwitters began to use scavenged scrap materials to create "
+      }
+    ]
+  },
+  {
+    "id": "kinetic-art",
+    "title": "Kinetic art / 运动机构、空气与时间变化",
+    "text": "动态艺术使实际运动参与作品的外观和持续时间。动力可以来自电机，也可以来自空气流动；转轴、吊点和部件之间的间隙提示它们可能怎样移动。静态照片只能显示一个状态，不能单凭形状确认运动频率、是否由观众触发，或是否存在闭环控制。视觉错觉造成的运动感是另一个机制。",
+    "source": "https://www.tate.org.uk/art/art-terms/k/kinetic-art",
+    "status": "source_checked",
+    "cues": [
+      "articulated_components",
+      "colored_components",
+      "hanging_structure",
+      "light_array"
+    ],
+    "aliases": [
+      "kinetic",
+      "mobile",
+      "motor",
+      "运动机构",
+      "机械运动",
+      "动态雕塑"
+    ],
+    "topics": [],
+    "source_hash": "4eff8161d108dd7807741a86acfde694e367aa02a0c4b4ce83024c47ab61ae1f",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "d2449e5129214efa6a7a6ae5045ac7df78e599fbdfb6d4ada84ad7d1ee97dba6",
+        "locator_prefix": "Kinetic art is art that depends on motion for its effects"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "07e56ed47df2d01710df8d41f86cb431e3970caa9f54631e75f0b250e2eed62a",
+        "locator_prefix": "The word kinetic means relating to motion. Since the early twentieth century artists "
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "a1eda82eee80ffb2c4cd34b3f2edff3893fd78bcef98be6d396f358e1ae91db8",
+        "locator_prefix": "Movement has either been produced mechanically by motors, as in kinetic art pioneer N"
+      }
+    ]
+  },
+  {
+    "id": "interactive-art",
+    "title": "Interactive art / 观众输入与系统响应",
+    "text": "交互作品把观看者的行动变成作品发生变化的一项条件。可以逐步检查输入、检测、响应和观众是否能感知响应：触摸、发声或移动进入装置后，究竟改变了什么？有身体在场只说明有人观看。人机交互和人与人的协商可以同时出现，但需要各自的证据。",
+    "source": "https://www.tate.org.uk/art/art-terms/i/interactive-art",
+    "status": "source_checked",
+    "cues": [
+      "touch_surface",
+      "keyboard",
+      "microphone",
+      "viewer_present",
+      "screen_face",
+      "wearable_device"
+    ],
+    "aliases": [
+      "touchscreen",
+      "interactive",
+      "interface",
+      "传感器",
+      "交互",
+      "触屏",
+      "呼气"
+    ],
+    "topics": [],
+    "source_hash": "e910c64745deccd4afa3f184f862182c335b49aed1588b1d7b1c7cafce98cb27",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "4d0049eb010c843304fdc3e02fcd03f06e0b28012cca44daea2008ee52b60c4a",
+        "locator_prefix": "Interactive art describes art that relies on the participation of a spectator"
+      },
+      {
+        "block_index": 3,
+        "paragraph_sha256": "2670e883c192379ddfb9d52a36c96249ba9f2e6591a0db5d61ecb03505c1dde3",
+        "locator_prefix": "Artists designed sculptures that could be touched and played with. Niki de Saint Phal"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "7715a4556548f62faa0f8ce05990a4510eeb1fba9a4985facc58cc13b292d884",
+        "locator_prefix": "Interactive art is also computer based, with the participant responding to the techno"
+      }
+    ]
+  },
+  {
+    "id": "body-art",
+    "title": "Body art / 身体作为材料及行动的记录",
+    "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+    "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+    "status": "source_checked",
+    "cues": [
+      "body_action",
+      "bare_back",
+      "body_outline",
+      "body_row",
+      "body_crop",
+      "wearable_device"
+    ],
+    "aliases": [
+      "body art",
+      "endurance",
+      "gesture",
+      "身体艺术",
+      "耐力",
+      "行动"
+    ],
+    "topics": [],
+    "source_hash": "ea05abde768608e1fe7620fe9d430f1afb386a3b22cfe9705849ab0561307763",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "ac5d656ee7c2553898c1418598f1de9d5b0a6c8e96790b0f74dde131bc1fbd48",
+        "locator_prefix": "Body art is art in which the body, often that of the artist, is the principal medium "
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "332f51fb316237563f53a5a5894c1096d8b84dfdc65402ad6b8d915c2a29d5aa",
+        "locator_prefix": "Body art covers a wide range of art from about 1960 on, encompassing a variety of dif"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "8c24a87742394696e0cfd4720284f658f5cbcf039902fb5f578e5008c9bebe58",
+        "locator_prefix": "Body art is generally concerned with issues of gender and personal identity. A major "
+      }
+    ]
+  },
+  {
+    "id": "relief",
+    "title": "Relief / 从平面浮起：表面、厚度与阴影",
+    "text": "浮雕从一个基面向外伸出，凸出的体积与底面之间保持联系。侧光和阴影可让微小折角形成强烈的明暗差。沿边缘看它是否真的离开墙面，可以区别印刷的深度错觉与材料本身的厚度；换一个视点时阴影和轮廓也可能变化。",
+    "source": "https://www.tate.org.uk/art/art-terms/r/relief",
+    "status": "source_checked",
+    "cues": [
+      "raised_plane",
+      "folded_paper",
+      "wall_object",
+      "projected_shadow",
+      "wall_niche"
+    ],
+    "aliases": [
+      "relief",
+      "folded",
+      "projecting surface",
+      "浮雕",
+      "折叠",
+      "投影阴影"
+    ],
+    "topics": [],
+    "source_hash": "f844a670fd69fc7a8d1d4d754f99d682c581861df9397d9b523d81e98d848a85",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "5c88abe60780a7bf6ce0b6289d165be48ba4038dd430c1f1b6bee27217a3f637",
+        "locator_prefix": "A relief is a wall-mounted sculpture in which the three-dimensional elements are rais"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "0e855eeddddf25b6d569ba6dc81a1ad6e3c8a8321d29a6dc4f0ba27eb626462b",
+        "locator_prefix": "Any three-dimensional element attached to a basically flat wall mounted work of art i"
+      }
+    ]
+  },
+  {
+    "id": "op-art",
+    "title": "Op art / 光学图形、重复与感知",
+    "text": "光学艺术以规则几何、对比和排列方式产生视觉效应。方向在转角处改变、条纹间距渐变或相邻边界错位，都可能使平面看起来凹凸或移动。应指出哪一处重复被打断、视点怎样影响这种经验。形式相似只构成比较依据，不能凭条纹认定某件作品属于特定运动。",
+    "source": "https://www.tate.org.uk/art/art-terms/o/op-art",
+    "status": "source_checked",
+    "cues": [
+      "wall_pattern",
+      "stripe_misalignment",
+      "concentric_lines",
+      "parallel_lines",
+      "geometric_plane"
+    ],
+    "aliases": [
+      "op art",
+      "stripe",
+      "optical",
+      "条纹",
+      "视错觉",
+      "重复图案"
+    ],
+    "topics": [],
+    "source_hash": "010a968aa1391ea0b7b425eed20423602ffebf47dc5f81f66111bbeb43babe7c",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "1d3f05d5156681c349800ac031e787d9958dbb818b4f7d7a88166e16ebc7f702",
+        "locator_prefix": "Op art was a major development of painting in the 1960s that used geometric forms to "
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "3a4bbfb75dcf0fde9f47c2fde17459e9bea62a8fdcf3588325e6ee877060deb9",
+        "locator_prefix": "Op painting used a framework of purely geometric forms as the basis for its effects a"
+      }
+    ]
+  },
+  {
+    "id": "monochrome",
+    "title": "Monochrome / 单色表面与可见差异",
+    "text": "单色作品可借明度、密度、光泽和厚度产生差异。一个几乎相同的色域中，轻微叠层、折痕或磨光处可能比颜色名称更重要。也要辨别是作品限制了色彩，还是记录照片采用黑白摄影。由形式进一步推断精神性或纯粹性时，需要另有历史或创作材料支持。",
+    "source": "https://www.tate.org.uk/art/art-terms/m/monochrome",
+    "status": "source_checked",
+    "cues": [
+      "limited_palette",
+      "burnished_surface",
+      "parallel_lines",
+      "folded_paper"
+    ],
+    "aliases": [
+      "monochrome",
+      "tonal",
+      "单色",
+      "明度",
+      "灰阶"
+    ],
+    "topics": [],
+    "source_hash": "deab2464895cb63cea03d82f7f01b46b53713e751ee72f0c6ec6b4d171274925",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "ac57f435ffc33111984b494023238b972e739544f59561c823c6612d203e62e6",
+        "locator_prefix": "Monochrome means one colour, so in relation to art, a monochrome artwork is one that "
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "d04fd6b5884e1875433135a78502e8e79e4facc644171d9e426c49b063b2d008",
+        "locator_prefix": "For centuries artists used different shades ( tones ) of brown or black ink to create"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "e7849e8efeecaca8a08627f533ed5799f67ad9d53dd3e49db0bb76ca959c5296",
+        "locator_prefix": "The monochrome often serves one of two purposes. The first of these was communicating"
+      }
+    ]
+  },
+  {
+    "id": "documentary-photography",
+    "title": "Documentary photography / 纪实照片、选取与观看距离",
+    "text": "纪实摄影记录人物、地点和事件，也可通过选取被忽视的处境介入公共讨论。画面中谁位于中央、什么被裁出边框、照片是否以相同机位组成序列，都会改变证据的用途。拍摄地点和日期有助于定位一次观看，但作者立场、事件前因和现场人物的想法需要其他材料印证。",
+    "source": "https://www.tate.org.uk/art/art-terms/d/documentary-photography",
+    "status": "source_checked",
+    "cues": [
+      "document_photo",
+      "group_photo",
+      "photo_sequence",
+      "street_scene",
+      "road_scene",
+      "front_pose",
+      "city_skyline",
+      "serial_photography"
+    ],
+    "aliases": [
+      "documentary",
+      "street photography",
+      "reportage",
+      "纪实摄影",
+      "街头摄影",
+      "记录照片"
+    ],
+    "topics": [],
+    "source_hash": "1193e2c0fe138b7c188f32880cee246f6974b2dc1c6b1cfd4b459f9cc1194571",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "f14b5cee6e607e023340302a93f7ef31e7bfa55a095a8a846c125d87b1ea5a0f",
+        "locator_prefix": "Documentary photography is a style of photography that provides a straightforward and"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "028f326839b9f182f9a1713a7bb63660bfdb38fba77ba464dec0bfc846981d52",
+        "locator_prefix": "Until the mid-twentieth century, documentary photography was a vital way of bearing w"
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "a395d50bdec4f94873d41438c05434955f3ae62cb18ab8a18f79a9d313f866c3",
+        "locator_prefix": "During this period the tradition of documentary photography was reinvented. Artists b"
+      }
+    ]
+  },
+  {
+    "id": "public-art",
+    "title": "Public art / 公共场地、纪念与可接近性",
+    "text": "公共艺术的关键条件之一是作品进入公众共同使用的空间。纪念、抗议、装饰和商业展示都可能发生在那里。可以比较谁能接近它、谁管理场地、观众能否改变作品，以及在拆除或搬迁后还剩下什么。围观者出现在照片中，本身不能说明他们参与了创作。",
+    "source": "https://www.tate.org.uk/art/art-terms/p/public-art",
+    "status": "source_checked",
+    "cues": [
+      "streetside_structure",
+      "city_skyline",
+      "crowd",
+      "outdoor_barrier",
+      "oversize_figure",
+      "stage_podium"
+    ],
+    "aliases": [
+      "public art",
+      "monument",
+      "public square",
+      "公共艺术",
+      "纪念碑",
+      "广场"
+    ],
+    "topics": [],
+    "source_hash": "9993ce0cbcad8e81aa7b026de1919ef3a78e4429a78829f5d26c71313c5f803d",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "fbad75efc9ad0d59f6b1cdb024790415b0f2accdd0e4d6b834a13e5cf1ecefc5",
+        "locator_prefix": "The term public art refers to art that is in the public realm, regardless of whether "
+      },
+      {
+        "block_index": 6,
+        "paragraph_sha256": "340d351d0285ee3c97e4494e16c02facd1a2cd8dbc54440c6be9afc245873bc8",
+        "locator_prefix": "Usually, but not always, public art is commissioned specifically for the site in whic"
+      },
+      {
+        "block_index": 7,
+        "paragraph_sha256": "9ba17825abb35314eb045b5a11944353eccbdeb98b1e5c4f39f6d1c89140601b",
+        "locator_prefix": "Public art can often be used as a political tool, like the propaganda posters and sta"
+      }
+    ]
+  },
+  {
+    "id": "sculpture",
+    "title": "Sculpture / 雕塑形体与制作痕迹",
+    "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+    "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+    "status": "source_checked",
+    "cues": [
+      "cast_surface",
+      "carved_figure",
+      "metal_frame",
+      "curved_shell",
+      "mineral_surface",
+      "glazed_surface",
+      "vessel",
+      "wood_frame"
+    ],
+    "aliases": [
+      "sculpture",
+      "cast",
+      "carving",
+      "vessel",
+      "雕塑",
+      "浇铸",
+      "塑形"
+    ],
+    "topics": [],
+    "source_hash": "8a93bac4afe0bf5e6a9d98c41061014fca9408f58b6e08492dcd73884eccd08a",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "905a7b374bb61475fcc2f4e3e7f23a7cebb378a5e40867ad62dd76f67404d88c",
+        "locator_prefix": "Three-dimensional art made by one of four basic processes: carving, modelling, castin"
+      }
+    ]
+  },
+  {
+    "id": "abstract-art",
+    "title": "Abstract art / 抽象形式与再现的边界",
+    "text": "抽象艺术既可能从风景、建筑或身体形态简化而来，也可能采用没有外部原型的形和笔迹。可以观察还有哪些线索让人辨认对象，哪些颜色或比例已经独立组织画面。网格、圆形和重复线段并不自动具有同一文化含义，比较应落在具体构图关系上。",
+    "source": "https://www.tate.org.uk/art/art-terms/a/abstract-art",
+    "status": "source_checked",
+    "cues": [
+      "geometric_plane",
+      "overlaid_shapes",
+      "parallel_lines",
+      "plotted_line",
+      "symmetric_shape",
+      "grid_layout"
+    ],
+    "aliases": [
+      "abstraction",
+      "geometric",
+      "abstract",
+      "抽象",
+      "几何",
+      "色面"
+    ],
+    "topics": [],
+    "source_hash": "ca15aaa4f9c45fb44059b6499fe30ecc292b1e1d1b7443dca39352c0d584b933",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "cc5f3180009c782d11ba0e6f37c725a39a9d6ec4fbc8bba51dcec2ed8fc6677c",
+        "locator_prefix": "Abstract art is art that does not attempt to represent an accurate depiction of a vis"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "32ad1128dca63cb6d5c8ac3130cd7b598be84c5d721272622bb331cda58d7443",
+        "locator_prefix": "The term can be applied to art that is based on an object, figure or landscape, where"
+      },
+      {
+        "block_index": 5,
+        "paragraph_sha256": "c07eec58260c376603c17eb292ff428cf2b747335f344bd90cfc0a006d6513da",
+        "locator_prefix": "It is also applied to art that uses forms, such as geometric shapes or gestural marks"
+      }
+    ]
+  },
+  {
+    "id": "readymade",
+    "title": "Readymade / 现成品、选择与展示情境",
+    "text": "现成品把选择、命名和重新安置日用品变成创作决定。原功能有时清晰可见，但展台、标题和制作归属改变了观众被邀请做的事。需要检查物件是直接取用、重新加工还是专门仿制；三者外观可能近似，对作者身份、劳动和制度条件的含义却不同。",
+    "source": "https://www.tate.org.uk/art/art-terms/r/readymade",
+    "status": "source_checked",
+    "cues": [
+      "found_letters",
+      "boxes",
+      "display_case",
+      "furnished_room"
+    ],
+    "aliases": [
+      "readymade",
+      "ready-made",
+      "manufactured object",
+      "现成品",
+      "展台"
+    ],
+    "topics": [],
+    "source_hash": "d5d117f6e3f437168d8d6826859d764939527579717cac92040a97a48d9954fc",
+    "checked": "2026-12-16",
+    "anchors": [
+      {
+        "block_index": 1,
+        "paragraph_sha256": "d6f89a5e6f22b10b82c4942a64b39cf98ac01cf6b713b3cd6421089b456647b6",
+        "locator_prefix": "The term readymade was first used by French artist Marcel Duchamp to describe the wor"
+      },
+      {
+        "block_index": 3,
+        "paragraph_sha256": "56074fa7e9baae31c30aa251e11afe63c6e4d153da385143ed3b4a67a6e9bb97",
+        "locator_prefix": "Duchamp ’s earliest readymades included Bicycle Wheel of 1913, a wheel mounted on a w"
+      },
+      {
+        "block_index": 4,
+        "paragraph_sha256": "ea0011a221f5f7d791a451a41db17ed6900a18add700452f023c488108a28ee2",
+        "locator_prefix": "For his readymades Duchamp deliberately chose ordinary, functional – and rather dull "
+      },
+      {
+        "block_index": 8,
+        "paragraph_sha256": "0ad0ac1c0f759afe974093a324bed1ac412bff32cb2bcf64aa7aca259a591cba",
+        "locator_prefix": "The theory behind the readymade was explained in an anonymous editorial published in "
+      }
+    ]
+  }
+]

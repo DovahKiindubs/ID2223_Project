@@ -1,0 +1,66 @@
+{
+  "fields": {
+    "title": "Les Pissenlits",
+    "artist": "Michel Bret, Edmond Couchot",
+    "year": "1990"
+  },
+  "query": "Les Pissenlits Michel Bret, Edmond Couchot",
+  "image_sha256": "a0162a49d25a4991bc6f7bdc7269004325a0eca85807b98aa28123b2036ba86f",
+  "retrieved": [
+    {
+      "id": "interactive-art",
+      "title": "Interactive art / 观众输入与系统响应",
+      "text": "交互作品把观看者的行动变成作品发生变化的一项条件。可以逐步检查输入、检测、响应和观众是否能感知响应：触摸、发声或移动进入装置后，究竟改变了什么？有身体在场只说明有人观看。人机交互和人与人的协商可以同时出现，但需要各自的证据。",
+      "source": "https://www.tate.org.uk/art/art-terms/i/interactive-art",
+      "score": 7.5112,
+      "trace": {
+        "visible_features": [
+          "microphone",
+          "viewer_present"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "relational_aesthetics",
+          "relation": "inverse_compare"
+        }
+      }
+    },
+    {
+      "id": "relational_aesthetics",
+      "title": "Relational aesthetics: human relations, facilitation and interaction",
+      "text": "Nicolas Bourriaud developed relational aesthetics in the 1990s to describe practices beginning from human relationships and their social setting. The artist may act as a facilitator and the encounter among participants may be part of the work. The concept concerns the organization of social relations, not only an object shown to a group of people. Tate presents this as Bourriaud's account; it should not be treated as a universally accepted claim that participation automatically empowers viewers.",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relational-aesthetics",
+      "score": 4.7203,
+      "trace": {
+        "visible_features": [
+          "viewer_present"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "interactive-art",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "video",
+      "title": "Video / 录像、回路与展陈",
+      "text": "录像可以保存已经结束的行动，也可以把正在发生的事情送回展厅。两种情形有不同的时间关系。观察摄像机、监视器、被摄对象的位置，再判断它们能否构成同一回路。一帧画面通常无法独立证明播放是实时还是预录。多屏展览还需考虑各屏同时发声或先后亮起时，观者会走向哪里。",
+      "source": "https://www.tate.org.uk/art/art-terms/v/video",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "screen"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

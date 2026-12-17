@@ -1,0 +1,77 @@
+{
+  "id": "14247-contextual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "George W. Joy"
+      ],
+      "inception": [
+        "1895"
+      ],
+      "collection": [
+        "London Museum"
+      ],
+      "location": [
+        "London Museum"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "Omnibus"
+      ]
+    }
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": "https://www.wikidata.org/wiki/Q30716130",
+  "answer": "George W. Joy",
+  "raw": {
+    "created_at": 1797441762,
+    "id": "resp_03AaJ_4K9_rBVFoQAAAAB9aFaGAQGBWAduqsQ6CACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "George W. Joy"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4LQCrBVFoQAAAAB9aFaGAQH12Xiwzmsr5ACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 568,
+      "output_tokens": 4,
+      "total_tokens": 572,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

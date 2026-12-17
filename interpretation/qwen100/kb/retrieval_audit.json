@@ -1,0 +1,4634 @@
+[
+  {
+    "work": "CA-0004",
+    "title": "Wall Drawings",
+    "old": [
+      "v2_censor"
+    ],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units",
+            "wall_pattern"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane",
+            "wall_pattern"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "abstract-art",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "op-art",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0006",
+    "title": "Shapolsky et al.",
+    "old": [],
+    "new": [
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "photo_sequence",
+            "text_panel"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "documentary-photography",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "photo_sequence"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "testimony_witnessing",
+        "trace": {
+          "visible_features": [
+            "text_panel"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0008",
+    "title": "Museum of Modern Art, Department of Eagles",
+    "old": [
+      "v2_sing",
+      "v2_ext4",
+      "v2_hk"
+    ],
+    "new": [
+      {
+        "id": "institutional_critique",
+        "trace": {
+          "visible_features": [
+            "display_case",
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "museum"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_sing",
+        "trace": {
+          "visible_features": [
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "museum"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_capital",
+        "trace": {
+          "visible_features": [
+            "display_case"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "museum"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0015",
+    "title": "Napoleon Leading the Army over the Alps",
+    "old": [
+      "conceptual_art"
+    ],
+    "new": [
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "horse_rider",
+            "single_portrait"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "appropriation",
+        "trace": {
+          "visible_features": [
+            "horse_rider"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "over"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0018",
+    "title": "Silueta Series",
+    "old": [],
+    "new": [
+      {
+        "id": "land_art",
+        "trace": {
+          "visible_features": [
+            "body_outline",
+            "outdoor_ground"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "outdoor_ground"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "land_art",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "arte_povera",
+        "trace": {
+          "visible_features": [
+            "plant_matter"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0021",
+    "title": "Infinity Mirror Rooms",
+    "old": [],
+    "new": [
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "exhibition_room",
+            "mirror_space"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "institutional_critique",
+        "trace": {
+          "visible_features": [
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0025",
+    "title": "From the Freud Museum",
+    "old": [
+      "v2_capital",
+      "v2_ext4",
+      "v2_hk"
+    ],
+    "new": [
+      {
+        "id": "readymade",
+        "trace": {
+          "visible_features": [
+            "boxes",
+            "display_case"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "conceptual_art",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "boxes",
+            "display_case"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "readymade",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0026",
+    "title": "House",
+    "old": [],
+    "new": [
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "building_volume",
+            "outdoor_ground"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "land_art",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "land_art",
+        "trace": {
+          "visible_features": [
+            "outdoor_ground"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "site-specific",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "cast_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0028",
+    "title": "Untitled (Your body is a battleground)",
+    "old": [
+      "v2_form",
+      "performance"
+    ],
+    "new": [
+      {
+        "id": "feminist_art",
+        "trace": {
+          "visible_features": [
+            "overlaid_words",
+            "split_image"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "overlaid_words",
+            "split_image"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "face_closeup"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0034",
+    "title": "160 cm Line Tattooed on 4 People",
+    "old": [
+      "v2_condition",
+      "v2_global2",
+      "v2_diaspora"
+    ],
+    "new": [
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "bare_back",
+            "body_action",
+            "body_row"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "performance",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "body-art",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "identity_politics",
+        "trace": {
+          "visible_features": [
+            "body_row"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0036",
+    "title": "Wheatfield - A Confrontation",
+    "old": [],
+    "new": [
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "city_skyline",
+            "field_crop"
+          ],
+          "catalog_features": [
+            "field_crop",
+            "urban_land_use"
+          ],
+          "catalog_source": "https://en.wikipedia.org/wiki/Wheatfield_%E2%80%94_A_Confrontation",
+          "query_terms": [],
+          "graph_path": {
+            "via": "land_art",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "land_art",
+        "trace": {
+          "visible_features": [
+            "field_crop"
+          ],
+          "catalog_features": [
+            "field_crop",
+            "urban_land_use"
+          ],
+          "catalog_source": "https://en.wikipedia.org/wiki/Wheatfield_%E2%80%94_A_Confrontation",
+          "query_terms": [],
+          "graph_path": {
+            "via": "site-specific",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "environmental_art",
+        "trace": {
+          "visible_features": [
+            "field_crop"
+          ],
+          "catalog_features": [
+            "field_crop",
+            "urban_land_use"
+          ],
+          "catalog_source": "https://en.wikipedia.org/wiki/Wheatfield_%E2%80%94_A_Confrontation",
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0039",
+    "title": "Home Within Home",
+    "old": [
+      "v2_disp2",
+      "v2_form",
+      "v2_condition"
+    ],
+    "new": [
+      {
+        "id": "institutional_critique",
+        "trace": {
+          "visible_features": [
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "within"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "building_volume"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_ruin",
+        "trace": {
+          "visible_features": [
+            "building_volume"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0040",
+    "title": "Where We Come From",
+    "old": [
+      "v2_pollution"
+    ],
+    "new": [
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "photo_sequence",
+            "text_panel"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "documentary-photography",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "photo_sequence"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "testimony_witnessing",
+        "trace": {
+          "visible_features": [
+            "text_panel"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0041",
+    "title": "The Repair from Occident to Extra-Occidental Cultures",
+    "old": [],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "assemblage",
+        "trace": {
+          "visible_features": [
+            "display_shelf"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "institutional_critique",
+        "trace": {
+          "visible_features": [
+            "display_shelf"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0042",
+    "title": "Atrabiliarios",
+    "old": [],
+    "new": [
+      {
+        "id": "relief",
+        "trace": {
+          "visible_features": [
+            "wall_niche"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "institutional_critique",
+        "trace": {
+          "visible_features": [
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0043",
+    "title": "Light Sentence",
+    "old": [
+      "v2_conscious",
+      "installation"
+    ],
+    "new": [
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "exhibition_room",
+            "mesh_grid"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "light"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "relief",
+        "trace": {
+          "visible_features": [
+            "projected_shadow"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "institutional_critique",
+        "trace": {
+          "visible_features": [
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0045",
+    "title": "A Subtlety, or the Marvelous Sugar Baby",
+    "old": [],
+    "new": [
+      {
+        "id": "public-art",
+        "trace": {
+          "visible_features": [
+            "crowd",
+            "oversize_figure"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "industrial_hall"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "public-art",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "social_practice",
+        "trace": {
+          "visible_features": [
+            "crowd"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0048",
+    "title": "Tatlin's Whisper #6",
+    "old": [],
+    "new": [
+      {
+        "id": "public-art",
+        "trace": {
+          "visible_features": [
+            "crowd",
+            "stage_podium"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "social_practice",
+        "trace": {
+          "visible_features": [
+            "crowd",
+            "stage_podium"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "sound-art",
+        "trace": {
+          "visible_features": [
+            "microphone"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "interactive-art",
+            "relation": "inverse_compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0051",
+    "title": "Bataille Monument",
+    "old": [],
+    "new": [
+      {
+        "id": "public-art",
+        "trace": {
+          "visible_features": [
+            "streetside_structure"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "monument"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "interactive-art",
+        "trace": {
+          "visible_features": [
+            "viewer_present"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "relational_aesthetics",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "relational_aesthetics",
+        "trace": {
+          "visible_features": [
+            "viewer_present"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "interactive-art",
+            "relation": "compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0052",
+    "title": "TV Buddha",
+    "old": [],
+    "new": [
+      {
+        "id": "v2_cyber2",
+        "trace": {
+          "visible_features": [
+            "camera_monitor"
+          ],
+          "catalog_features": [
+            "live_video_loop"
+          ],
+          "catalog_source": "https://www.pbs.org/wnet/americanmasters/the-buddha-on-tv-nam-june-paiks-fraught-relationship-to-buddhism/27482/",
+          "query_terms": [],
+          "graph_path": {
+            "via": "video",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "camera_monitor"
+          ],
+          "catalog_features": [
+            "live_video_loop"
+          ],
+          "catalog_source": "https://www.pbs.org/wnet/americanmasters/the-buddha-on-tv-nam-june-paiks-fraught-relationship-to-buddhism/27482/",
+          "query_terms": [],
+          "graph_path": {
+            "via": "v2_cyber2",
+            "relation": "inverse_compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0429",
+    "title": "Volunteer",
+    "old": [],
+    "new": [
+      {
+        "id": "collage",
+        "trace": {
+          "visible_features": [
+            "overlaid_shapes",
+            "print_fragments"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_consume",
+        "trace": {
+          "visible_features": [
+            "handprint"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "print_fragments"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "collage",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0433",
+    "title": "Lace Curtain for Mayor Daley",
+    "old": [],
+    "new": [
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "mesh_grid"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "metal_frame"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0436",
+    "title": "Towards a definitive statement on the coming trends in men's wear and accessories (c) Adonis in Y-fronts",
+    "old": [
+      "v2_geo"
+    ],
+    "new": [
+      {
+        "id": "collage",
+        "trace": {
+          "visible_features": [
+            "overlaid_shapes",
+            "print_fragments"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "print_fragments"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "collage",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "overlaid_shapes"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0453",
+    "title": "Le Mur s'en va (The wall goes away)",
+    "old": [
+      "v2_censor"
+    ],
+    "new": [
+      {
+        "id": "relief",
+        "trace": {
+          "visible_features": [
+            "projected_shadow",
+            "raised_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "v2_form",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "raised_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "relief",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "v2_censor",
+        "trace": {
+          "visible_features": [],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "wall"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0532",
+    "title": "Albino",
+    "old": [],
+    "new": [
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "face_closeup",
+            "single_portrait"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0570",
+    "title": "Pitheads–Perspective Views",
+    "old": [
+      "v2_sing"
+    ],
+    "new": [
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "photo_sequence"
+          ],
+          "catalog_features": [
+            "serial_photography"
+          ],
+          "catalog_source": "https://api.artic.edu/api/v1/artworks/109688?fields=id,title,artist_display,description,medium_display,date_display",
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "environmental_art",
+        "trace": {
+          "visible_features": [
+            "industrial_frame"
+          ],
+          "catalog_features": [
+            "industrial_frame"
+          ],
+          "catalog_source": "https://api.artic.edu/api/v1/artworks/109688?fields=id,title,artist_display,description,medium_display,date_display",
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "labor_capital",
+        "trace": {
+          "visible_features": [
+            "industrial_frame"
+          ],
+          "catalog_features": [
+            "industrial_frame"
+          ],
+          "catalog_source": "https://api.artic.edu/api/v1/artworks/109688?fields=id,title,artist_display,description,medium_display,date_display",
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0577",
+    "title": "Ochún",
+    "old": [],
+    "new": [
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "bench",
+            "projection"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "projection"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "installation",
+            "relation": "inverse_uses_medium"
+          }
+        }
+      },
+      {
+        "id": "sound-art",
+        "trace": {
+          "visible_features": [
+            "bench"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "installation",
+            "relation": "inverse_uses_medium"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0604",
+    "title": "Monk (Mönch)",
+    "old": [],
+    "new": [
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "standing_figure"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "cast_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0631",
+    "title": "Les Grands Ensembles (The Housing Projects)",
+    "old": [
+      "social_practice"
+    ],
+    "new": [
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [
+            "light_array"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "kinetic-art",
+        "trace": {
+          "visible_features": [
+            "light_array"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "frame_sequence"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0655",
+    "title": "\"Jalta, Ukraine, July 30, 1993,\" from Beach Portraits",
+    "old": [],
+    "new": [
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "shoreline"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "front_pose"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "documentary-photography",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_row"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0667",
+    "title": "Untitled",
+    "old": [],
+    "new": [
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "geometric_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "monochrome",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "op-art",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0705",
+    "title": "Bather/Night",
+    "old": [],
+    "new": [
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_action",
+            "body_crop"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "performance",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "body-art",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "feminist_art",
+        "trace": {
+          "visible_features": [
+            "body_crop"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0782",
+    "title": "Untitled",
+    "old": [],
+    "new": [
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane",
+            "grid_layout"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "abstract-art",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "geometric_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "abstract-art",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0784",
+    "title": "Reef",
+    "old": [],
+    "new": [
+      {
+        "id": "arte_povera",
+        "trace": {
+          "visible_features": [
+            "floor_object",
+            "mineral_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "open_ring"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "mineral_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "v2_form",
+            "relation": "inverse_related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0828",
+    "title": "Women and Dog",
+    "old": [
+      "feminist_art"
+    ],
+    "new": [
+      {
+        "id": "assemblage",
+        "trace": {
+          "visible_features": [
+            "carved_figure"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_row"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "identity_politics",
+        "trace": {
+          "visible_features": [
+            "body_row"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0842",
+    "title": "Metro-Goldwyn-Mayer",
+    "old": [],
+    "new": [
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "frame_still"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "appropriation",
+        "trace": {
+          "visible_features": [
+            "logo_frame"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_consume",
+        "trace": {
+          "visible_features": [
+            "logo_frame"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0845",
+    "title": "The Holy Artwork",
+    "old": [],
+    "new": [
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "body_action",
+            "stage_podium"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "body-art",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "social_practice",
+        "trace": {
+          "visible_features": [
+            "audience",
+            "stage_podium"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "performance",
+            "relation": "inverse_related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0900",
+    "title": "Skinny Woman",
+    "old": [],
+    "new": [
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "front_pose",
+            "single_portrait",
+            "standing_figure"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "documentary-photography",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "front_pose"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "portrait",
+            "relation": "inverse_compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0909",
+    "title": "Untitled",
+    "old": [],
+    "new": [
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "stripe_misalignment",
+            "wall_pattern"
+          ],
+          "catalog_features": [
+            "stripe_misalignment"
+          ],
+          "catalog_source": "https://whitney.org/collection/works/36706",
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units",
+            "wall_pattern"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [],
+          "catalog_features": [
+            "inkjet_process"
+          ],
+          "catalog_source": "https://whitney.org/collection/works/36706",
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0985",
+    "title": "untitled (to Barnett Newman) four, 1971 for Dwan Gallery",
+    "old": [
+      "arte_povera"
+    ],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "diagram",
+            "grid_layout",
+            "written_marks"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "grid_layout"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "arte_povera",
+        "trace": {
+          "visible_features": [],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "gallery"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1007",
+    "title": "Munir",
+    "old": [],
+    "new": [
+      {
+        "id": "testimony_witnessing",
+        "trace": {
+          "visible_features": [
+            "document_photo",
+            "inscription",
+            "text_panel"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "document_photo",
+            "text_panel"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "testimony_witnessing",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "document_photo"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "inverse_related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1049",
+    "title": "Ken Moody and Robert Sherman",
+    "old": [],
+    "new": [
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "double_portrait",
+            "face_closeup"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1062",
+    "title": "Desire, Despair",
+    "old": [],
+    "new": [
+      {
+        "id": "relief",
+        "trace": {
+          "visible_features": [
+            "wall_object"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "feminist_art",
+        "trace": {
+          "visible_features": [
+            "overlaid_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "overlaid_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1107",
+    "title": "Houston, Texas",
+    "old": [],
+    "new": [
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "group_photo"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "performance",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "body-art",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1137",
+    "title": "Untitled (Shanty)",
+    "old": [],
+    "new": [
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "wood_frame"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "v2_form",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "open_ring"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "sculpture",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "building_volume"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1138",
+    "title": "Bill Curry, Drifter, Interstate 40, Yukon, Oklahoma, 6/16/80",
+    "old": [],
+    "new": [
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "front_pose",
+            "plain_backdrop",
+            "single_portrait"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "documentary-photography",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "front_pose"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "portrait",
+            "relation": "inverse_compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1208",
+    "title": "The Abandoned",
+    "old": [],
+    "new": [
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "exhibition_room",
+            "mesh_grid"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "building_volume"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_ruin",
+        "trace": {
+          "visible_features": [
+            "building_volume"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1209",
+    "title": "Difficult to Birth",
+    "old": [
+      "conceptual_art"
+    ],
+    "new": [
+      {
+        "id": "collage",
+        "trace": {
+          "visible_features": [
+            "print_fragments",
+            "woven_grid"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "difficult"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "print_fragments"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "collage",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1211",
+    "title": "Libreria Borges–World Bookstore: Unclear Past",
+    "old": [
+      "individual_collective_memory",
+      "v2_conscious",
+      "v2_nostalgia"
+    ],
+    "new": [
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "projection"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "installation",
+            "relation": "inverse_uses_medium"
+          }
+        }
+      },
+      {
+        "id": "assemblage",
+        "trace": {
+          "visible_features": [
+            "furnished_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "collage",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "printed_pages"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1271",
+    "title": "Stratégie en chambre",
+    "old": [],
+    "new": [
+      {
+        "id": "assemblage",
+        "trace": {
+          "visible_features": [
+            "floor_object",
+            "miniature_figure"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "collage",
+        "trace": {
+          "visible_features": [
+            "printed_pages"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "assemblage",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "printed_pages"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1293",
+    "title": "Ice · 96 Central China",
+    "old": [
+      "v2_geo",
+      "environmental_ethics"
+    ],
+    "new": [
+      {
+        "id": "public-art",
+        "trace": {
+          "visible_features": [
+            "crowd",
+            "outdoor_barrier"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "performance",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "body-art",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1339",
+    "title": "Obsessive Memories",
+    "old": [],
+    "new": [
+      {
+        "id": "feminist_art",
+        "trace": {
+          "visible_features": [
+            "body_crop",
+            "garment"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "glazed_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_crop"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1432",
+    "title": "Coffin Paint 070329",
+    "old": [],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "parallel_lines"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "abstract-art",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "parallel_lines"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1508",
+    "title": "Shangri-La",
+    "old": [],
+    "new": [
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "road_scene"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "geometric_object"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1517",
+    "title": "Lighting Object T",
+    "old": [
+      "v2_form",
+      "conceptual_art",
+      "v2_capital"
+    ],
+    "new": [
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "transparent_tower"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "object"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "object"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [
+            "light_array"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1526",
+    "title": "Four Malay Stories",
+    "old": [],
+    "new": [
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "costume_change",
+            "frame_sequence",
+            "subtitles"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "identity_politics",
+        "trace": {
+          "visible_features": [
+            "costume_change"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "frame_sequence"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1574",
+    "title": "Fire Painting, Butterfly",
+    "old": [
+      "v2_condition",
+      "performance",
+      "conceptual_art"
+    ],
+    "new": [
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "symmetric_shape"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "collage",
+        "trace": {
+          "visible_features": [
+            "scorched_paper"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_condition",
+        "trace": {
+          "visible_features": [],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "painting"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1652",
+    "title": "Sargasso",
+    "old": [],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "relief",
+        "trace": {
+          "visible_features": [
+            "wall_object"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1699",
+    "title": "Glass Doors",
+    "old": [],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "wall_pattern"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "wall_pattern"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1745",
+    "title": "Centrifuge",
+    "old": [],
+    "new": [
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "projection",
+            "scaffolding"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "projection"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "installation",
+            "relation": "inverse_uses_medium"
+          }
+        }
+      },
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [
+            "light_array"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1858",
+    "title": "Sémaphora III",
+    "old": [],
+    "new": [
+      {
+        "id": "kinetic-art",
+        "trace": {
+          "visible_features": [
+            "colored_components",
+            "light_array"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "relief",
+        "trace": {
+          "visible_features": [
+            "wall_object"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "assemblage",
+        "trace": {
+          "visible_features": [
+            "colored_components"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1886",
+    "title": "Les larmes d'acier",
+    "old": [],
+    "new": [
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "exhibition_room",
+            "multiple_monitors"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "multiple_monitors"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "installation",
+            "relation": "inverse_uses_medium"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1887",
+    "title": "Les Pissenlits",
+    "old": [],
+    "new": [
+      {
+        "id": "interactive-art",
+        "trace": {
+          "visible_features": [
+            "microphone",
+            "viewer_present"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "relational_aesthetics",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "relational_aesthetics",
+        "trace": {
+          "visible_features": [
+            "viewer_present"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "interactive-art",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "screen"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1898",
+    "title": "Television Delivers People",
+    "old": [
+      "v2_condition",
+      "v2_global2",
+      "v2_diaspora"
+    ],
+    "new": [
+      {
+        "id": "appropriation",
+        "trace": {
+          "visible_features": [
+            "advertising_text",
+            "screen_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "screen_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "television"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1936",
+    "title": "Poetry Machine",
+    "old": [
+      "v2_vision",
+      "ai_ethics"
+    ],
+    "new": [
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "projection",
+            "screen_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "installation",
+            "relation": "inverse_uses_medium"
+          }
+        }
+      },
+      {
+        "id": "internet_art",
+        "trace": {
+          "visible_features": [
+            "keyboard",
+            "screen_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "projection"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "video",
+            "relation": "uses_medium"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1956",
+    "title": "migrtaion",
+    "old": [],
+    "new": [
+      {
+        "id": "internet_art",
+        "trace": {
+          "visible_features": [
+            "broken_words",
+            "screen_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "appropriation",
+        "trace": {
+          "visible_features": [
+            "screen_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [
+            "screen_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1973",
+    "title": "GTX",
+    "old": [],
+    "new": [
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "curved_shell"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "v2_form",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "curved_shell"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "sculpture",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1974",
+    "title": "Gaussian-Quadratic",
+    "old": [],
+    "new": [
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane",
+            "plotted_line"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "diagram"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "abstract-art",
+            "relation": "inverse_related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-1989",
+    "title": "Ansichten eines Bauern – Bedrohung I",
+    "old": [],
+    "new": [
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [
+            "rendered_scene"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_vision",
+        "trace": {
+          "visible_features": [
+            "rendered_scene"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2043",
+    "title": "Sculpturing a Peace Monument",
+    "old": [
+      "digital_art",
+      "v2_police"
+    ],
+    "new": [
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [
+            "game_interface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "digital"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "street_scene"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_ruin",
+        "trace": {
+          "visible_features": [
+            "concrete_block"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2045",
+    "title": "Liquid Views",
+    "old": [],
+    "new": [
+      {
+        "id": "interactive-art",
+        "trace": {
+          "visible_features": [
+            "screen_face",
+            "touch_surface",
+            "viewer_present"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "relational_aesthetics",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "relational_aesthetics",
+        "trace": {
+          "visible_features": [
+            "viewer_present"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "interactive-art",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "v2_cyber2",
+        "trace": {
+          "visible_features": [
+            "touch_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "interactive-art",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2056",
+    "title": "Lichtblitz [alternativer Titel: mosstrut zkm]",
+    "old": [],
+    "new": [
+      {
+        "id": "kinetic-art",
+        "trace": {
+          "visible_features": [
+            "hanging_structure",
+            "light_array"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "digital_art",
+        "trace": {
+          "visible_features": [
+            "light_array"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "industrial_hall"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0150",
+    "title": "Untitled (A Correct Chart of Hispaniola with the Windward Passage)",
+    "old": [],
+    "new": [
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "map_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "collage",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "overlaid_shapes"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_crop"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0172",
+    "title": "Untitled (Vessel)",
+    "old": [],
+    "new": [
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "curved_shell",
+            "vessel"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "vessel"
+          ],
+          "graph_path": {
+            "via": "v2_form",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "curved_shell"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "sculpture",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "burnished_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "v2_form",
+            "relation": "inverse_related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0193",
+    "title": "Fenetre, Eastlake Greens, San Diego",
+    "old": [],
+    "new": [
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "wood_frame"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0210",
+    "title": "Paradise for a Tourist Brochure",
+    "old": [],
+    "new": [
+      {
+        "id": "photomontage",
+        "trace": {
+          "visible_features": [
+            "overlaid_words"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "collage",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "printed_pages"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "collage",
+        "trace": {
+          "visible_features": [
+            "printed_pages"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0249",
+    "title": "Badge of Honor",
+    "old": [],
+    "new": [
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "double_portrait"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "frame_sequence"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0250",
+    "title": "The Elevated Wetlands",
+    "old": [],
+    "new": [
+      {
+        "id": "environmental_art",
+        "trace": {
+          "visible_features": [
+            "plant_matter",
+            "raised_container"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "outdoor_ground"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "land_art",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "arte_povera",
+        "trace": {
+          "visible_features": [
+            "plant_matter"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0286",
+    "title": "Panorama of Mount Lu",
+    "old": [],
+    "new": [
+      {
+        "id": "testimony_witnessing",
+        "trace": {
+          "visible_features": [
+            "inscription"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_grief2",
+        "trace": {
+          "visible_features": [
+            "inscription"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-0293",
+    "title": "Yarla Jukurrpa (Bush Potato Dreaming), a painting",
+    "old": [
+      "v2_condition",
+      "performance",
+      "conceptual_art"
+    ],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "painting"
+          ],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "concentric_lines"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_condition",
+        "trace": {
+          "visible_features": [],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "painting"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3041",
+    "title": "Controlled Series",
+    "old": [],
+    "new": [
+      {
+        "id": "assemblage",
+        "trace": {
+          "visible_features": [
+            "boxes",
+            "floor_object"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "readymade",
+        "trace": {
+          "visible_features": [
+            "boxes"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "assemblage",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3043",
+    "title": "Dollah Jawa",
+    "old": [],
+    "new": [
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "archival_photo",
+            "family_portrait"
+          ],
+          "catalog_features": [
+            "archival_photo"
+          ],
+          "catalog_source": "https://www.singaporeartmuseum.sg/about/our-collection/dollah-jawa",
+          "query_terms": [],
+          "graph_path": {
+            "via": "individual_collective_memory",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "individual_collective_memory",
+        "trace": {
+          "visible_features": [
+            "archival_photo",
+            "family_portrait"
+          ],
+          "catalog_features": [
+            "archival_photo"
+          ],
+          "catalog_source": "https://www.singaporeartmuseum.sg/about/our-collection/dollah-jawa",
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "testimony_witnessing",
+        "trace": {
+          "visible_features": [
+            "archival_photo"
+          ],
+          "catalog_features": [
+            "archival_photo"
+          ],
+          "catalog_source": "https://www.singaporeartmuseum.sg/about/our-collection/dollah-jawa",
+          "query_terms": [],
+          "graph_path": {
+            "via": "archive",
+            "relation": "compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3044",
+    "title": "Elephant Utopia",
+    "old": [],
+    "new": [
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane",
+            "grid_layout"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "op-art",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane",
+            "wall_pattern"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "abstract-art",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "grid_layout",
+            "wall_pattern"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3047",
+    "title": "Hut Tep Soda Chan",
+    "old": [],
+    "new": [
+      {
+        "id": "feminist_art",
+        "trace": {
+          "visible_features": [
+            "garment"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "assemblage",
+        "trace": {
+          "visible_features": [
+            "furnished_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "collage",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "printed_pages"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3049",
+    "title": "Illusion",
+    "old": [],
+    "new": [
+      {
+        "id": "feminist_art",
+        "trace": {
+          "visible_features": [
+            "garment"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "identity_politics",
+        "trace": {
+          "visible_features": [
+            "masked_face"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3052",
+    "title": "Life Circuit",
+    "old": [
+      "environmental_ethics"
+    ],
+    "new": [
+      {
+        "id": "v2_cyber2",
+        "trace": {
+          "visible_features": [
+            "camera_monitor",
+            "wearable_device"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "video",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_crop",
+            "wearable_device"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "video",
+        "trace": {
+          "visible_features": [
+            "camera_monitor"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "circuit"
+          ],
+          "graph_path": {
+            "via": "v2_cyber2",
+            "relation": "inverse_compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3064",
+    "title": "reconstructing an exodus history: boat trajectories, ports of first asylum and resettlement countries",
+    "old": [
+      "v2_pain3",
+      "v2_hk",
+      "v2_global2"
+    ],
+    "new": [
+      {
+        "id": "v2_diaspora",
+        "trace": {
+          "visible_features": [
+            "map_surface",
+            "route_lines"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_disp2",
+        "trace": {
+          "visible_features": [
+            "map_surface",
+            "route_lines"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "migration_borders",
+        "trace": {
+          "visible_features": [
+            "route_lines"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3080",
+    "title": "World Class Society",
+    "old": [
+      "v2_conscious",
+      "labor_capital"
+    ],
+    "new": [
+      {
+        "id": "performance",
+        "trace": {
+          "visible_features": [
+            "body_action",
+            "frame_sequence"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "body-art",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "body-art",
+        "trace": {
+          "visible_features": [
+            "body_action"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "performance",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "front_pose"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "documentary-photography",
+            "relation": "compare"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2598",
+    "title": "Serie Venecia 19",
+    "old": [],
+    "new": [
+      {
+        "id": "kinetic-art",
+        "trace": {
+          "visible_features": [
+            "articulated_components",
+            "hanging_structure"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "metal_frame"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2608",
+    "title": "Groc",
+    "old": [],
+    "new": [
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "folded_paper",
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "relief",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "relief",
+        "trace": {
+          "visible_features": [
+            "folded_paper",
+            "raised_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "monochrome",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "raised_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "monochrome",
+            "relation": "related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2614",
+    "title": "Réserve de Suisses morts",
+    "old": [],
+    "new": [
+      {
+        "id": "conceptual_art",
+        "trace": {
+          "visible_features": [
+            "repeated_units"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "readymade",
+        "trace": {
+          "visible_features": [
+            "boxes"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "conceptual_art",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "exhibition_room"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2680",
+    "title": "The Soft Cube",
+    "old": [],
+    "new": [
+      {
+        "id": "monochrome",
+        "trace": {
+          "visible_features": [
+            "limited_palette"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "v2_form",
+            "relation": "inverse_related"
+          }
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "geometric_object"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "monochrome",
+            "relation": "related"
+          }
+        }
+      },
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "display_case"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2692",
+    "title": "S.T. Sèrie: \"Máscara\"",
+    "old": [],
+    "new": [
+      {
+        "id": "arte_povera",
+        "trace": {
+          "visible_features": [
+            "rope"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-2710",
+    "title": "París",
+    "old": [],
+    "new": [
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "face_closeup"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "abstract-art",
+        "trace": {
+          "visible_features": [
+            "overlaid_shapes"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "collage",
+        "trace": {
+          "visible_features": [
+            "overlaid_shapes"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3082",
+    "title": "Apenas depois da chuva",
+    "old": [],
+    "new": [
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "shoreline",
+            "water_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "land_art",
+        "trace": {
+          "visible_features": [
+            "water_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "site-specific",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "sculpture",
+        "trace": {
+          "visible_features": [
+            "metal_frame"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3095",
+    "title": "De lama lâmina (video)",
+    "old": [
+      "v2_vision",
+      "performance"
+    ],
+    "new": [
+      {
+        "id": "documentary-photography",
+        "trace": {
+          "visible_features": [
+            "street_scene"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "arte_povera",
+        "trace": {
+          "visible_features": [
+            "plant_matter"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "environmental_art",
+        "trace": {
+          "visible_features": [
+            "plant_matter"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3098",
+    "title": "Marcados",
+    "old": [],
+    "new": [
+      {
+        "id": "archive",
+        "trace": {
+          "visible_features": [
+            "numbered_portraits",
+            "photo_sequence"
+          ],
+          "catalog_features": [
+            "administrative_record",
+            "numbered_portraits"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/eixo-curatorial-3/",
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "portrait",
+        "trace": {
+          "visible_features": [
+            "front_pose",
+            "numbered_portraits"
+          ],
+          "catalog_features": [
+            "numbered_portraits"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/eixo-curatorial-3/",
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "privacy_surveillance",
+        "trace": {
+          "visible_features": [
+            "numbered_portraits"
+          ],
+          "catalog_features": [
+            "administrative_record",
+            "numbered_portraits"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/eixo-curatorial-3/",
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3100",
+    "title": "Forty Part Motet",
+    "old": [
+      "relational_aesthetics",
+      "internet_art"
+    ],
+    "new": [
+      {
+        "id": "sound-art",
+        "trace": {
+          "visible_features": [
+            "bench",
+            "speaker_array"
+          ],
+          "catalog_features": [
+            "multichannel_sound",
+            "speaker_array"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/forty-part-motet-janet-cardiff/",
+          "query_terms": [
+            "motet"
+          ],
+          "graph_path": {
+            "via": "installation",
+            "relation": "inverse_uses_medium"
+          }
+        }
+      },
+      {
+        "id": "installation",
+        "trace": {
+          "visible_features": [
+            "bench",
+            "exhibition_room",
+            "speaker_array"
+          ],
+          "catalog_features": [
+            "speaker_array"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/forty-part-motet-janet-cardiff/",
+          "query_terms": [],
+          "graph_path": {
+            "via": "sound-art",
+            "relation": "uses_medium"
+          }
+        }
+      },
+      {
+        "id": "relational_aesthetics",
+        "trace": {
+          "visible_features": [
+            "bench"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [
+            "part"
+          ],
+          "graph_path": null
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3128",
+    "title": "Piscina",
+    "old": [],
+    "new": [
+      {
+        "id": "land_art",
+        "trace": {
+          "visible_features": [
+            "outdoor_ground",
+            "water_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "site-specific",
+            "relation": "compare"
+          }
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "outdoor_ground",
+            "water_surface"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "land_art",
+            "relation": "inverse_compare"
+          }
+        }
+      },
+      {
+        "id": "op-art",
+        "trace": {
+          "visible_features": [
+            "geometric_plane"
+          ],
+          "catalog_features": [],
+          "catalog_source": null,
+          "query_terms": [],
+          "graph_path": {
+            "via": "abstract-art",
+            "relation": "inverse_related"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "work": "CA-3137",
+    "title": "The Mahogany Pavilion (Mobile Architecture nº1)",
+    "old": [
+      "v2_hk"
+    ],
+    "new": [
+      {
+        "id": "environmental_art",
+        "trace": {
+          "visible_features": [
+            "plant_matter"
+          ],
+          "catalog_features": [
+            "timber_transport"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/the-mahogany-pavilion-simon-starling/",
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "site-specific",
+        "trace": {
+          "visible_features": [
+            "inverted_boat"
+          ],
+          "catalog_features": [
+            "inverted_boat"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/the-mahogany-pavilion-simon-starling/",
+          "query_terms": [],
+          "graph_path": null
+        }
+      },
+      {
+        "id": "v2_form",
+        "trace": {
+          "visible_features": [
+            "inverted_boat"
+          ],
+          "catalog_features": [
+            "inverted_boat"
+          ],
+          "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/the-mahogany-pavilion-simon-starling/",
+          "query_terms": [],
+          "graph_path": null
+        }
+      }
+    ]
+  }
+]

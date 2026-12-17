@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "\"Jalta, Ukraine, July 30, 1993,\" from Beach Portraits",
+    "artist": "Rineke Dijkstra",
+    "year": "1993",
+    "visual_description": "Three individuals stand on a pebbly beach. The person on the left wears a patterned dress, the middle one in a light blue floral dress, and the right one in a white and orange patterned shirt and shorts. The background is a calm sea under an overcast sky."
+  },
+  "image_sha256": "24d413a76625549e43920076e7d0d8df335b6650a9172e09d56f4229c668dd75",
+  "retrieved": [
+    {
+      "id": "migration_borders",
+      "title": "Immigration: borders, exclusion, citizenship, refugees and sovereignty",
+      "text": "Immigration generally concerns moving to another country for an indefinite stay, distinct from brief visits. Philosophical disputes concern states' rights to exclude and individuals' claims to admission or movement. Refugee protection, family reunion, labor recruitment and irregular migration introduce different obligations and vulnerabilities. The entry presents competing arguments rather than a single settled solution. Border crossing alone does not establish that a person is a refugee or in exile.",
+      "source": "https://plato.stanford.edu/entries/immigration/",
+      "status": "source_checked",
+      "similarity": 0.100867
+    },
+    {
+      "id": "v2_trauma2",
+      "title": "Trauma and its aftermath",
+      "text": "In psychology, trauma refers to an overwhelming experience with enduring effects on a person's sense of safety or functioning. In a work of testimony, distinguish the narrated event from its aftermath, such as an account of recurring distress. A violent scene can document what happened while leaving the psychological effects on a particular person unknown.",
+      "source": "https://dictionary.apa.org/trauma",
+      "status": "source_checked",
+      "similarity": 0.081645
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.081408
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:26.426501Z",
+    "message": {
+      "role": "assistant",
+      "content": "Three individuals stand on a pebbly beach. The person on the left wears a patterned dress, the middle one in a light blue floral dress, and the right one in a white and orange patterned shirt and shorts. The background is a calm sea under an overcast sky."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1758446208,
+    "load_duration": 5495708,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1136966000,
+    "eval_count": 59,
+    "eval_duration": 580595000
+  }
+}

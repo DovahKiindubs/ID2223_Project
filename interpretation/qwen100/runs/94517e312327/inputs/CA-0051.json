@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Bataille Monument",
+    "artist": "Thomas Hirschhorn",
+    "year": "2002",
+    "visual_description": "A golden horse sculpture with water spouting from its mouth. Children play around it. Background includes buildings, trees, and a clear sky."
+  },
+  "image_sha256": "bdd82ffbc1e64569196b762e92d49132e08acae93a72b3229a59f7f27653c582",
+  "retrieved": [
+    {
+      "id": "v2_toxicity",
+      "title": "Toxicity, lead and delayed injury",
+      "text": "Lead illustrates how a toxic exposure may have lasting effects even when immediate symptoms are not obvious. Children are especially vulnerable to developmental harm. In interpreting works about industrial residues, distinguish a material's capacity to cause injury from evidence that a population was exposed. Neither the identity of a substance nor its dose can be established from its color in a photograph.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+      "status": "source_checked",
+      "similarity": 0.104524
+    },
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "status": "source_checked",
+      "similarity": 0.103416
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.079873
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:09.3487Z",
+    "message": {
+      "role": "assistant",
+      "content": "A golden horse sculpture with water spouting from its mouth. Children play around it. Background includes buildings, trees, and a clear sky."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1464002583,
+    "load_duration": 2253708,
+    "prompt_eval_count": 1095,
+    "prompt_eval_duration": 1131287000,
+    "eval_count": 29,
+    "eval_duration": 310579000
+  }
+}

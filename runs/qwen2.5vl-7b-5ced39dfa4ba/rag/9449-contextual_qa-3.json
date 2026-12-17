@@ -1,0 +1,57 @@
+{
+  "id": "9449-contextual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Portrait of Caroline Murat, Queen of Naples",
+    "question": "when the painting was rediscovered?",
+    "catalog_evidence": {
+      "creator": [
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "inception": [
+        "1814"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Neoclassicism"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Caroline Bonaparte",
+        "dress",
+        "table",
+        "window",
+        "curtain",
+        "Gulf of Naples",
+        "Mount Vesuvius"
+      ],
+      "main subject": [
+        "Caroline Bonaparte"
+      ]
+    }
+  },
+  "image_sha256": "3c4e324ea3061c40372ebce117048b07f0bca75c355a2c2b347f42823bb4a8a7",
+  "source": "https://www.wikidata.org/wiki/Q37755726",
+  "answer": "1814",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:21.850687Z",
+    "message": {
+      "role": "assistant",
+      "content": "1814"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 198820584,
+    "load_duration": 3564209,
+    "prompt_eval_count": 1283,
+    "prompt_eval_duration": 105867000,
+    "eval_count": 5,
+    "eval_duration": 69755000
+  }
+}

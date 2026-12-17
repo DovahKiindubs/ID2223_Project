@@ -1,0 +1,28 @@
+{
+  "id": "14247-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Bayswater Omnibus",
+    "question": "is there a bag?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "af9dee4420ada7013a487c6ee07bc6758fd56f2919f0c2df8d77ca1b1aef615b",
+  "source": null,
+  "answer": "unknown",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:08.711251Z",
+    "message": {
+      "role": "assistant",
+      "content": "unknown"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 77974292,
+    "load_duration": 4115625,
+    "prompt_eval_count": 1184,
+    "prompt_eval_duration": 45900000,
+    "eval_count": 2,
+    "eval_duration": 9687000
+  }
+}

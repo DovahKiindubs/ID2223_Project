@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Les Grands Ensembles (The Housing Projects)",
+    "artist": "Pierre Huyghe",
+    "year": "1994/2001",
+    "visual_description": "Three tall buildings in a foggy, snowy night. Trees without leaves. Streetlights. Windows illuminated. Dark, moody atmosphere."
+  },
+  "image_sha256": "3687e33f1f8fd633da893bc84be6ca0239f551ebd4062d302a13f74640337399",
+  "retrieved": [
+    {
+      "id": "v2_exile3",
+      "title": "Exile, banishment and continued absence",
+      "text": "Exile can involve formal banishment or a prolonged absence from a homeland under compelling circumstances. Its legal consequences have differed across historical settings. An account of a prohibited or dangerous return supports a different reading from an account of voluntary travel. A map showing departure, by itself, leaves that distinction open.",
+      "source": "https://en.wikipedia.org/wiki/Exile",
+      "status": "source_checked",
+      "similarity": 0.112768
+    },
+    {
+      "id": "social_practice",
+      "title": "Socially engaged practice: community, collaboration, care and pedagogy",
+      "text": "Socially engaged practice involves people and communities through collaboration, debate or social interaction. Participation can be the material of the work, with the collaborative process as important as, or more important than, a resulting object. Projects may connect to education, activism or efforts to improve local conditions. Such work often requires sustained relationships with a community. Neither a group photograph nor the artist's stated good intentions demonstrates the quality of participation.",
+      "source": "https://www.tate.org.uk/art/art-terms/s/socially-engaged-practice",
+      "status": "source_checked",
+      "similarity": 0.093637
+    },
+    {
+      "id": "v2_grief2",
+      "title": "Loss, mourning and bereavement",
+      "text": "Loss may be the event around which a memorial is organized. Grief describes a response, and bereavement denotes the period following the death of someone close. A public ritual can commemorate a death without revealing how any one participant feels. Evidence such as a dedication can establish whose absence the work marks.",
+      "source": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-pdq",
+      "status": "source_checked",
+      "similarity": 0.053589
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:24.636568Z",
+    "message": {
+      "role": "assistant",
+      "content": "Three tall buildings in a foggy, snowy night. Trees without leaves. Streetlights. Windows illuminated. Dark, moody atmosphere."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1384415833,
+    "load_duration": 2798500,
+    "prompt_eval_count": 1105,
+    "prompt_eval_duration": 1096976000,
+    "eval_count": 28,
+    "eval_duration": 261827999
+  }
+}

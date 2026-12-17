@@ -1,0 +1,77 @@
+{
+  "id": "3795-visual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Portrait of Bia de' Medici",
+    "question": "what is the color of her hair?",
+    "catalog_evidence": {
+      "creator": [
+        "Bronzino"
+      ],
+      "inception": [
+        "1540s (qualified date)"
+      ],
+      "collection": [
+        "Uffizi Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "panel"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Bia de' Medici"
+      ],
+      "main subject": [
+        "Bia de' Medici"
+      ]
+    }
+  },
+  "image_sha256": "37f27d8fe6e6bd8890d1243b8104ca2277c160aea8184c6d44e6149e985ba92f",
+  "source": "https://www.wikidata.org/wiki/Q3937472",
+  "answer": "blonde",
+  "raw": {
+    "created_at": 1797441794,
+    "id": "resp_03AaJ_4S4brBX70gAAAAB9aFaGAQLzkCa2vtgg4wCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "blonde"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4THQrBX70gAAAAB9aFaGAQK_16wwGKEhowCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 701,
+      "output_tokens": 2,
+      "total_tokens": 703,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

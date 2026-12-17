@@ -1,0 +1,45 @@
+{
+  "work": "CA-0250",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "a79edd12f4e4a4b9169eabf1a045d0bf9d2e15fb048c6a5cad0333a22ea86b9a",
+  "source_ids": [
+    "v2_form",
+    "v2_precarity",
+    "colonial_domination"
+  ],
+  "answer": {
+    "interpretation": "The image depicts concrete structures resembling animal shapes, possibly bears, situated in a grassy area with trees and a lamppost in the background. The structures are large and appear to be part of a public art installation. The forms are organic and blend with the natural environment, suggesting a theme of nature and possibly wildlife conservation or a celebration of the natural world.",
+    "I": 2,
+    "B": 3,
+    "M": 1,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:07:01.84455Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts concrete structures resembling animal shapes, possibly bears, situated in a grassy area with trees and a lamppost in the background. The structures are large and appear to be part of a public art installation. The forms are organic and blend with the natural environment, suggesting a theme of nature and possibly wildlife conservation or a celebration of the natural world.\",\n  \"I\": 2,\n  \"B\": 3,\n  \"M\": 1,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 3,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5890231583,
+    "load_duration": 3736458,
+    "prompt_eval_count": 2290,
+    "prompt_eval_duration": 2421158000,
+    "eval_count": 179,
+    "eval_duration": 3418905000
+  },
+  "format_retry": 0
+}

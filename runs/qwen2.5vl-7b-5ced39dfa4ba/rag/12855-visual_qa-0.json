@@ -1,0 +1,64 @@
+{
+  "id": "12855-visual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "what is the sitting man playing?",
+    "catalog_evidence": {
+      "creator": [
+        "Henri Fantin-Latour"
+      ],
+      "inception": [
+        "1885"
+      ],
+      "collection": [
+        "Musée d'Orsay"
+      ],
+      "location": [
+        "Musée d'Orsay"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art",
+        "portrait",
+        "group portrait"
+      ],
+      "depicts": [
+        "Emmanuel Chabrier",
+        "Adolphe Jullien",
+        "Edmond Maître",
+        "Antoine Lascoux",
+        "Vincent d'Indy",
+        "Amédée Pigeon",
+        "man",
+        "hat",
+        "smoking",
+        "magistrate",
+        "museum",
+        "musician"
+      ]
+    }
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": "https://www.wikidata.org/wiki/Q2873059",
+  "answer": "piano",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:27.831139Z",
+    "message": {
+      "role": "assistant",
+      "content": "piano"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 229836084,
+    "load_duration": 1568667,
+    "prompt_eval_count": 1320,
+    "prompt_eval_duration": 180439000,
+    "eval_count": 3,
+    "eval_duration": 35241000
+  }
+}

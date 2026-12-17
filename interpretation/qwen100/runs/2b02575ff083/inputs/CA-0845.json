@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "The Holy Artwork",
+    "artist": "Christian Jankowski",
+    "year": "2001"
+  },
+  "query": "The Holy Artwork Christian Jankowski",
+  "image_sha256": "e0b303c3f3d5445d249237a87f5ec34020f61416e2f288670aeef5b313917e9e",
+  "retrieved": []
+}

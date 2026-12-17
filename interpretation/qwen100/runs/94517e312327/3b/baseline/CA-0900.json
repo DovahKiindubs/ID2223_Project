@@ -1,0 +1,40 @@
+{
+  "work": "CA-0900",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "41acec4f6161ae9f2351b6ab4d6278bb2dc76d020d5d943542bc13c198236dad",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a woman standing against a pink background, wearing a brown off-the-shoulder top and a green skirt. Her hands are in her pockets, and she has short, gray hair. The woman's posture and the simplicity of the background suggest a focus on her figure and the minimalistic nature of the scene. The use of a solid color background and the lack of additional elements or context might imply a focus on the subject's identity and the physicality of the figure. The simplicity of the attire and the neutral background could also suggest a commentary on the universality of the subject or a critique of the superficiality of modern life.",
+    "I": 2,
+    "B": 3,
+    "M": 1,
+    "P": 1,
+    "C": 1,
+    "G": 1,
+    "V": 1,
+    "A": 1,
+    "T": 1,
+    "E": 1,
+    "O": 1,
+    "N": 1,
+    "F": 1,
+    "S": 1
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:04.226594Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The image depicts a woman standing against a pink background, wearing a brown off-the-shoulder top and a green skirt. Her hands are in her pockets, and she has short, gray hair. The woman's posture and the simplicity of the background suggest a focus on her figure and the minimalistic nature of the scene. The use of a solid color background and the lack of additional elements or context might imply a focus on the subject's identity and the physicality of the figure. The simplicity of the attire and the neutral background could also suggest a commentary on the universality of the subject or a critique of the superficiality of modern life.\", \"I\": 2, \"B\": 3, \"M\": 1, \"P\": 1, \"C\": 1, \"G\": 1, \"V\": 1, \"A\": 1, \"T\": 1, \"E\": 1, \"O\": 1, \"N\": 1, \"F\": 1, \"S\": 1 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3574090958,
+    "load_duration": 2583667,
+    "prompt_eval_count": 2013,
+    "prompt_eval_duration": 1285005000,
+    "eval_count": 223,
+    "eval_duration": 2260625000
+  }
+}

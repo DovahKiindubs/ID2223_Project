@@ -1,0 +1,28 @@
+{
+  "id": "8859-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Comtesse de la Châtre",
+    "question": "what is the color of her book?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "12301062eeb01b1287c16b9b4ba8071310d752131cf889d8922f0e071331c489",
+  "source": null,
+  "answer": "red",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:48.580101Z",
+    "message": {
+      "role": "assistant",
+      "content": "red"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 75873167,
+    "load_duration": 2902667,
+    "prompt_eval_count": 1209,
+    "prompt_eval_duration": 46571000,
+    "eval_count": 2,
+    "eval_duration": 9666000
+  }
+}

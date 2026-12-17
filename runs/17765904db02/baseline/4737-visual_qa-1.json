@@ -1,0 +1,54 @@
+{
+  "id": "4737-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "what is his nose made of?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": null,
+  "answer": "Pear",
+  "raw": {
+    "created_at": 1797441757,
+    "id": "resp_03AaJ_4J43rBVFoQAAAAB9aFaGAQK4t03cyb_SCQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Pear"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4KDfrBVFoQAAAAB9aFaGAQKb8g3iVfo9LQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 648,
+      "output_tokens": 1,
+      "total_tokens": 649,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

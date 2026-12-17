@@ -1,0 +1,43 @@
+{
+  "work": "CA-0909",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "cd01b1a0aa8a82db8f236d2b58c9dc8f1f12a7dea5993861797a91e64a42d304",
+  "source_ids": [
+    "op-art",
+    "conceptual_art",
+    "digital_art"
+  ],
+  "answer": {
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T23:29:17.707441Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 4, \"N\": 0, \"F\": 4, \"S\": 0}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3820570792,
+    "load_duration": 1874292,
+    "prompt_eval_count": 2273,
+    "prompt_eval_duration": 2246236000,
+    "eval_count": 85,
+    "eval_duration": 1550057000
+  }
+}

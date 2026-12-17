@@ -1,0 +1,45 @@
+{
+  "work": "CA-1293",
+  "arm": "rag",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "69bc39e42053cf22e4977c1dabb8f402760b45d6a6e029eb6dc23f9f1b43f1a1",
+  "source_ids": [
+    "feminist_art",
+    "conceptual_art",
+    "v2_trauma2"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a large crowd gathered on a stone wall, with some individuals kneeling and others standing. Police officers in uniforms are positioned behind the crowd, suggesting a controlled or monitored situation. The backdrop features tall buildings with various signs and advertisements, indicating an urban setting. The scene appears to be a public gathering or protest, possibly related to social or political issues, given the presence of police and the large number of people. The image captures a moment of collective action or demonstration, with the crowd's density and the police's presence highlighting the tension and significance of the event.",
+    "I": 3,
+    "B": 3,
+    "M": 3,
+    "P": 3,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T19:54:03.871327Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a large crowd gathered on a stone wall, with some individuals kneeling and others standing. Police officers in uniforms are positioned behind the crowd, suggesting a controlled or monitored situation. The backdrop features tall buildings with various signs and advertisements, indicating an urban setting. The scene appears to be a public gathering or protest, possibly related to social or political issues, given the presence of police and the large number of people. The image captures a moment of collective action or demonstration, with the crowd's density and the police's presence highlighting the tension and significance of the event.\",\n  \"I\": 3,\n  \"B\": 3,\n  \"M\": 3,\n  \"P\": 3,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 3,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6246410917,
+    "load_duration": 2577834,
+    "prompt_eval_count": 2381,
+    "prompt_eval_duration": 2138449999,
+    "eval_count": 221,
+    "eval_duration": 4076060000
+  },
+  "format_retry": 0
+}

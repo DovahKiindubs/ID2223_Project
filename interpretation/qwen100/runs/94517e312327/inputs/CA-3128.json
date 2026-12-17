@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Piscina",
+    "artist": "Jorge Macchi",
+    "year": "2009",
+    "visual_description": "A rectangular pool with a white cover sits on a grassy lawn. Surrounding the pool is lush greenery, including trees and bushes. In the background, a mountain range and a partly cloudy sky are visible."
+  },
+  "image_sha256": "3cecafce79ebbf481c94f6108a14bde6a95385f801a7d080fe3c3a9609db2238",
+  "retrieved": [
+    {
+      "id": "v2_pollution",
+      "title": "Air pollution and pathways of exposure",
+      "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+      "source": "https://www.who.int/health-topics/air-pollution",
+      "status": "source_checked",
+      "similarity": 0.126222
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.087844
+    },
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "status": "source_checked",
+      "similarity": 0.071446
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:14.326301Z",
+    "message": {
+      "role": "assistant",
+      "content": "A rectangular pool with a white cover sits on a grassy lawn. Surrounding the pool is lush greenery, including trees and bushes. In the background, a mountain range and a partly cloudy sky are visible."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1635708750,
+    "load_duration": 4814833,
+    "prompt_eval_count": 1130,
+    "prompt_eval_duration": 1190520000,
+    "eval_count": 44,
+    "eval_duration": 417235000
+  }
+}

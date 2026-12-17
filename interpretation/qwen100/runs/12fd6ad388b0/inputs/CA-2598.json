@@ -1,0 +1,44 @@
+{
+  "fields": {
+    "title": "Serie Venecia 19",
+    "artist": "Ángel Ferrant",
+    "year": "1960"
+  },
+  "query": "Serie Venecia 19 Ángel Ferrant",
+  "image_sha256": "779624efb2be2ba6fb03e9010c436929a2526bb0189279b95b75984edf4d0f3a",
+  "retrieved": [
+    {
+      "id": "kinetic-art",
+      "title": "Kinetic art / 运动机构、空气与时间变化",
+      "text": "动态艺术使实际运动参与作品的外观和持续时间。动力可以来自电机，也可以来自空气流动；转轴、吊点和部件之间的间隙提示它们可能怎样移动。静态照片只能显示一个状态，不能单凭形状确认运动频率、是否由观众触发，或是否存在闭环控制。视觉错觉造成的运动感是另一个机制。",
+      "source": "https://www.tate.org.uk/art/art-terms/k/kinetic-art",
+      "score": 8.7134,
+      "trace": {
+        "visible_features": [
+          "articulated_components",
+          "hanging_structure"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "metal_frame"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

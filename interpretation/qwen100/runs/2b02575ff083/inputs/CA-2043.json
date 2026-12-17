@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "Sculpturing a Peace Monument",
+    "artist": "Total Refusal – Digital Disarmament (Michael Stumpf, Leonhard Müllner und Robin Klengel)",
+    "year": "2018"
+  },
+  "query": "Sculpturing a Peace Monument Total Refusal – Digital Disarmament (Michael Stumpf, Leonhard Müllner und Robin Klengel)",
+  "image_sha256": "99cf5c2748fb0cd7ba66c19fd77870ecf64d4d23d8b7c336674d9bd13da1b0d0",
+  "retrieved": [
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "status": "source_checked",
+      "similarity": 0.23878
+    },
+    {
+      "id": "v2_police",
+      "title": "Policing mobility under South African pass laws",
+      "text": "South African pass laws made identification and employment documents instruments for regulating Black residents' movement. Under apartheid a missing pass could lead to arrest. Organized resistance included refusal to carry passes. This history explains how a photograph, register or official stamp can acquire coercive force through police enforcement. Connecting a particular document to that system requires its place, date and function.",
+      "source": "https://sahistory.org.za/article/pass-laws-south-africa-1800-1994",
+      "status": "source_checked",
+      "similarity": 0.100561
+    }
+  ]
+}

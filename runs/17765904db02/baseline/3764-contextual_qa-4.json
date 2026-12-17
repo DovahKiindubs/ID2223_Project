@@ -1,0 +1,54 @@
+{
+  "id": "3764-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Venus of Urbino",
+    "question": "what the figure's pose is based on?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "22bf2c3323b058a3369a79a826dc979aaa9790b99d021855e3a0b03dca14e4c6",
+  "source": null,
+  "answer": "Giorgione's Sleeping Venus",
+  "raw": {
+    "created_at": 1797441425,
+    "id": "resp_03AaJ_241xrBdYowAAAAB9aFaGAQIqdnoMvu4vVgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Giorgione's Sleeping Venus"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_25AbrBdYowAAAAB9aFaGAQJltXZPQibWQgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 535,
+      "output_tokens": 7,
+      "total_tokens": 542,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

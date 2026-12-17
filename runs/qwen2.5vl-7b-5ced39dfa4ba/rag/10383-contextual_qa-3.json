@@ -1,0 +1,68 @@
+{
+  "id": "10383-contextual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "The Return of the Dove to the Ark",
+    "question": "what is the figure Millais wants to include originally in the painting ?",
+    "catalog_evidence": {
+      "creator": [
+        "John Everett Millais"
+      ],
+      "inception": [
+        "1851"
+      ],
+      "collection": [
+        "Ashmolean Museum"
+      ],
+      "location": [
+        "Ashmolean Museum"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Pre-Raphaelite Brotherhood"
+      ],
+      "genre": [
+        "religious art"
+      ],
+      "depicts": [
+        "Noah's Ark",
+        "woman",
+        "standing",
+        "dress",
+        "blond hair",
+        "waist-length hair",
+        "ponytail",
+        "dove",
+        "olive branch",
+        "kiss",
+        "turtledove",
+        "straw"
+      ],
+      "main subject": [
+        "Wives aboard Noah's Ark"
+      ]
+    }
+  },
+  "image_sha256": "aa8260bd91198358261bf660654a588f80a7ec8efa03fc56957f595c01b0b02f",
+  "source": "https://www.wikidata.org/wiki/Q465894",
+  "answer": "Noah's Ark",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:52:37.467943Z",
+    "message": {
+      "role": "assistant",
+      "content": "Noah's Ark"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1696148458,
+    "load_duration": 2784833,
+    "prompt_eval_count": 1341,
+    "prompt_eval_duration": 1608333000,
+    "eval_count": 5,
+    "eval_duration": 69927000
+  }
+}

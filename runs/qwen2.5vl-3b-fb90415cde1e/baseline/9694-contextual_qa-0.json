@@ -1,0 +1,28 @@
+{
+  "id": "9694-contextual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Artist in His Museum",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "4a7de2a0e1e5782216f52dc8b96abc8c42f61aebf4d9dd56ce0d5efa71a49d54",
+  "source": null,
+  "answer": "John Vanderlyn",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:08.248324Z",
+    "message": {
+      "role": "assistant",
+      "content": "John Vanderlyn"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 95704084,
+    "load_duration": 3974250,
+    "prompt_eval_count": 1169,
+    "prompt_eval_duration": 45490000,
+    "eval_count": 4,
+    "eval_duration": 27918000
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "title": "The Mahogany Pavilion (Mobile Architecture nº1)",
+    "artist": "Simon Starling",
+    "year": "2004"
+  },
+  "query": "The Mahogany Pavilion (Mobile Architecture nº1) Simon Starling",
+  "image_sha256": "40ae6389a403670f23b1bb087002240a4c1a01a4fc6d73b402608787947e106c",
+  "retrieved": [
+    {
+      "id": "environmental_art",
+      "title": "Environmental art: natural and urban environments, social and political issues",
+      "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+      "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+      "score": 6.6763,
+      "trace": {
+        "visible_features": [
+          "plant_matter"
+        ],
+        "catalog_features": [
+          "timber_transport"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/the-mahogany-pavilion-simon-starling/",
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 6.6763,
+      "trace": {
+        "visible_features": [
+          "inverted_boat"
+        ],
+        "catalog_features": [
+          "inverted_boat"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/the-mahogany-pavilion-simon-starling/",
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "score": 6.6763,
+      "trace": {
+        "visible_features": [
+          "inverted_boat"
+        ],
+        "catalog_features": [
+          "inverted_boat"
+        ],
+        "catalog_source": "https://www.inhotim.org.br/en/item-do-acervo/the-mahogany-pavilion-simon-starling/",
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Metro-Goldwyn-Mayer",
+    "artist": "Jack Goldstein",
+    "year": "1975"
+  },
+  "query": "Metro-Goldwyn-Mayer Jack Goldstein",
+  "image_sha256": "b8b1adeaaa9b0656965c41cfed8e8ed8e1852105cae740b3ac2482c2def54a2d",
+  "retrieved": []
+}

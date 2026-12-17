@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Shapolsky et al.",
+    "artist": "Hans Haacke",
+    "year": "1971"
+  },
+  "query": "Shapolsky et al. Hans Haacke",
+  "image_sha256": "3f736d78cd28de3f2a35337cb27c0e75b1c4908d98b0bce34705934c39a1e3f8",
+  "retrieved": []
+}

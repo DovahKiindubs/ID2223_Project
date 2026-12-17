@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "Monk (Mönch)",
+    "artist": "Katharina Fritsch",
+    "year": "1997/99"
+  },
+  "query": "Monk (Mönch) Katharina Fritsch",
+  "image_sha256": "5f916ea7e644c0601e032be711f318043d9627d313616f8ac483607aed1cd2ba",
+  "retrieved": [
+    {
+      "id": "monochrome",
+      "title": "Monochrome / 单色表面与可见差异",
+      "text": "单色作品可借明度、密度、光泽和厚度产生差异。一个几乎相同的色域中，轻微叠层、折痕或磨光处可能比颜色名称更重要。也要辨别是作品限制了色彩，还是记录照片采用黑白摄影。由形式进一步推断精神性或纯粹性时，需要另有历史或创作材料支持。",
+      "source": "https://www.tate.org.uk/art/art-terms/m/monochrome",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "limited_palette"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "portrait",
+      "title": "Portrait / 肖像中的姿态、观看者与地位",
+      "text": "肖像通过身体朝向、衣着、视点、尺度和背景塑造人物的公共形象。低视点和昂首姿态可能来自权力肖像的惯例；同一姿态换到另一位模特身上，意义可能改变。单人特写也可以只研究光照、轮廓或相似性。应区别人物自我呈现、作者的构图决定与观者猜测的人物心理。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/portrait",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "standing_figure"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "cast_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

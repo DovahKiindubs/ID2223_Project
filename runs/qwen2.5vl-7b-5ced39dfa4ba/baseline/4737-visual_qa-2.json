@@ -1,0 +1,28 @@
+{
+  "id": "4737-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Vertumnus",
+    "question": "are there any flowers ?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "2d1fec490485b07f34e8e1fada765562611f87faf25d122f5ee998aeb12f34ea",
+  "source": null,
+  "answer": "yes",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:27.462557Z",
+    "message": {
+      "role": "assistant",
+      "content": "yes"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 131491833,
+    "load_duration": 4160042,
+    "prompt_eval_count": 1238,
+    "prompt_eval_duration": 84533000,
+    "eval_count": 2,
+    "eval_duration": 17705000
+  }
+}

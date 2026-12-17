@@ -1,0 +1,54 @@
+{
+  "id": "6226-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Charles I with M. de St Antoine",
+    "question": "how many people are in the image?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "8ae70e64540a2d58ddd5780c36c775c2fb7497a9f6e4157542826d1841695896",
+  "source": null,
+  "answer": "2",
+  "raw": {
+    "created_at": 1797441449,
+    "id": "resp_03AaJ_2-njrBVdtwAAAAB9aFaGAQEBlNTiLRH9IwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "2"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2-yyrBVdtwAAAAB9aFaGAQHzK9bbbsMZJQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 604,
+      "output_tokens": 1,
+      "total_tokens": 605,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

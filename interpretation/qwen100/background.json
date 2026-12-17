@@ -1,0 +1,408 @@
+[
+  {
+    "id": "activist_art",
+    "title": "Activist art: resistance, political action and community agency",
+    "text": "Activist art aims to intervene in political or social arrangements rather than only depict them. Tate describes artists addressing cultural power structures and working with individuals or communities, often in public settings. Its relation to action distinguishes it from an image that merely illustrates a political topic. Evidence of an intervention, its participants and the situation it addresses is important when evaluating activist claims.",
+    "source": "https://www.tate.org.uk/art/art-terms/a/activist-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "ai_ethics",
+    "title": "AI ethics: data, surveillance, automated decisions and human control",
+    "text": "AI ethics examines privacy, autonomy, automated decisions, human-machine relations, employment and wider social effects. Data-intensive systems may enable surveillance, targeted influence and commercial exploitation of behavioral information. These problems concern socio-technical arrangements, not just a technical artifact. An assessment should identify who gathers data, who decides, and who benefits or loses control. The use of computation alone is insufficient evidence that a work concerns AI or criticizes surveillance.",
+    "source": "https://plato.stanford.edu/entries/ethics-ai/",
+    "status": "source_checked"
+  },
+  {
+    "id": "appropriation",
+    "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+    "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+    "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+    "status": "source_checked"
+  },
+  {
+    "id": "arte_povera",
+    "title": "Arte povera: everyday materials, materiality and commercial value",
+    "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+    "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+    "status": "source_checked"
+  },
+  {
+    "id": "colonial_domination",
+    "title": "Colonialism and imperialism: domination, settlement and dispossession",
+    "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+    "source": "https://plato.stanford.edu/entries/colonialism/",
+    "status": "source_checked"
+  },
+  {
+    "id": "conceptual_art",
+    "title": "Conceptual art: idea, art object, medium and value",
+    "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+    "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "digital_art",
+    "title": "Digital art: computation, image production, artificial intelligence and interaction",
+    "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+    "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "disability_access",
+    "title": "Disability: bodily difference, social barriers, access and participation",
+    "text": "Medical models locate disability disadvantage principally in bodily or mental conditions. Social models emphasize exclusion produced by environments, institutions and organized activity. Critics argue that a sharp separation between biological impairment and social limitation can obscure their interaction. These competing frameworks help distinguish bodily depiction from an inquiry into access or exclusion. A viewer should not infer an individual's impairment or experience from appearance alone.",
+    "source": "https://plato.stanford.edu/entries/disability/",
+    "status": "source_checked"
+  },
+  {
+    "id": "environmental_art",
+    "title": "Environmental art: natural and urban environments, social and political issues",
+    "text": "Tate describes environmental art as addressing social and political questions about natural or urban environments. The term became established in the late 1960s and is often connected to land art and installation. The relation between a work and environmental issues should be documented, rather than inferred from a landscape, plant or natural material alone. This brief terminology source does not supply scientific evidence about climate change or pollution.",
+    "source": "https://www.tate.org.uk/art/art-terms/e/environmental-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "environmental_ethics",
+    "title": "Environmental ethics: nonhuman value, sustainability and environmental justice",
+    "text": "Environmental ethics considers human moral relationships with environments and nonhuman life. A central distinction is between instrumental value, as a means to another end, and intrinsic value, as an end in itself. Debates connect ecological concerns to sustainability, poverty and the distribution of environmental benefits and harms. Valuing nonhuman entities does not itself prove that they possess agency; those are different questions. These ethical frameworks should not be used as substitutes for scientific claims about particular environmental processes.",
+    "source": "https://plato.stanford.edu/entries/ethics-environmental/",
+    "status": "source_checked"
+  },
+  {
+    "id": "feminist_aesthetics",
+    "title": "Feminist aesthetics: gaze, genius, identity and cultural value",
+    "text": "Feminist aesthetics examines how assumptions about gender shape concepts of art, artists and aesthetic value. It also considers the interaction of gender with sexuality, race, nationality and social position. Accounts of the gaze examine how images position viewers as active observers and depicted subjects as objects of attention; this concerns a structured viewing relationship rather than simply the viewer's biological sex. Critiques of artistic genius and selection practices investigate why recognition has historically been unequal.",
+    "source": "https://plato.stanford.edu/entries/feminism-aesthetics/",
+    "status": "source_checked"
+  },
+  {
+    "id": "feminist_art",
+    "title": "Feminist art: gender, representation, canon and social expectations",
+    "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+    "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "identity_politics",
+    "title": "Identity politics: race, gender, belonging and representation",
+    "text": "Tate places identity politics in an anti-authoritarian political and cultural movement concerned with identity, repression, inequality and injustice, often through marginalized experiences. Its artistic context includes Black civil rights, second-wave feminism and gay and lesbian liberation. Debates concerned what art should be made, for whom, and how a less Western-centered art history could be written. This is a historical account of a movement, not evidence that every depiction of an identifiable person addresses identity politics.",
+    "source": "https://www.tate.org.uk/art/art-terms/i/identity-politics",
+    "status": "source_checked"
+  },
+  {
+    "id": "individual_collective_memory",
+    "title": "Personal and collective memory: recollection, history and external records",
+    "text": "Episodic memory concerns events in a person's own past. Scholarship on collective memory challenges an exclusively individual account by examining social remembering; work on external memory also considers records and environments as parts of remembering practices. These approaches raise distinct questions about whose past is remembered and how it is maintained. An archive is not identical to a memory, and historical knowledge need not be a recollection of personal experience.",
+    "source": "https://plato.stanford.edu/entries/memory/",
+    "status": "source_checked"
+  },
+  {
+    "id": "installation",
+    "title": "Installation art: space, audience, immersion and aesthetic experience",
+    "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+    "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "institutional_critique",
+    "title": "Institutional critique: museums, authority, funding and legitimacy",
+    "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+    "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+    "status": "source_checked"
+  },
+  {
+    "id": "internet_art",
+    "title": "Internet and software art: network, browser, interface and virtuality",
+    "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+    "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "labor_capital",
+    "title": "Marxian analysis: labor, commodity, production, surplus value and class",
+    "text": "In Marx's account, capitalist production advances money to obtain profit, rather than merely exchanging useful objects. His analysis distinguishes workers' labor power from the labor performed and explains surplus value through work beyond that required to reproduce the value of wages. This is an influential theoretical explanation, not a neutral consensus definition of all economic value. An artwork about production, exchange or labor should be related to a documented mechanism rather than read as a critique of capitalism solely because it is sold.",
+    "source": "https://plato.stanford.edu/entries/marx/",
+    "status": "source_checked"
+  },
+  {
+    "id": "land_art",
+    "title": "Land art: earthworks, landscape, site, photographs and maps",
+    "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+    "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "migration_borders",
+    "title": "Immigration: borders, exclusion, citizenship, refugees and sovereignty",
+    "text": "Immigration generally concerns moving to another country for an indefinite stay, distinct from brief visits. Philosophical disputes concern states' rights to exclude and individuals' claims to admission or movement. Refugee protection, family reunion, labor recruitment and irregular migration introduce different obligations and vulnerabilities. The entry presents competing arguments rather than a single settled solution. Border crossing alone does not establish that a person is a refugee or in exile.",
+    "source": "https://plato.stanford.edu/entries/immigration/",
+    "status": "source_checked"
+  },
+  {
+    "id": "performance",
+    "title": "Performance art: body, action, presence and documentation",
+    "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+    "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "postcolonial_art",
+    "title": "Postcolonial art: colonialism, national identity, race and cultural hierarchy",
+    "text": "Postcolonial art responds to the cultural and human consequences of colonial rule. The term is not limited to a date after political independence: it also concerns continuing forms of knowledge, hierarchy and identity produced through domination and exploitation. National culture, race, land and the relationship between colonizer and colonized can therefore be relevant. Postcolonial theory provides interpretive frameworks, but an individual work still requires its own historical evidence.",
+    "source": "https://www.tate.org.uk/art/art-terms/p/postcolonial-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "privacy_surveillance",
+    "title": "Privacy and surveillance: visibility, data profiling, autonomy and public space",
+    "text": "Contemporary privacy debates examine the collection of information about people, monitoring of behavior and the use of profiles for political or commercial purposes. Some accounts connect privacy with democratic freedom and the ability to deliberate without strategic observation. A public activity can therefore still raise surveillance concerns. Ordinary visibility and systematic monitoring are different: interpretation requires evidence of collection, observation, profiling or an asymmetric power relationship.",
+    "source": "https://plato.stanford.edu/entries/privacy/",
+    "status": "source_checked"
+  },
+  {
+    "id": "relational_aesthetics",
+    "title": "Relational aesthetics: human relations, facilitation and interaction",
+    "text": "Nicolas Bourriaud developed relational aesthetics in the 1990s to describe practices beginning from human relationships and their social setting. The artist may act as a facilitator and the encounter among participants may be part of the work. The concept concerns the organization of social relations, not only an object shown to a group of people. Tate presents this as Bourriaud's account; it should not be treated as a universally accepted claim that participation automatically empowers viewers.",
+    "source": "https://www.tate.org.uk/art/art-terms/r/relational-aesthetics",
+    "status": "source_checked"
+  },
+  {
+    "id": "social_practice",
+    "title": "Socially engaged practice: community, collaboration, care and pedagogy",
+    "text": "Socially engaged practice involves people and communities through collaboration, debate or social interaction. Participation can be the material of the work, with the collaborative process as important as, or more important than, a resulting object. Projects may connect to education, activism or efforts to improve local conditions. Such work often requires sustained relationships with a community. Neither a group photograph nor the artist's stated good intentions demonstrates the quality of participation.",
+    "source": "https://www.tate.org.uk/art/art-terms/s/socially-engaged-practice",
+    "status": "source_checked"
+  },
+  {
+    "id": "testimony_witnessing",
+    "title": "Testimony and witnessing: knowledge, credibility and epistemic injustice",
+    "text": "Testimony is a major route through which people learn about history and one another, but its epistemic role raises questions about trust, justification and credibility. Scholarship also examines injustice when a speaker receives less credibility than they deserve. Eyewitness evidence, moral testimony and aesthetic testimony pose different issues. A work that presents a voice or document should therefore be examined for who is speaking, under what conditions and with what claim to knowledge, rather than assumed to provide unmediated truth.",
+    "source": "https://plato.stanford.edu/entries/testimony-episprob/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_affect3",
+    "title": "Affect, fear and perceived danger",
+    "text": "Accounts of emotion distinguish bodily arousal, whether a feeling is pleasant or unpleasant, and how a situation is appraised. Fear involves a perceived threat that may turn out to be harmless. In a sound installation, a sudden crescendo might be described as a cue for alarm. Establishing that visitors actually felt afraid requires evidence of their responses. This distinction also matters when a work evokes a less specific affect.",
+    "source": "https://plato.stanford.edu/entries/emotion/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_capital",
+    "title": "Cultural capital and recognition in institutions",
+    "text": "In Bourdieu's sociology, cultural knowledge acquired through family and education can confer advantages when institutions recognize it. OpenStax describes how implicit expectations in schools reward familiarity with particular codes. An analogous question in a museum is whose prior knowledge an exhibition assumes. An expensive object alone does not show how learned cultural competencies translate into unequal access.",
+    "source": "https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_censor",
+    "title": "Censorship, removal and public access",
+    "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+    "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_chile",
+    "title": "Chile: public memory, testimony and archival evidence",
+    "text": "Chile's Museo de la Memoria y los Derechos Humanos documents state violations of human rights between 1973 and 1990 and commemorates victims and their families. Its holdings bring oral testimony into relation with legal records, letters, documentary photographs and broadcasts. These materials offer distinct positions from which to reconstruct events. A witness account and an administrative record can refer to the same event while preserving different kinds of evidence.",
+    "source": "https://mmdh.cl/museo",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_condition",
+    "title": "The human condition in existential thought",
+    "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+    "source": "https://plato.stanford.edu/entries/existentialism/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_conscious",
+    "title": "Consciousness and the experiencing subject",
+    "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+    "source": "https://plato.stanford.edu/entries/consciousness/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_consume",
+    "title": "Pop art and the imagery of consumption",
+    "text": "Pop artists drew on mass-produced goods, advertising and popular imagery. In Britain, engagement with American consumer culture often involved the distance of imported images, irony or parody. These contexts help distinguish depicting a commodity from examining the desires and lifestyles organized around it. A prominently repeated brand can call attention to the circulation of its image while leaving the artist's stance ambiguous.",
+    "source": "https://www.tate.org.uk/art/art-terms/p/pop-art",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_cyber2",
+    "title": "Cybernetics, feedback and control",
+    "text": "Cybernetics examines communication and control across living and technical systems. In a feedback loop the consequences of an action return as information affecting subsequent actions. A viewer-responsive installation can be examined by identifying what is sensed, what changes, and whether that change enters the next cycle. A prerecorded loop repeats without necessarily receiving feedback.",
+    "source": "https://asc-cybernetics.org/definitions/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_debt3",
+    "title": "Debt as an obligation between borrower and lender",
+    "text": "A bond illustrates debt as a relationship with a time dimension. An issuer borrows funds and agrees to repay principal at maturity, generally with specified interest payments. In interpreting a financial document displayed as art, identify who owes what to whom and when payment is due. A price or an image of money by itself establishes no such obligation.",
+    "source": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_diaspora",
+    "title": "Diaspora and cultural belonging",
+    "text": "Tate describes diaspora through the cultural experiences of people who migrate and their descendants. In art, ties across places can yield competing accounts of belonging, displacement and how a community represents itself. A diasporic reading gains support when a work engages those ties across generations or places. An artist's birthplace alone gives little evidence about the work's subject.",
+    "source": "https://www.tate.org.uk/art/art-terms/d/diaspora",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_disp2",
+    "title": "Displacement within national borders",
+    "text": "UNHCR describes internal displacement as forced flight from home while remaining within one's country. Conflict, persecution and disasters are among its causes. Both the involuntary character of departure and the border crossed matter. Evidence of uprooting can support a displacement interpretation even when a person's legal status is unknown.",
+    "source": "https://www.unhcr.org/about-unhcr/who-we-protect/internally-displaced-people",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_exile3",
+    "title": "Exile, banishment and continued absence",
+    "text": "Exile can involve formal banishment or a prolonged absence from a homeland under compelling circumstances. Its legal consequences have differed across historical settings. An account of a prohibited or dangerous return supports a different reading from an account of voluntary travel. A map showing departure, by itself, leaves that distinction open.",
+    "source": "https://en.wikipedia.org/wiki/Exile",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_ext4",
+    "title": "Extinction, species loss and geological scale",
+    "text": "Extinction concerns the loss of a species. The Natural History Museum characterizes a mass extinction as a geologically rapid episode in which an exceptionally large fraction of species disappears globally. This scale matters in art about biodiversity. A locally absent plant, an endangered species and a species extinct worldwide mark different kinds of loss.",
+    "source": "https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_form",
+    "title": "Form at the scale of an object and within an image",
+    "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+    "source": "https://www.tate.org.uk/art/art-terms/f/form",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_geo",
+    "title": "Anthropocene in geoscience and cultural analysis",
+    "text": "In 2024 the International Union of Geological Sciences and the International Commission on Stratigraphy approved the rejection of a proposed formal Anthropocene Epoch. Their statement also recognizes the term's continuing use to discuss human impacts on the Earth system. In an artistic context, planetary changes and human agency can be central to the term even when a work makes no stratigraphic claim.",
+    "source": "https://stratigraphy.org/news/152",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_global2",
+    "title": "Globalization and relations across distance",
+    "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+    "source": "https://plato.stanford.edu/entries/globalization/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_grief2",
+    "title": "Loss, mourning and bereavement",
+    "text": "Loss may be the event around which a memorial is organized. Grief describes a response, and bereavement denotes the period following the death of someone close. A public ritual can commemorate a death without revealing how any one participant feels. Evidence such as a dedication can establish whose absence the work marks.",
+    "source": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-pdq",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_hk",
+    "title": "Hong Kong visual culture across media",
+    "text": "M+ in Hong Kong brings visual art, design, architecture, moving image and Hong Kong visual culture into a common collecting remit for the twentieth and twenty-first centuries. This institutional framing is useful when a collection juxtaposes a design object and a moving-image installation. Their placement in the same museum does not erase the differences in how they were produced or viewed.",
+    "source": "https://www.mplus.org.hk/en/about/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_hospitality",
+    "title": "Hospitality, welcome and the host's power",
+    "text": "Derrida's account of hospitality examines a tension between an unrestricted welcome and the power to set conditions on entry. Asking for papers or deciding who may cross a threshold makes that power visible. In participatory art, an invitation, its eligibility rules and the ability to refuse can shape the encounter as much as what happens once a guest enters.",
+    "source": "https://plato.stanford.edu/entries/derrida/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_lux3",
+    "title": "Luxury, adornment and restrictions of rank",
+    "text": "The V&A describes medieval European jewellery in a hierarchy of rank, with precious metals and gemstones worn by nobles and simpler materials common among lower ranks. Adornment could also carry protective meaning. Luxury can therefore concern socially restricted access to materials as well as display. A contemporary imitation of a jewel may invoke this distinction without itself being expensive.",
+    "source": "https://www.vam.ac.uk/articles/a-history-of-jewellery",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_nostalgia",
+    "title": "Nostalgia for a place or time",
+    "text": "Nostalgia involves longing for an earlier condition remembered as better, or a place to which one feels attached. An artist can use old recordings to express such longing, to criticize the period they recall, or simply to document it. The distinction turns on how that past is valued in the work.",
+    "source": "https://dictionary.apa.org/nostalgia",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_pain3",
+    "title": "Pain and the limits of visible evidence",
+    "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+    "source": "https://plato.stanford.edu/entries/pain/",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_police",
+    "title": "Policing mobility under South African pass laws",
+    "text": "South African pass laws made identification and employment documents instruments for regulating Black residents' movement. Under apartheid a missing pass could lead to arrest. Organized resistance included refusal to carry passes. This history explains how a photograph, register or official stamp can acquire coercive force through police enforcement. Connecting a particular document to that system requires its place, date and function.",
+    "source": "https://sahistory.org.za/article/pass-laws-south-africa-1800-1994",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_pollution",
+    "title": "Air pollution and pathways of exposure",
+    "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+    "source": "https://www.who.int/health-topics/air-pollution",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_precarity",
+    "title": "Non-standard employment and income security",
+    "text": "The ILO distinguishes temporary work, on-call work, employment through multiple parties and dependent self-employment. These arrangements pose different questions about income security. For a project on precarity, useful evidence includes who can cancel a shift, who bears the loss of earnings, and how far ahead a worker can plan. A contractual category alone cannot establish the degree of insecurity.",
+    "source": "https://www.ilo.org/topics-and-sectors/non-standard-forms-employment",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_ruin",
+    "title": "Ruins, picturesque decay and abrupt destruction",
+    "text": "Artists have used ruins for mourning, picturesque pleasure, satire and speculation about catastrophe. Tate's historical survey distinguishes slow weathering from sudden destruction and traces later reinterpretations of picturesque conventions. In an image of a disused industrial site, evidence of abandonment supports a reading about decay. A claim about war, nostalgia or the cause of closure needs further context.",
+    "source": "https://www.tate.org.uk/whats-on/tate-britain/ruin-lust",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_sing",
+    "title": "Southeast Asian contemporary art and public collections",
+    "text": "Singapore Art Museum describes its collecting and exhibition program from a Southeast Asian perspective. It presents contemporary work across several venues and uses public programs to connect collections with audiences. This offers a regional example of how collecting, exhibition sites and programming shape public encounters with contemporary art. An institutional mission provides context for those choices but cannot determine a particular artist's intention.",
+    "source": "https://www.singaporeartmuseum.sg/about",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_toxicity",
+    "title": "Toxicity, lead and delayed injury",
+    "text": "Lead illustrates how a toxic exposure may have lasting effects even when immediate symptoms are not obvious. Children are especially vulnerable to developmental harm. In interpreting works about industrial residues, distinguish a material's capacity to cause injury from evidence that a population was exposed. Neither the identity of a substance nor its dose can be established from its color in a photograph.",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_trauma2",
+    "title": "Trauma and its aftermath",
+    "text": "In psychology, trauma refers to an overwhelming experience with enduring effects on a person's sense of safety or functioning. In a work of testimony, distinguish the narrated event from its aftermath, such as an account of recurring distress. A violent scene can document what happened while leaving the psychological effects on a particular person unknown.",
+    "source": "https://dictionary.apa.org/trauma",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_viol2",
+    "title": "Structural violence and unequal exposure to harm",
+    "text": "Farmer and colleagues use structural violence to explain how durable political and economic arrangements expose groups to preventable harm. In their clinical context, inequalities can operate through access to treatment. Applied to art, the question is which rule or distribution of resources produces injury and for whom. A depiction of suffering may raise this question without identifying a mechanism.",
+    "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0030449",
+    "status": "source_checked"
+  },
+  {
+    "id": "v2_vision",
+    "title": "Machine vision and making images actionable",
+    "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+    "source": "https://www.ibm.com/think/topics/computer-vision",
+    "status": "source_checked"
+  },
+  {
+    "id": "war_ethical_distinctions",
+    "title": "War and violence: justification, conduct, civilian harm and proportionality",
+    "text": "Ethical analysis distinguishes the justification of going to war from the evaluation of actions within war. Debates concern civilian protection, necessity and proportionality, while traditionalist and revisionist accounts disagree about important moral permissions. A picture of conflict does not resolve those debates or establish who is responsible. Interpretation should distinguish depicting violence, witnessing its effects and endorsing a particular use of force. This card supplies theoretical distinctions, not evidence about a specific conflict.",
+    "source": "https://plato.stanford.edu/entries/war/",
+    "status": "source_checked"
+  }
+]

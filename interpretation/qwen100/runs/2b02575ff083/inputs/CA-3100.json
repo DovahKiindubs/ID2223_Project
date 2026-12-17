@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "Forty Part Motet",
+    "artist": "Janet Cardiff",
+    "year": "2001"
+  },
+  "query": "Forty Part Motet Janet Cardiff",
+  "image_sha256": "cbf088854efe35062d818300be241956dc7f67c684f9689635fff364b78d5f5e",
+  "retrieved": [
+    {
+      "id": "relational_aesthetics",
+      "title": "Relational aesthetics: human relations, facilitation and interaction",
+      "text": "Nicolas Bourriaud developed relational aesthetics in the 1990s to describe practices beginning from human relationships and their social setting. The artist may act as a facilitator and the encounter among participants may be part of the work. The concept concerns the organization of social relations, not only an object shown to a group of people. Tate presents this as Bourriaud's account; it should not be treated as a universally accepted claim that participation automatically empowers viewers.",
+      "source": "https://www.tate.org.uk/art/art-terms/r/relational-aesthetics",
+      "status": "source_checked",
+      "similarity": 0.141152
+    },
+    {
+      "id": "internet_art",
+      "title": "Internet and software art: network, browser, interface and virtuality",
+      "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+      "status": "source_checked",
+      "similarity": 0.131181
+    }
+  ]
+}

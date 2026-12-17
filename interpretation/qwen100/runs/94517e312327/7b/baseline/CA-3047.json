@@ -1,0 +1,41 @@
+{
+  "work": "CA-3047",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "3b6f7c7a4e85a3d9e36ef581866bb34c3fd71690452c655564552baede9f7636",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "This image depicts a small, lived-in room with a pink hammock, a bed, a table, chairs, and various items such as books, a TV, and a fan. The room appears to be a personal space, possibly a home or a studio, with a mix of modern and traditional elements. The presence of the hammock and the bed suggests a focus on comfort and relaxation, while the books and TV indicate a space for leisure and entertainment. The overall atmosphere is cozy and intimate, with a sense of personal history and daily life captured in the room's arrangement and decor.",
+    "I": 3,
+    "B": 3,
+    "M": 2,
+    "P": 1,
+    "C": 1,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 3,
+    "N": 1,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:16:39.023566Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"This image depicts a small, lived-in room with a pink hammock, a bed, a table, chairs, and various items such as books, a TV, and a fan. The room appears to be a personal space, possibly a home or a studio, with a mix of modern and traditional elements. The presence of the hammock and the bed suggests a focus on comfort and relaxation, while the books and TV indicate a space for leisure and entertainment. The overall atmosphere is cozy and intimate, with a sense of personal history and daily life captured in the room's arrangement and decor.\",\n  \"I\": 3,\n  \"B\": 3,\n  \"M\": 2,\n  \"P\": 1,\n  \"C\": 1,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 3,\n  \"N\": 1,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6718491333,
+    "load_duration": 3630666,
+    "prompt_eval_count": 2038,
+    "prompt_eval_duration": 2203045000,
+    "eval_count": 225,
+    "eval_duration": 4462062000
+  },
+  "format_retry": 0
+}

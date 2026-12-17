@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "The Soft Cube",
+    "artist": "James Lee Byars",
+    "year": "1986"
+  },
+  "query": "The Soft Cube James Lee Byars",
+  "image_sha256": "881ebd8d2575da8b345da1d03162e9e4a2fc81f4931f1dd250818519192bfefb",
+  "retrieved": []
+}

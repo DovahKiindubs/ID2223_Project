@@ -1,0 +1,40 @@
+{
+  "work": "CA-1211",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "b550284a2d8c6e7d7f3e08d898f7f03a210b9aabf9410eae9df5f077cf653c7e",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a room with scattered papers, metal frames, stools, and tables. Two bookcases with books, a projection screen, and a window with a view of a city. The room appears to be a space for reading and studying, possibly a library or a study area.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:48:21.162039Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The image depicts a room with scattered papers, metal frames, stools, and tables. Two bookcases with books, a projection screen, and a window with a view of a city. The room appears to be a space for reading and studying, possibly a library or a study area.\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3288918042,
+    "load_duration": 3028375,
+    "prompt_eval_count": 2065,
+    "prompt_eval_duration": 1575130000,
+    "eval_count": 151,
+    "eval_duration": 1689021000
+  }
+}

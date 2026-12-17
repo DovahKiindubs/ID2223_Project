@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Silueta Series",
+    "artist": "Ana Mendieta",
+    "year": "1976",
+    "visual_description": "A person lies on the ground, partially covered by white flowers and greenery. They are surrounded by stone walls and rocks, with a narrow opening above them."
+  },
+  "image_sha256": "3b2ca9121f79e783a4198819296e603a0ff0eead44dca59a3b9b8993461bc54b",
+  "retrieved": [
+    {
+      "id": "activist_art",
+      "title": "Activist art: resistance, political action and community agency",
+      "text": "Activist art aims to intervene in political or social arrangements rather than only depict them. Tate describes artists addressing cultural power structures and working with individuals or communities, often in public settings. Its relation to action distinguishes it from an image that merely illustrates a political topic. Evidence of an intervention, its participants and the situation it addresses is important when evaluating activist claims.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/activist-art",
+      "status": "source_checked",
+      "similarity": 0.11481
+    },
+    {
+      "id": "v2_trauma2",
+      "title": "Trauma and its aftermath",
+      "text": "In psychology, trauma refers to an overwhelming experience with enduring effects on a person's sense of safety or functioning. In a work of testimony, distinguish the narrated event from its aftermath, such as an account of recurring distress. A violent scene can document what happened while leaving the psychological effects on a particular person unknown.",
+      "source": "https://dictionary.apa.org/trauma",
+      "status": "source_checked",
+      "similarity": 0.107734
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.107119
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:45.180115Z",
+    "message": {
+      "role": "assistant",
+      "content": "A person lies on the ground, partially covered by white flowers and greenery. They are surrounded by stone walls and rocks, with a narrow opening above them."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1492424792,
+    "load_duration": 4681667,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1113811000,
+    "eval_count": 33,
+    "eval_duration": 343844000
+  }
+}

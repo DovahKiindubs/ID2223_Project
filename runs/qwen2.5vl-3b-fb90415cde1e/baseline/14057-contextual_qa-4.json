@@ -1,0 +1,28 @@
+{
+  "id": "14057-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Le Lit",
+    "question": "what the painting is often interpreted depicting as?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "801a92fcf06e9c93be8d690696527af4ff439e649da5eb12d17bb2f41f156655",
+  "source": null,
+  "answer": "Sleeping",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:07.104734Z",
+    "message": {
+      "role": "assistant",
+      "content": "Sleeping"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 66810916,
+    "load_duration": 4521041,
+    "prompt_eval_count": 1204,
+    "prompt_eval_duration": 23060000,
+    "eval_count": 3,
+    "eval_duration": 18842000
+  }
+}

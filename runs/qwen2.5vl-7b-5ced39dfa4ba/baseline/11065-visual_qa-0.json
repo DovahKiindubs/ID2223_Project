@@ -1,0 +1,28 @@
+{
+  "id": "11065-visual_qa-0",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Medea",
+    "question": "what is she wearing on her neck?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7afcea6a6df6f55cb5c256ada6c3f09b37d5d591fa6a786aba007768974d6463",
+  "source": null,
+  "answer": "necklace",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:04.219358Z",
+    "message": {
+      "role": "assistant",
+      "content": "necklace"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 148872250,
+    "load_duration": 5382458,
+    "prompt_eval_count": 1277,
+    "prompt_eval_duration": 84783000,
+    "eval_count": 3,
+    "eval_duration": 35241000
+  }
+}

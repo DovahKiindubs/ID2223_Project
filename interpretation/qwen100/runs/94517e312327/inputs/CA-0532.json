@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Albino",
+    "artist": "Marlene Dumas",
+    "year": "1986",
+    "visual_description": "A face painted in white with a hint of blue, eyes wide open, lips closed, and dark hair. The background is a gradient of light to dark green."
+  },
+  "image_sha256": "b9243e829534428ee60518048f99f7c759c14bd00aa8662cad5f12daedd9dad4",
+  "retrieved": [
+    {
+      "id": "v2_exile3",
+      "title": "Exile, banishment and continued absence",
+      "text": "Exile can involve formal banishment or a prolonged absence from a homeland under compelling circumstances. Its legal consequences have differed across historical settings. An account of a prohibited or dangerous return supports a different reading from an account of voluntary travel. A map showing departure, by itself, leaves that distinction open.",
+      "source": "https://en.wikipedia.org/wiki/Exile",
+      "status": "source_checked",
+      "similarity": 0.105419
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.093428
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.086624
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:18.550472Z",
+    "message": {
+      "role": "assistant",
+      "content": "A face painted in white with a hint of blue, eyes wide open, lips closed, and dark hair. The background is a gradient of light to dark green."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1457882166,
+    "load_duration": 2032666,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1102972000,
+    "eval_count": 34,
+    "eval_duration": 337275000
+  }
+}

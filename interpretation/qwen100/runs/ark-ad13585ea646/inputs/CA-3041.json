@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "Controlled Series",
+    "artist": "Po Po",
+    "year": "1991-1997 (remade 2015)"
+  },
+  "query": "Controlled Series Po Po",
+  "image_sha256": "8142c9859295a4f1ff775704a5e7a49b5c3a6a5c3d8c9cabb7547d1db17de8c0",
+  "retrieved": [
+    {
+      "id": "assemblage",
+      "title": "Assemblage / 现成部件的拼装与原有用途",
+      "text": "拼装把彼此异质的实体放在同一结构中。部件原先的用途可能仍然可辨，例如招牌字母还保留商业字体，家居物件仍指向日常使用。新组合可以让这些用途相互冲突。分析时应分别指出旧功能、物件在新结构中的位置，以及组合是否允许触摸、进入或操作。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/assemblage",
+      "score": 6.6845,
+      "trace": {
+        "visible_features": [
+          "boxes",
+          "floor_object"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "repeated_units"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "readymade",
+      "title": "Readymade / 现成品、选择与展示情境",
+      "text": "现成品把选择、命名和重新安置日用品变成创作决定。原功能有时清晰可见，但展台、标题和制作归属改变了观众被邀请做的事。需要检查物件是直接取用、重新加工还是专门仿制；三者外观可能近似，对作者身份、劳动和制度条件的含义却不同。",
+      "source": "https://www.tate.org.uk/art/art-terms/r/readymade",
+      "score": 4.0108,
+      "trace": {
+        "visible_features": [
+          "boxes"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "assemblage",
+          "relation": "related"
+        }
+      }
+    }
+  ]
+}

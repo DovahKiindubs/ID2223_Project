@@ -1,0 +1,54 @@
+{
+  "id": "12855-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "how many people are sitting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "2",
+  "raw": {
+    "created_at": 1797441781,
+    "id": "resp_03AaJ_4PyJrBW2nwAAAAB9aFaGAQJ0ec9FliyC1QCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "2"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4P7OrBW2nwAAAAB9aFaGAQKaXBlzF8VeWgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 338,
+      "output_tokens": 1,
+      "total_tokens": 339,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "París",
+    "artist": "August Puig",
+    "year": "1950",
+    "visual_description": "A colorful, abstract fish with yellow, green, and orange hues swims in a blue and orange background. The fish has a black dot on its head and a red dot on its body. The background features white, wavy lines and dots."
+  },
+  "image_sha256": "9e9b9baac6ba93fec92ab43653653d1d49946288de53b5dde87794787cb0d0a1",
+  "retrieved": [
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.100181
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.085858
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.069016
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:06.328975Z",
+    "message": {
+      "role": "assistant",
+      "content": "A colorful, abstract fish with yellow, green, and orange hues swims in a blue and orange background. The fish has a black dot on its head and a red dot on its body. The background features white, wavy lines and dots."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1660399375,
+    "load_duration": 5627417,
+    "prompt_eval_count": 1128,
+    "prompt_eval_duration": 1141636000,
+    "eval_count": 50,
+    "eval_duration": 479653000
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Untitled",
+    "artist": "Guillermo Kuitca",
+    "year": "1995",
+    "visual_description": "A white, pixelated structure with a grid-like pattern, supported by four black legs, set against a blue background."
+  },
+  "image_sha256": "1f4894f99af78bed59cddd2057218eb49b812522e3d67ed2b19544c8084760d2",
+  "retrieved": [
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.081278
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.074248
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.068841
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:27.819826Z",
+    "message": {
+      "role": "assistant",
+      "content": "A white, pixelated structure with a grid-like pattern, supported by four black legs, set against a blue background."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1380192167,
+    "load_duration": 2786042,
+    "prompt_eval_count": 1128,
+    "prompt_eval_duration": 1131300000,
+    "eval_count": 25,
+    "eval_duration": 230582000
+  }
+}

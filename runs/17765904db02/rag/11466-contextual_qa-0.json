@@ -1,0 +1,91 @@
+{
+  "id": "11466-contextual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1874"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "realism",
+        "Impressionism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "man",
+        "boat",
+        "Seine",
+        "Argenteuil",
+        "woman",
+        "sailboat",
+        "sail",
+        "rope",
+        "straw hat",
+        "headdress",
+        "tiller"
+      ]
+    }
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": "https://www.wikidata.org/wiki/Q15290965",
+  "answer": "Édouard Manet",
+  "raw": {
+    "created_at": 1797441760,
+    "id": "resp_03AaJ_4KiJrBXwowAAAAB9aFaGAQLVSOnX22dB_wCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Édouard Manet"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4KuIrBXwowAAAAB9aFaGAQIN4vMB3xzg-gCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 670,
+      "output_tokens": 5,
+      "total_tokens": 675,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

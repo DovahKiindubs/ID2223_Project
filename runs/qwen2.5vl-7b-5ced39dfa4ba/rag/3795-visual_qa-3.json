@@ -1,0 +1,51 @@
+{
+  "id": "3795-visual_qa-3",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Portrait of Bia de' Medici",
+    "question": "where is she sitting on?",
+    "catalog_evidence": {
+      "creator": [
+        "Bronzino"
+      ],
+      "inception": [
+        "1540s (qualified date)"
+      ],
+      "collection": [
+        "Uffizi Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "panel"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Bia de' Medici"
+      ],
+      "main subject": [
+        "Bia de' Medici"
+      ]
+    }
+  },
+  "image_sha256": "37f27d8fe6e6bd8890d1243b8104ca2277c160aea8184c6d44e6149e985ba92f",
+  "source": "https://www.wikidata.org/wiki/Q3937472",
+  "answer": "chair",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:52:43.333016Z",
+    "message": {
+      "role": "assistant",
+      "content": "chair"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 137260291,
+    "load_duration": 3696375,
+    "prompt_eval_count": 1269,
+    "prompt_eval_duration": 97518000,
+    "eval_count": 2,
+    "eval_duration": 17856000
+  }
+}

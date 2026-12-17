@@ -1,0 +1,63 @@
+{
+  "id": "11038-contextual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Regatta at Sainte-Adresse",
+    "question": "who spent the summer of 1867 with  Monet?",
+    "catalog_evidence": {
+      "creator": [
+        "Claude Monet"
+      ],
+      "inception": [
+        "1867"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Impressionism"
+      ],
+      "genre": [
+        "marine art"
+      ],
+      "depicts": [
+        "Sainte-Adresse",
+        "boat",
+        "sailboat",
+        "beach",
+        "man",
+        "woman",
+        "parasol",
+        "church building",
+        "cloud",
+        "marine art"
+      ]
+    }
+  },
+  "image_sha256": "c9607b3f9658c8c9d4f2e609cc689412ef9daeaf88a5c09b64e8cff125c354b5",
+  "source": "https://www.wikidata.org/wiki/Q734082",
+  "answer": "Edouard Manet",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:02.951913Z",
+    "message": {
+      "role": "assistant",
+      "content": "Edouard Manet"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 218466166,
+    "load_duration": 3271333,
+    "prompt_eval_count": 1313,
+    "prompt_eval_duration": 106917000,
+    "eval_count": 6,
+    "eval_duration": 86950000
+  }
+}

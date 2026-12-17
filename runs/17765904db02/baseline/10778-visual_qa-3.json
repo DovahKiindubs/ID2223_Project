@@ -1,0 +1,54 @@
+{
+  "id": "10778-visual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "what the woman in the foreground is wearing on her feet?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": null,
+  "answer": "Slippers",
+  "raw": {
+    "created_at": 1797441660,
+    "id": "resp_03AaJ_3yITrBXUEgAAAAB9aFaGAQH7TyKboYi3aACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Slippers"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3ySOrBXUEgAAAAB9aFaGAQFlnhLrZYyewQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 511,
+      "output_tokens": 3,
+      "total_tokens": 514,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "12728-contextual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Bathers at Asnières",
+    "question": "how do the jury replies when he applied the painting?",
+    "catalog_evidence": {
+      "creator": [
+        "Georges Seurat"
+      ],
+      "inception": [
+        "1884"
+      ],
+      "collection": [
+        "National Gallery"
+      ],
+      "location": [
+        "Post-Impressionism: French Painting 1850–1900 - room 44"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Neo-impressionism"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "bathing",
+        "Asnières-sur-Seine"
+      ]
+    }
+  },
+  "image_sha256": "f0fa6baa9b604127c94c30df23691aafdc2ef3a06a375f5971b8e4336414b259",
+  "source": "https://www.wikidata.org/wiki/Q1090837",
+  "answer": "Rejected",
+  "raw": {
+    "created_at": 1797441635,
+    "id": "resp_03AaJ_3sGXrBkdCgAAAAB9aFaGAQGbL7rU0KbhHgCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Rejected"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3sP4rBkdCgAAAAB9aFaGAQE-J_pR9DcBrACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 607,
+      "output_tokens": 2,
+      "total_tokens": 609,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

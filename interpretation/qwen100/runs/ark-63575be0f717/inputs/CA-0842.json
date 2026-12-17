@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "title": "Metro-Goldwyn-Mayer",
+    "artist": "Jack Goldstein",
+    "year": "1975"
+  },
+  "query": "Metro-Goldwyn-Mayer Jack Goldstein",
+  "image_sha256": "b8b1adeaaa9b0656965c41cfed8e8ed8e1852105cae740b3ac2482c2def54a2d",
+  "retrieved": [
+    {
+      "id": "video",
+      "title": "Video / 录像、回路与展陈",
+      "text": "录像可以保存已经结束的行动，也可以把正在发生的事情送回展厅。两种情形有不同的时间关系。观察摄像机、监视器、被摄对象的位置，再判断它们能否构成同一回路。一帧画面通常无法独立证明播放是实时还是预录。多屏展览还需考虑各屏同时发声或先后亮起时，观者会走向哪里。",
+      "source": "https://www.tate.org.uk/art/art-terms/v/video",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "frame_still"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "appropriation",
+      "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+      "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "logo_frame"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_consume",
+      "title": "Pop art and the imagery of consumption",
+      "text": "Pop artists drew on mass-produced goods, advertising and popular imagery. In Britain, engagement with American consumer culture often involved the distance of imported images, irony or parody. These contexts help distinguish depicting a commodity from examining the desires and lifestyles organized around it. A prominently repeated brand can call attention to the circulation of its image while leaving the artist's stance ambiguous.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/pop-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "logo_frame"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

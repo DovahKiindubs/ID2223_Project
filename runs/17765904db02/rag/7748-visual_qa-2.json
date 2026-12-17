@@ -1,0 +1,79 @@
+{
+  "id": "7748-visual_qa-2",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "what is inside the basket?",
+    "catalog_evidence": {
+      "creator": [
+        "Pieter de Hooch"
+      ],
+      "inception": [
+        "1663",
+        "1660s"
+      ],
+      "collection": [
+        "Wallace Collection"
+      ],
+      "location": [
+        "Wallace Collection"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "genre art"
+      ],
+      "depicts": [
+        "woman",
+        "apple"
+      ]
+    }
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": "https://www.wikidata.org/wiki/Q6025982",
+  "answer": "Apples",
+  "raw": {
+    "created_at": 1797441714,
+    "id": "resp_03AaJ_3_ccrBVWKgAAAAB9aFaGAQIIgKYd24uPlwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Apples"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3_nRrBVWKgAAAAB9aFaGAQJDdRiUwxpVMQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 715,
+      "output_tokens": 2,
+      "total_tokens": 717,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "fields": {
+    "title": "Untitled (A Correct Chart of Hispaniola with the Windward Passage)",
+    "artist": "Firelei Báez",
+    "year": "2020"
+  },
+  "query": "Untitled (A Correct Chart of Hispaniola with the Windward Passage) Firelei Báez",
+  "image_sha256": "d568ce01b4aae7c5393d08dc9df11af49a80bd2b99de85e600b9f1068ae093fd",
+  "retrieved": [
+    {
+      "id": "photomontage",
+      "title": "Photomontage / 摄影蒙太奇与图文编辑",
+      "text": "摄影蒙太奇将分别拍摄的图像剪接到同一图面，使彼此没有共同现场的对象形成新的视觉关系。达达主义和后来的政治图像曾利用这种办法制造反差。区分“照片记录过某件事”和“编排在此表达某种立场”，需检查裁切、尺度冲突、文字覆盖与接缝。政治意图必须有具体线索。",
+      "source": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+      "score": 3.8349,
+      "trace": {
+        "visible_features": [
+          "map_surface"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "collage",
+          "relation": "related"
+        }
+      }
+    },
+    {
+      "id": "abstract-art",
+      "title": "Abstract art / 抽象形式与再现的边界",
+      "text": "抽象艺术既可能从风景、建筑或身体形态简化而来，也可能采用没有外部原型的形和笔迹。可以观察还有哪些线索让人辨认对象，哪些颜色或比例已经独立组织画面。网格、圆形和重复线段并不自动具有同一文化含义，比较应落在具体构图关系上。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/abstract-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "overlaid_shapes"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "body-art",
+      "title": "Body art / 身体作为材料及行动的记录",
+      "text": "身体艺术用行动者的身体作为作品的材料。持续时间、身体接触、重复的姿态和谁有权开始或停止行动，都可能影响解释。表演照片能提供姿势与空间关系，却无法可靠量出疼痛或推断同意。应分清画面中身体的可见状态、行动发生的条件和观众对此的反应。",
+      "source": "https://www.tate.org.uk/art/art-terms/b/body-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "body_crop"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

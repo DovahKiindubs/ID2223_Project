@@ -1,0 +1,62 @@
+{
+  "fields": {
+    "title": "Hut Tep Soda Chan",
+    "artist": "Tith Kanitha",
+    "year": "2011, 2017"
+  },
+  "query": "Hut Tep Soda Chan Tith Kanitha",
+  "image_sha256": "3b6f7c7a4e85a3d9e36ef581866bb34c3fd71690452c655564552baede9f7636",
+  "retrieved": [
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "garment"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "assemblage",
+      "title": "Assemblage / 现成部件的拼装与原有用途",
+      "text": "拼装把彼此异质的实体放在同一结构中。部件原先的用途可能仍然可辨，例如招牌字母还保留商业字体，家居物件仍指向日常使用。新组合可以让这些用途相互冲突。分析时应分别指出旧功能、物件在新结构中的位置，以及组合是否允许触摸、进入或操作。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/assemblage",
+      "score": 3.8349,
+      "trace": {
+        "visible_features": [
+          "furnished_room"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "collage",
+          "relation": "compare"
+        }
+      }
+    },
+    {
+      "id": "archive",
+      "title": "Archive / 档案、陈列与事件留存",
+      "text": "档案可以保存信函、草图、照片、经济记录和影音资料。对转瞬即逝的行动，记录有时成为机构日后能够展示的主要材料。看一组同规格照片时，先分清单件是什么、按何种规则排列、哪些身份信息被保留或删去。连续陈列能建立比较，但盒子和编号也可能只是收纳手段，记忆或监控的判断还要寻找具体使用条件。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/archive",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "printed_pages"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

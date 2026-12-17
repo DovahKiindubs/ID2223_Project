@@ -1,0 +1,28 @@
+{
+  "id": "10778-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "what is the woman in the background holding?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": null,
+  "answer": "flowers",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:17.526535Z",
+    "message": {
+      "role": "assistant",
+      "content": "flowers"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 121718958,
+    "load_duration": 2629958,
+    "prompt_eval_count": 1212,
+    "prompt_eval_duration": 82477000,
+    "eval_count": 2,
+    "eval_duration": 17787000
+  }
+}

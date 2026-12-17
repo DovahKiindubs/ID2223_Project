@@ -1,0 +1,43 @@
+{
+  "fields": {
+    "title": "Illusion",
+    "artist": "Eko Nugroho",
+    "year": "2007"
+  },
+  "query": "Illusion Eko Nugroho",
+  "image_sha256": "d152f4b7cd65c8f113f8556e382e4417c670bd341c37a65b7058cfce4c4834e1",
+  "retrieved": [
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "garment"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "identity_politics",
+      "title": "Identity politics: race, gender, belonging and representation",
+      "text": "Tate places identity politics in an anti-authoritarian political and cultural movement concerned with identity, repression, inequality and injustice, often through marginalized experiences. Its artistic context includes Black civil rights, second-wave feminism and gay and lesbian liberation. Debates concerned what art should be made, for whom, and how a less Western-centered art history could be written. This is a historical account of a movement, not evidence that every depiction of an identifiable person addresses identity politics.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/identity-politics",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "masked_face"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

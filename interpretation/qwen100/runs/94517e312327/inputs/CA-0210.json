@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Paradise for a Tourist Brochure",
+    "artist": "Freddy Rodríguez",
+    "year": "1990",
+    "visual_description": "A blue butterfly with red spots on its wings sits on a collage of newspaper clippings. The background features various texts and images, including a sunflower and a red pin."
+  },
+  "image_sha256": "6f92e68820808512381281e2633f81f169e94923a90b63902a02f3c8126d86da",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.171068
+    },
+    {
+      "id": "appropriation",
+      "title": "Appropriation: pre-existing images, originality, authenticity and authorship",
+      "text": "Appropriation uses pre-existing images or objects, sometimes with little physical alteration. A new setting or claim of authorship can change the meanings associated with familiar material. The practice raises questions about originality, authenticity and authorship. Its interpretation depends on the specific reuse and context; visual resemblance alone does not establish either copying or a critical intention.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/appropriation",
+      "status": "source_checked",
+      "similarity": 0.089383
+    },
+    {
+      "id": "v2_pollution",
+      "title": "Air pollution and pathways of exposure",
+      "text": "Air pollution involves contamination of indoor or outdoor air. Vehicles, combustion and industrial activity can release pollutants including fine particles and gases. For an installation that registers air quality, identify what the instrument measures and where. A visible haze can be relevant imagery, while identifying a particular contaminant or exposure level requires other evidence.",
+      "source": "https://www.who.int/health-topics/air-pollution",
+      "status": "source_checked",
+      "similarity": 0.082779
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:38.334684Z",
+    "message": {
+      "role": "assistant",
+      "content": "A blue butterfly with red spots on its wings sits on a collage of newspaper clippings. The background features various texts and images, including a sunflower and a red pin."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1526066958,
+    "load_duration": 4842458,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1148529000,
+    "eval_count": 37,
+    "eval_duration": 353224000
+  }
+}

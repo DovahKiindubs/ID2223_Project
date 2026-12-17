@@ -1,0 +1,44 @@
+{
+  "work": "CA-1974",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "3f46d9ada93c7433ba6e79c26b4eef93366f99ad5f6190490a2246e0e2eaaf39",
+  "source_ids": [
+    "v2_form",
+    "v2_global2",
+    "institutional_critique"
+  ],
+  "answer": {
+    "interpretation": "This image is an abstract geometric artwork created by A. Michael Noll in 1965. The piece features a vertical structure composed of numerous intersecting and overlapping lines, forming a complex and intricate pattern.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 4,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:45:04.178064Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"This image is an abstract geometric artwork created by A. Michael Noll in 1965. The piece features a vertical structure composed of numerous intersecting and overlapping lines, forming a complex and intricate pattern.\",\n  \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 4, \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2648052000,
+    "load_duration": 3066167,
+    "prompt_eval_count": 2270,
+    "prompt_eval_duration": 1290405000,
+    "eval_count": 137,
+    "eval_duration": 1332224000
+  }
+}

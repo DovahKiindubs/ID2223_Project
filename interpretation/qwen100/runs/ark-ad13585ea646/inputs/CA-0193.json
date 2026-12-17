@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "Fenetre, Eastlake Greens, San Diego",
+    "artist": "Stéphane Couturier",
+    "year": "2001"
+  },
+  "query": "Fenetre, Eastlake Greens, San Diego Stéphane Couturier",
+  "image_sha256": "e423bac4da7a3a2012d9bb1fe282e37dedd3a94c1238278985c3bb12a0b33191",
+  "retrieved": [
+    {
+      "id": "sculpture",
+      "title": "Sculpture / 雕塑形体与制作痕迹",
+      "text": "雕塑可通过减材、塑形、翻铸或构造部件形成。观察表面接缝、支撑点、负空间和底座，先判断是怎样的立体关系，再查媒材记录以支持工艺判断。仅凭表面颜色难以区分涂层、金属和仿金属材料。实心物体也可以借空洞、悬挑或周围阴影来组织观看。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/sculpture",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "wood_frame"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

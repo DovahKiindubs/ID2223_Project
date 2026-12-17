@@ -1,0 +1,28 @@
+{
+  "id": "3795-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Portrait of Bia de' Medici",
+    "question": "where is this painting now?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "37f27d8fe6e6bd8890d1243b8104ca2277c160aea8184c6d44e6149e985ba92f",
+  "source": null,
+  "answer": "National Gallery of Art",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:06.497153Z",
+    "message": {
+      "role": "assistant",
+      "content": "National Gallery of Art"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 103836042,
+    "load_duration": 3051792,
+    "prompt_eval_count": 1198,
+    "prompt_eval_duration": 46449000,
+    "eval_count": 5,
+    "eval_duration": 36737000
+  }
+}

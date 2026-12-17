@@ -1,0 +1,40 @@
+{
+  "work": "CA-0570",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "7a912661ac01b51fde970e019a13f6533f217250496474916a38a6df9d31a31f",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "身份与再现：作品中没有明确的人物或社会角色，但展示了工业结构，可能与矿井有关，暗示了工业活动和工人角色。",
+    "I": 1,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:08.791857Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"身份与再现：作品中没有明确的人物或社会角色，但展示了工业结构，可能与矿井有关，暗示了工业活动和工人角色。\",\n  \"I\": 1,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1578460959,
+    "load_duration": 3319792,
+    "prompt_eval_count": 2072,
+    "prompt_eval_duration": 33721000,
+    "eval_count": 142,
+    "eval_duration": 1505345000
+  }
+}

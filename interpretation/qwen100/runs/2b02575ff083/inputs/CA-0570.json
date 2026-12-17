@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "title": "Pitheads–Perspective Views",
+    "artist": "Bernd and Hilla Becher",
+    "year": "1981"
+  },
+  "query": "Pitheads–Perspective Views Bernd and Hilla Becher",
+  "image_sha256": "7a912661ac01b51fde970e019a13f6533f217250496474916a38a6df9d31a31f",
+  "retrieved": [
+    {
+      "id": "v2_sing",
+      "title": "Southeast Asian contemporary art and public collections",
+      "text": "Singapore Art Museum describes its collecting and exhibition program from a Southeast Asian perspective. It presents contemporary work across several venues and uses public programs to connect collections with audiences. This offers a regional example of how collecting, exhibition sites and programming shape public encounters with contemporary art. An institutional mission provides context for those choices but cannot determine a particular artist's intention.",
+      "source": "https://www.singaporeartmuseum.sg/about",
+      "status": "source_checked",
+      "similarity": 0.151763
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Elephant Utopia",
+    "artist": "Haffendi Anuar",
+    "year": "2015",
+    "visual_description": "A gallery with white walls and red borders. Various geometric patterns in pink, blue, and green. Artwork arranged in a grid, with some pieces leaning against the wall. Ceiling lights illuminate the space."
+  },
+  "image_sha256": "e84ed1e5d0b717afa92264048f3bffaeac8ea39dcd100541c8e441a8aea58909",
+  "retrieved": [
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "status": "source_checked",
+      "similarity": 0.096621
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.095693
+    },
+    {
+      "id": "privacy_surveillance",
+      "title": "Privacy and surveillance: visibility, data profiling, autonomy and public space",
+      "text": "Contemporary privacy debates examine the collection of information about people, monitoring of behavior and the use of profiles for political or commercial purposes. Some accounts connect privacy with democratic freedom and the ability to deliberate without strategic observation. A public activity can therefore still raise surveillance concerns. Ordinary visibility and systematic monitoring are different: interpretation requires evidence of collection, observation, profiling or an asymmetric power relationship.",
+      "source": "https://plato.stanford.edu/entries/privacy/",
+      "status": "source_checked",
+      "similarity": 0.095322
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:49.135562Z",
+    "message": {
+      "role": "assistant",
+      "content": "A gallery with white walls and red borders. Various geometric patterns in pink, blue, and green. Artwork arranged in a grid, with some pieces leaning against the wall. Ceiling lights illuminate the space."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1574314542,
+    "load_duration": 4815417,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1115965000,
+    "eval_count": 42,
+    "eval_duration": 432336000
+  }
+}

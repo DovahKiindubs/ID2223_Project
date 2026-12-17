@@ -1,0 +1,54 @@
+{
+  "id": "14154-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Dogs Playing Poker",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "52e34e4bfb475e0a2d776f28c1c654023eeb16dfb77d8a38ec26c9e9fb23f467",
+  "source": null,
+  "answer": "1903",
+  "raw": {
+    "created_at": 1797441416,
+    "id": "resp_03AaJ_22lyrBdnxgAAAAB9aFaGAQJRZjxslSyqjQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1903"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_22wlrBdnxgAAAAB9aFaGAQI1IO4qiEjnaACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 531,
+      "output_tokens": 2,
+      "total_tokens": 533,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

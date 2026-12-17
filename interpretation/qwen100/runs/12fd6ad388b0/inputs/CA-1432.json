@@ -1,0 +1,62 @@
+{
+  "fields": {
+    "title": "Coffin Paint 070329",
+    "artist": "Wang Guangle",
+    "year": "2007"
+  },
+  "query": "Coffin Paint 070329 Wang Guangle",
+  "image_sha256": "cf0c8db6143aa08decefa9e2dbc7a336fc21879c927d29d4dcb9d94e8727df43",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "repeated_units"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "op-art",
+      "title": "Op art / 光学图形、重复与感知",
+      "text": "光学艺术以规则几何、对比和排列方式产生视觉效应。方向在转角处改变、条纹间距渐变或相邻边界错位，都可能使平面看起来凹凸或移动。应指出哪一处重复被打断、视点怎样影响这种经验。形式相似只构成比较依据，不能凭条纹认定某件作品属于特定运动。",
+      "source": "https://www.tate.org.uk/art/art-terms/o/op-art",
+      "score": 3.7759,
+      "trace": {
+        "visible_features": [
+          "parallel_lines"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": {
+          "via": "abstract-art",
+          "relation": "inverse_related"
+        }
+      }
+    },
+    {
+      "id": "abstract-art",
+      "title": "Abstract art / 抽象形式与再现的边界",
+      "text": "抽象艺术既可能从风景、建筑或身体形态简化而来，也可能采用没有外部原型的形和笔迹。可以观察还有哪些线索让人辨认对象，哪些颜色或比例已经独立组织画面。网格、圆形和重复线段并不自动具有同一文化含义，比较应落在具体构图关系上。",
+      "source": "https://www.tate.org.uk/art/art-terms/a/abstract-art",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "parallel_lines"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

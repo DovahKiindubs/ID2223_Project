@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Les Pissenlits",
+    "artist": "Michel Bret, Edmond Couchot",
+    "year": "1990"
+  },
+  "query": "Les Pissenlits Michel Bret, Edmond Couchot",
+  "image_sha256": "a0162a49d25a4991bc6f7bdc7269004325a0eca85807b98aa28123b2036ba86f",
+  "retrieved": []
+}

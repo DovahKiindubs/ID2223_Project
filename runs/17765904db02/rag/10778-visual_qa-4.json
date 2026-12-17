@@ -1,0 +1,81 @@
+{
+  "id": "10778-visual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "what is the color of the bed?",
+    "catalog_evidence": {
+      "creator": [
+        "Édouard Manet"
+      ],
+      "inception": [
+        "1863"
+      ],
+      "collection": [
+        "Musée d'Orsay"
+      ],
+      "location": [
+        "Musée d'Orsay"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "French Realism"
+      ],
+      "genre": [
+        "nude"
+      ],
+      "depicts": [
+        "Victorine Meurent",
+        "Laure"
+      ]
+    }
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": "https://www.wikidata.org/wiki/Q737062",
+  "answer": "White",
+  "raw": {
+    "created_at": 1797441447,
+    "id": "resp_03AaJ_2-J4rBdYowAAAAB9aFaGAQGv8-7uDTJ0SQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "White"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2-U4rBdYowAAAAB9aFaGAQEv-4mpGMJZNQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 585,
+      "output_tokens": 1,
+      "total_tokens": 586,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "fields": {
+    "title": "Untitled",
+    "artist": "Wade Guyton",
+    "year": "2008"
+  },
+  "query": "Untitled Wade Guyton",
+  "image_sha256": "cd01b1a0aa8a82db8f236d2b58c9dc8f1f12a7dea5993861797a91e64a42d304",
+  "retrieved": [
+    {
+      "id": "op-art",
+      "title": "Op art / 光学图形、重复与感知",
+      "text": "光学艺术以规则几何、对比和排列方式产生视觉效应。方向在转角处改变、条纹间距渐变或相邻边界错位，都可能使平面看起来凹凸或移动。应指出哪一处重复被打断、视点怎样影响这种经验。形式相似只构成比较依据，不能凭条纹认定某件作品属于特定运动。",
+      "source": "https://www.tate.org.uk/art/art-terms/o/op-art",
+      "score": 11.033,
+      "trace": {
+        "visible_features": [
+          "stripe_misalignment",
+          "wall_pattern"
+        ],
+        "catalog_features": [
+          "stripe_misalignment"
+        ],
+        "catalog_source": "https://whitney.org/collection/works/36706",
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 8.033,
+      "trace": {
+        "visible_features": [
+          "repeated_units",
+          "wall_pattern"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "score": 3.0,
+      "trace": {
+        "visible_features": [],
+        "catalog_features": [
+          "inkjet_process"
+        ],
+        "catalog_source": "https://whitney.org/collection/works/36706",
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "10778-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "how the model in the picture was identified as?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": null,
+  "answer": "Olympia",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:44.697725Z",
+    "message": {
+      "role": "assistant",
+      "content": "Olympia"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 91842208,
+    "load_duration": 3093917,
+    "prompt_eval_count": 1213,
+    "prompt_eval_duration": 45377000,
+    "eval_count": 4,
+    "eval_duration": 27783000
+  }
+}

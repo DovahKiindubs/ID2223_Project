@@ -1,0 +1,54 @@
+{
+  "id": "3795-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Portrait of Bia de' Medici",
+    "question": "what is the color of her hair?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "37f27d8fe6e6bd8890d1243b8104ca2277c160aea8184c6d44e6149e985ba92f",
+  "source": null,
+  "answer": "Blonde",
+  "raw": {
+    "created_at": 1797441751,
+    "id": "resp_03AaJ_4IevrBU1WQAAAAB9aFaGAQK2Paj23Ve4iwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Blonde"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4IqTrBU1WQAAAAB9aFaGAQI7rpni8GS8FwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 630,
+      "output_tokens": 2,
+      "total_tokens": 632,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

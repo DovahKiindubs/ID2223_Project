@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "GTX",
+    "artist": "Hans-Jürgen Lannoch, Helga Lannoch",
+    "year": "1976",
+    "visual_description": "A metallic, abstract sculpture sits on a white pedestal against a plain background. The sculpture has smooth, curved surfaces and a reflective, silver finish."
+  },
+  "image_sha256": "52ea4b3fa1b91e5228c86485ab77b9fa61e0abdc9524acf7113c259adbe36d61",
+  "retrieved": [
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.127542
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.100778
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.094556
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:24.712388Z",
+    "message": {
+      "role": "assistant",
+      "content": "A metallic, abstract sculpture sits on a white pedestal against a plain background. The sculpture has smooth, curved surfaces and a reflective, silver finish."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1468009250,
+    "load_duration": 2453500,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1141842000,
+    "eval_count": 30,
+    "eval_duration": 302078000
+  }
+}

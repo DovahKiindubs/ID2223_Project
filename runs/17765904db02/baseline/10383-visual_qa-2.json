@@ -1,0 +1,54 @@
+{
+  "id": "10383-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Return of the Dove to the Ark",
+    "question": "what is the girls on the right kissing",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "aa8260bd91198358261bf660654a588f80a7ec8efa03fc56957f595c01b0b02f",
+  "source": null,
+  "answer": "dove",
+  "raw": {
+    "created_at": 1797441480,
+    "id": "resp_03AaJ_3GQFrBUcpwAAAAB9aFaGAQISUeS_7BXd8wCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "dove"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3GaHrBUcpwAAAAB9aFaGAQJXI3TDYtpxQgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 555,
+      "output_tokens": 2,
+      "total_tokens": 557,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "A Subtlety, or the Marvelous Sugar Baby",
+    "artist": "Kara Walker",
+    "year": "2014",
+    "visual_description": "A large, white, abstract sculpture stands in a dark, industrial space. People gather around, observing the sculpture. The ceiling features exposed beams and skylights, allowing some natural light to filter in."
+  },
+  "image_sha256": "147b9e68ed4d5e6b7fa301dcb4858d51882a085a5c83a9357f57980504320979",
+  "retrieved": [
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "status": "source_checked",
+      "similarity": 0.145235
+    },
+    {
+      "id": "performance",
+      "title": "Performance art: body, action, presence and documentation",
+      "text": "Performance art uses actions by artists or participants; those actions may be live or recorded, scripted or spontaneous. Movement, temporary presence and impermanence offered alternatives to the lasting object associated with conventional painting and sculpture. Performance can also be conveyed through film, photography, video and installation. Consequently, a still image may document an action without displaying its full duration or social relations. Some performance practices directly engage space, identity and social reality.",
+      "source": "https://www.tate.org.uk/art/art-terms/p/performance-art",
+      "status": "source_checked",
+      "similarity": 0.119986
+    },
+    {
+      "id": "v2_toxicity",
+      "title": "Toxicity, lead and delayed injury",
+      "text": "Lead illustrates how a toxic exposure may have lasting effects even when immediate symptoms are not obvious. Children are especially vulnerable to developmental harm. In interpreting works about industrial residues, distinguish a material's capacity to cause injury from evidence that a population was exposed. Neither the identity of a substance nor its dose can be established from its color in a photograph.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+      "status": "source_checked",
+      "similarity": 0.091141
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:06.337896Z",
+    "message": {
+      "role": "assistant",
+      "content": "A large, white, abstract sculpture stands in a dark, industrial space. People gather around, observing the sculpture. The ceiling features exposed beams and skylights, allowing some natural light to filter in."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1577231750,
+    "load_duration": 3745125,
+    "prompt_eval_count": 1119,
+    "prompt_eval_duration": 1143941000,
+    "eval_count": 42,
+    "eval_duration": 404958000
+  }
+}

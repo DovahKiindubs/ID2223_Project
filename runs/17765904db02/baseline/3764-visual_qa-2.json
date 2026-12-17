@@ -1,0 +1,54 @@
+{
+  "id": "3764-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Venus of Urbino",
+    "question": "what is the woman in the foreground holding?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "22bf2c3323b058a3369a79a826dc979aaa9790b99d021855e3a0b03dca14e4c6",
+  "source": null,
+  "answer": "roses",
+  "raw": {
+    "created_at": 1797441648,
+    "id": "resp_03AaJ_3vR4rBVBPwAAAAB9aFaGAQKFF1KGO-CGOwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "roses"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3vfxrBVBPwAAAAB9aFaGAQJDG5Gx6Bh-LACMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 535,
+      "output_tokens": 2,
+      "total_tokens": 537,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "6226-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Charles I with M. de St Antoine",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Anthony van Dyck"
+      ],
+      "inception": [
+        "1636"
+      ],
+      "collection": [
+        "Royal Collection"
+      ],
+      "location": [
+        "Windsor Castle"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Baroque"
+      ],
+      "genre": [
+        "equestrian portrait"
+      ],
+      "depicts": [
+        "equestrianism",
+        "horse",
+        "man",
+        "Charles I of England"
+      ],
+      "main subject": [
+        "Charles I of England"
+      ]
+    }
+  },
+  "image_sha256": "8ae70e64540a2d58ddd5780c36c775c2fb7497a9f6e4157542826d1841695896",
+  "source": "https://www.wikidata.org/wiki/Q3937482",
+  "answer": "1636",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:01.945173Z",
+    "message": {
+      "role": "assistant",
+      "content": "1636"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1693968833,
+    "load_duration": 3403041,
+    "prompt_eval_count": 1290,
+    "prompt_eval_duration": 1601127000,
+    "eval_count": 5,
+    "eval_duration": 69998000
+  }
+}

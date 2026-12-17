@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "París",
+    "artist": "August Puig",
+    "year": "1950"
+  },
+  "query": "París August Puig",
+  "image_sha256": "9e9b9baac6ba93fec92ab43653653d1d49946288de53b5dde87794787cb0d0a1",
+  "retrieved": []
+}

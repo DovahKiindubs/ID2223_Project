@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "The Soft Cube",
+    "artist": "James Lee Byars",
+    "year": "1986",
+    "visual_description": "A white ceramic bowl sits inside a wooden display case. The case is on a wooden pedestal, set against a dark background. The floor is also dark, creating a minimalist and elegant presentation."
+  },
+  "image_sha256": "881ebd8d2575da8b345da1d03162e9e4a2fc81f4931f1dd250818519192bfefb",
+  "retrieved": [
+    {
+      "id": "v2_lux3",
+      "title": "Luxury, adornment and restrictions of rank",
+      "text": "The V&A describes medieval European jewellery in a hierarchy of rank, with precious metals and gemstones worn by nobles and simpler materials common among lower ranks. Adornment could also carry protective meaning. Luxury can therefore concern socially restricted access to materials as well as display. A contemporary imitation of a jewel may invoke this distinction without itself being expensive.",
+      "source": "https://www.vam.ac.uk/articles/a-history-of-jewellery",
+      "status": "source_checked",
+      "similarity": 0.103481
+    },
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "status": "source_checked",
+      "similarity": 0.071922
+    },
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.071253
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:03.043839Z",
+    "message": {
+      "role": "assistant",
+      "content": "A white ceramic bowl sits inside a wooden display case. The case is on a wooden pedestal, set against a dark background. The floor is also dark, creating a minimalist and elegant presentation."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1538842584,
+    "load_duration": 2798500,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1137923000,
+    "eval_count": 39,
+    "eval_duration": 377125000
+  }
+}

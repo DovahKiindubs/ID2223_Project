@@ -1,0 +1,41 @@
+{
+  "work": "CA-1432",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "cf0c8db6143aa08decefa9e2dbc7a336fc21879c927d29d4dcb9d94e8727df43",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这幅画作由水平的棕色和白色线条构成，背景为白色，没有明显的主题或人物。作品的抽象性质和线条的重复性可能暗示了一种形式上的组织或视觉语言的探索。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:04:05.432017Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这幅画作由水平的棕色和白色线条构成，背景为白色，没有明显的主题或人物。作品的抽象性质和线条的重复性可能暗示了一种形式上的组织或视觉语言的探索。\",\n\n \"I\": 0,\n \"B\": 0,\n \"M\": 0,\n \"P\": 0,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 4,\n \"N\": 0,\n \"F\": 4,\n \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2882108417,
+    "load_duration": 5637625,
+    "prompt_eval_count": 2264,
+    "prompt_eval_duration": 69637000,
+    "eval_count": 139,
+    "eval_duration": 2746938000
+  },
+  "format_retry": 0
+}

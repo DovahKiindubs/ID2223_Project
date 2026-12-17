@@ -1,0 +1,28 @@
+{
+  "id": "11466-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Boating",
+    "question": "what is the collection this painting is in?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c8dbc195957a6b5ad4cf0c3e1b35b3cf2f4f1a226addde12f3918fcf193b483f",
+  "source": null,
+  "answer": "The Metropolitan Museum of Art",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:31.618515Z",
+    "message": {
+      "role": "assistant",
+      "content": "The Metropolitan Museum of Art"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 113822000,
+    "load_duration": 4048584,
+    "prompt_eval_count": 1167,
+    "prompt_eval_duration": 45497000,
+    "eval_count": 6,
+    "eval_duration": 45947000
+  }
+}

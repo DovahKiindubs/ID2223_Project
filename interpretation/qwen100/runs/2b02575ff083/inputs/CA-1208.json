@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "The Abandoned",
+    "artist": "Liu Heng",
+    "year": "2002"
+  },
+  "query": "The Abandoned Liu Heng",
+  "image_sha256": "30b590f850d2c411ce4671932f1b2e5941dc76130c5272781094e385a579bb1d",
+  "retrieved": []
+}

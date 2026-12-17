@@ -1,0 +1,54 @@
+{
+  "id": "12855-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Around the Piano",
+    "question": "who is playing the piano in this painting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3d1f24ddf94a008ad4d50898febd76ea0c7610f1b3c78c4510bd2f3d7107abdf",
+  "source": null,
+  "answer": "Camille Saint-Saëns",
+  "raw": {
+    "created_at": 1797441401,
+    "id": "resp_03AaJ_2zA2rBUsuwAAAAB9aFaGAQJDDakPBvr_MQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Camille Saint-Saëns"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_2zLyrBUsuwAAAAB9aFaGAQIVZfYSJQZPAQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 341,
+      "output_tokens": 7,
+      "total_tokens": 348,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Television Delivers People",
+    "artist": "Richard Serra, Carlota Fay Schoolman",
+    "year": "1973",
+    "visual_description": "A blue screen displays two lines of text in green and white. The first line reads, \"You are the end product.\" The second line reads, \"You are the end product delivered en masse to the advertiser.\""
+  },
+  "image_sha256": "bcee1c4824183617279987608e7d2864e3cdc30549657184d60642edffab3356",
+  "retrieved": [
+    {
+      "id": "environmental_ethics",
+      "title": "Environmental ethics: nonhuman value, sustainability and environmental justice",
+      "text": "Environmental ethics considers human moral relationships with environments and nonhuman life. A central distinction is between instrumental value, as a means to another end, and intrinsic value, as an end in itself. Debates connect ecological concerns to sustainability, poverty and the distribution of environmental benefits and harms. Valuing nonhuman entities does not itself prove that they possess agency; those are different questions. These ethical frameworks should not be used as substitutes for scientific claims about particular environmental processes.",
+      "source": "https://plato.stanford.edu/entries/ethics-environmental/",
+      "status": "source_checked",
+      "similarity": 0.161838
+    },
+    {
+      "id": "internet_art",
+      "title": "Internet and software art: network, browser, interface and virtuality",
+      "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+      "status": "source_checked",
+      "similarity": 0.082032
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.06048
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:20.154756Z",
+    "message": {
+      "role": "assistant",
+      "content": "A blue screen displays two lines of text in green and white. The first line reads, \"You are the end product.\" The second line reads, \"You are the end product delivered en masse to the advertiser.\""
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1578588167,
+    "load_duration": 3089583,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1135151000,
+    "eval_count": 44,
+    "eval_duration": 422798000
+  }
+}

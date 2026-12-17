@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "Elephant Utopia",
+    "artist": "Haffendi Anuar",
+    "year": "2015"
+  },
+  "query": "Elephant Utopia Haffendi Anuar",
+  "image_sha256": "e84ed1e5d0b717afa92264048f3bffaeac8ea39dcd100541c8e441a8aea58909",
+  "retrieved": []
+}

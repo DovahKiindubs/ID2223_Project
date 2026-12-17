@@ -1,0 +1,28 @@
+{
+  "id": "11038-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Regatta at Sainte-Adresse",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c9607b3f9658c8c9d4f2e609cc689412ef9daeaf88a5c09b64e8cff125c354b5",
+  "source": null,
+  "answer": "1867",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:27.944662Z",
+    "message": {
+      "role": "assistant",
+      "content": "1867"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 177793583,
+    "load_duration": 3791083,
+    "prompt_eval_count": 1197,
+    "prompt_eval_duration": 84789000,
+    "eval_count": 5,
+    "eval_duration": 69764000
+  }
+}

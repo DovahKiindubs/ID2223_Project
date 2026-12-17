@@ -1,0 +1,72 @@
+{
+  "id": "3764-contextual_qa-4",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Venus of Urbino",
+    "question": "what the figure's pose is based on?",
+    "catalog_evidence": {
+      "creator": [
+        "Titian"
+      ],
+      "inception": [
+        "1538"
+      ],
+      "collection": [
+        "Uffizi Gallery"
+      ],
+      "location": [
+        "Uffizi Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "movement": [
+        "Venetian school"
+      ],
+      "genre": [
+        "mythological painting",
+        "nude"
+      ],
+      "depicts": [
+        "naked woman",
+        "bed",
+        "bed sheet",
+        "mattress",
+        "cushion",
+        "dog",
+        "waist-length hair",
+        "titian hair",
+        "earring",
+        "bracelet",
+        "ring",
+        "bouquet"
+      ],
+      "main subject": [
+        "Venus"
+      ],
+      "country of origin": [
+        "Republic of Venice"
+      ]
+    }
+  },
+  "image_sha256": "22bf2c3323b058a3369a79a826dc979aaa9790b99d021855e3a0b03dca14e4c6",
+  "source": "https://www.wikidata.org/wiki/Q727875",
+  "answer": "Titian",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:52:21.267059Z",
+    "message": {
+      "role": "assistant",
+      "content": "Titian"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1660737542,
+    "load_duration": 3780292,
+    "prompt_eval_count": 1327,
+    "prompt_eval_duration": 1599092000,
+    "eval_count": 3,
+    "eval_duration": 35032000
+  }
+}

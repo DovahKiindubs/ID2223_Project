@@ -1,0 +1,28 @@
+{
+  "id": "4891-visual_qa-2",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Saint Jerome Writing",
+    "question": "what is hanging on the wall?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "3f1c7bbeebb8fa4f9b692e6393316df9e7bb0945a8033c13cd3949dfdf106d34",
+  "source": null,
+  "answer": "mirror",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:54:24.295493Z",
+    "message": {
+      "role": "assistant",
+      "content": "mirror"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 122575875,
+    "load_duration": 3176000,
+    "prompt_eval_count": 1183,
+    "prompt_eval_duration": 84540000,
+    "eval_count": 2,
+    "eval_duration": 17793000
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "work": "CA-0006",
+  "arm": "rag",
+  "model": "deepseek-v4-1-flash-261017",
+  "image_sha256": "3f736d78cd28de3f2a35337cb27c0e75b1c4908d98b0bce34705934c39a1e3f8",
+  "source_ids": [
+    "archive",
+    "documentary-photography",
+    "testimony_witnessing"
+  ],
+  "format_retry": 0,
+  "answer": {
+    "I": 2,
+    "B": 0,
+    "M": 3,
+    "P": 4,
+    "C": 4,
+    "G": 1,
+    "V": 2,
+    "A": 0,
+    "T": 1,
+    "E": 1,
+    "O": 3,
+    "N": 3,
+    "F": 2,
+    "S": 2
+  },
+  "raw": {
+    "created_at": 1797464233,
+    "id": "resp_03AaKBN5QHrBgbKAAAAAB9aFaGAQLehNxaBiWaZgCMaxxityUPPeU",
+    "max_output_tokens": 256,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"I\": 2, \"B\": 0, \"M\": 3, \"P\": 4, \"C\": 4, \"G\": 1, \"V\": 2, \"A\": 0, \"T\": 1, \"E\": 1, \"O\": 3, \"N\": 3, \"F\": 2, \"S\": 2}"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaKBN5ZQrBgbKAAAAAB9aFaGAQKbiii-vVT54gCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 1487,
+      "output_tokens": 84,
+      "total_tokens": 1571,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "text": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "store": false
+  }
+}

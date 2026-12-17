@@ -1,0 +1,27 @@
+{
+  "fields": {
+    "title": "S.T. Sèrie: \"Máscara\"",
+    "artist": "Pepe Espaliú",
+    "year": "1989"
+  },
+  "query": "S.T. Sèrie: \"Máscara\" Pepe Espaliú",
+  "image_sha256": "1a7282a5e994a40b7cce70f9d8ad747ead7ae437ef4605e7329d62156163fb10",
+  "retrieved": [
+    {
+      "id": "arte_povera",
+      "title": "Arte povera: everyday materials, materiality and commercial value",
+      "text": "Arte povera developed in Italy in the late 1960s and early 1970s. The term refers to unconventional processes and everyday materials rather than a simple lack of money. Materials outside established fine-art conventions were used to challenge the commercial gallery system and inherited ideas of artistic value. The movement encompassed varied practices; the use of an inexpensive material by itself does not establish membership in the movement or a critique of capital.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/arte-povera",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "rope"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

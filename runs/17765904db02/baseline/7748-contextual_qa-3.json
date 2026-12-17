@@ -1,0 +1,54 @@
+{
+  "id": "7748-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "A Woman Peeling Apples",
+    "question": "where is the painting now?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "45fd35bc47bc8a42c77a9008455746c8624820df71c16f62b4c8e8090f11ba11",
+  "source": null,
+  "answer": "Rijksmuseum",
+  "raw": {
+    "created_at": 1797441484,
+    "id": "resp_03AaJ_3HParBX5ZwAAAAB9aFaGAQEPAPYWesb_VwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Rijksmuseum"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3HbDrBX5ZwAAAAB9aFaGAQHvh34YybDgPgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 649,
+      "output_tokens": 3,
+      "total_tokens": 652,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "15038-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Conversation",
+    "question": "where is the woman sitting?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "df9066ea7451a385c56412e6d6850d6e144af284b3bc6995d3e475abb5d45d1e",
+  "source": null,
+  "answer": "In a chair",
+  "raw": {
+    "created_at": 1797441799,
+    "id": "resp_03AaJ_4UNZrBVrIgAAAAB9aFaGAQKHESS1RX--NQCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "In a chair"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4UXFrBVrIgAAAAB9aFaGAQJPEo1YMq9ZVQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 373,
+      "output_tokens": 3,
+      "total_tokens": 376,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

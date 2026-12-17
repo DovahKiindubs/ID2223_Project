@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Bather/Night",
+    "artist": "Carroll Dunham",
+    "year": "2009",
+    "visual_description": "A large, black, stylized spider with red eyes and blue spots on its body is in the foreground. Behind it, a green, abstract house with a yellow roof and a yellow, abstract tree with a green top are visible. The background is a starry night sky with yellow dots."
+  },
+  "image_sha256": "1247fadaf1bd2d8bc8dccd12c5466918daa01c0be77762ad4dcf7d0e3411e150",
+  "retrieved": [
+    {
+      "id": "colonial_domination",
+      "title": "Colonialism and imperialism: domination, settlement and dispossession",
+      "text": "Colonialism concerns one people's domination by another. European colonial expansion linked settlement, political control, economic exploitation and dispossession of land. Colonialism and imperialism overlap, but writers sometimes distinguish permanent settlement from administration or indirect control without large-scale settlement. The distinction is not uniform across scholarship. This background supports analysis of mechanisms of domination rather than treating any cultural difference as colonialism.",
+      "source": "https://plato.stanford.edu/entries/colonialism/",
+      "status": "source_checked",
+      "similarity": 0.114576
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.080778
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.078037
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:29.587574Z",
+    "message": {
+      "role": "assistant",
+      "content": "A large, black, stylized spider with red eyes and blue spots on its body is in the foreground. Behind it, a green, abstract house with a yellow roof and a yellow, abstract tree with a green top are visible. The background is a starry night sky with yellow dots."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1748757750,
+    "load_duration": 5427792,
+    "prompt_eval_count": 1111,
+    "prompt_eval_duration": 1137257000,
+    "eval_count": 60,
+    "eval_duration": 568042000
+  }
+}

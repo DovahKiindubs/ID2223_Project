@@ -1,0 +1,61 @@
+{
+  "fields": {
+    "title": "Yarla Jukurrpa (Bush Potato Dreaming), a painting",
+    "artist": "Victor Jupurrula Ross",
+    "year": "1980"
+  },
+  "query": "Yarla Jukurrpa (Bush Potato Dreaming), a painting Victor Jupurrula Ross",
+  "image_sha256": "a1b0f8354cc41bd2cb6b834e6b5d5743d60175949ec36a14940182b3a98cc4ec",
+  "retrieved": [
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "score": 5.397,
+      "trace": {
+        "visible_features": [
+          "repeated_units"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "painting"
+        ],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "op-art",
+      "title": "Op art / 光学图形、重复与感知",
+      "text": "光学艺术以规则几何、对比和排列方式产生视觉效应。方向在转角处改变、条纹间距渐变或相邻边界错位，都可能使平面看起来凹凸或移动。应指出哪一处重复被打断、视点怎样影响这种经验。形式相似只构成比较依据，不能凭条纹认定某件作品属于特定运动。",
+      "source": "https://www.tate.org.uk/art/art-terms/o/op-art",
+      "score": 4.3567,
+      "trace": {
+        "visible_features": [
+          "concentric_lines"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_condition",
+      "title": "The human condition in existential thought",
+      "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "score": 1.2183,
+      "trace": {
+        "visible_features": [],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "painting"
+        ],
+        "graph_path": null
+      }
+    }
+  ]
+}

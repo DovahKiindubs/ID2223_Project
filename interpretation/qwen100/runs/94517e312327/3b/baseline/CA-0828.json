@@ -1,0 +1,40 @@
+{
+  "work": "CA-0828",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "3067ed1d76aa9673115a6433e22469e3454d37f193d1efee02aa830cfb6bd669",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "The image depicts a series of wooden figures, each representing different roles or statuses, standing in a row. The figures are dressed in various outfits, including a dog in a white outfit, a woman in a brown coat and hat, a woman in a green skirt and pink top, and a child in a white dress. The arrangement and attire suggest a commentary on gender roles and societal expectations.",
+    "I": 2,
+    "B": 2,
+    "M": 2,
+    "P": 2,
+    "C": 2,
+    "G": 2,
+    "V": 2,
+    "A": 2,
+    "T": 2,
+    "E": 2,
+    "O": 2,
+    "N": 2,
+    "F": 2,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:47:34.940729Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"The image depicts a series of wooden figures, each representing different roles or statuses, standing in a row. The figures are dressed in various outfits, including a dog in a white outfit, a woman in a brown coat and hat, a woman in a green skirt and pink top, and a child in a white dress. The arrangement and attire suggest a commentary on gender roles and societal expectations.\", \"I\": 2, \"B\": 2, \"M\": 2, \"P\": 2, \"C\": 2, \"G\": 2, \"V\": 2, \"A\": 2, \"T\": 2, \"E\": 2, \"O\": 2, \"N\": 2, \"F\": 2, \"S\": 2 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1874454875,
+    "load_duration": 3174875,
+    "prompt_eval_count": 2053,
+    "prompt_eval_duration": 30785000,
+    "eval_count": 172,
+    "eval_duration": 1799809000
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Glass Doors",
+    "artist": "Monir Shahroudy Farmanfarmaian",
+    "year": "1982",
+    "visual_description": "Two glass doors with a geometric pattern, one blue, one white, in a room with a wooden floor and a dark wall."
+  },
+  "image_sha256": "8f4195e12b40fa029e638aad38965276beec4e15abbac47f5f0d22706fe32bdd",
+  "retrieved": [
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.164465
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:11.811369Z",
+    "message": {
+      "role": "assistant",
+      "content": "Two glass doors with a geometric pattern, one blue, one white, in a room with a wooden floor and a dark wall."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1397560792,
+    "load_duration": 5639125,
+    "prompt_eval_count": 1108,
+    "prompt_eval_duration": 1100759000,
+    "eval_count": 27,
+    "eval_duration": 261865000
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Ice · 96 Central China",
+    "artist": "Wang Jin",
+    "year": "1996",
+    "visual_description": "A large crowd gathers on a stone wall, some kneeling and others standing. Police officers in uniforms stand behind the crowd. The scene is set against a backdrop of tall buildings with various signs and advertisements."
+  },
+  "image_sha256": "69bc39e42053cf22e4977c1dabb8f402760b45d6a6e029eb6dc23f9f1b43f1a1",
+  "retrieved": [
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "status": "source_checked",
+      "similarity": 0.118924
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.073949
+    },
+    {
+      "id": "v2_trauma2",
+      "title": "Trauma and its aftermath",
+      "text": "In psychology, trauma refers to an overwhelming experience with enduring effects on a person's sense of safety or functioning. In a work of testimony, distinguish the narrated event from its aftermath, such as an account of recurring distress. A violent scene can document what happened while leaving the psychological effects on a particular person unknown.",
+      "source": "https://dictionary.apa.org/trauma",
+      "status": "source_checked",
+      "similarity": 0.060435
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:59.273942Z",
+    "message": {
+      "role": "assistant",
+      "content": "A large crowd gathers on a stone wall, some kneeling and others standing. Police officers in uniforms stand behind the crowd. The scene is set against a backdrop of tall buildings with various signs and advertisements."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1590556875,
+    "load_duration": 3820292,
+    "prompt_eval_count": 1135,
+    "prompt_eval_duration": 1184976000,
+    "eval_count": 41,
+    "eval_duration": 379409000
+  }
+}

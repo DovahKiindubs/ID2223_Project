@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Sargasso",
+    "artist": "Lee Bul",
+    "year": "1998",
+    "visual_description": "A white wall displays nine beige, organic sculptures arranged in a 3x3 grid. Each piece features intertwined, flowing forms resembling roots or vines. The sculptures are evenly spaced, creating a balanced composition."
+  },
+  "image_sha256": "5603e4218df3909061bdececf34b6cb6dc45f06e21eeb9d2bb92199226b69340",
+  "retrieved": [
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.088163
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.085494
+    },
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.0854
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:10.401505Z",
+    "message": {
+      "role": "assistant",
+      "content": "A white wall displays nine beige, organic sculptures arranged in a 3x3 grid. Each piece features intertwined, flowing forms resembling roots or vines. The sculptures are evenly spaced, creating a balanced composition."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1590800167,
+    "load_duration": 2324792,
+    "prompt_eval_count": 1121,
+    "prompt_eval_duration": 1137430000,
+    "eval_count": 42,
+    "eval_duration": 424733000
+  }
+}

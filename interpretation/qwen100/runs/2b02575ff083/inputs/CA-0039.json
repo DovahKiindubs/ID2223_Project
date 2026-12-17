@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Home Within Home",
+    "artist": "Do Ho Suh",
+    "year": "2013"
+  },
+  "query": "Home Within Home Do Ho Suh",
+  "image_sha256": "77eeea6caa33f5debba834b800d37ce07bb25a3d84aa61c88be0959f26570864",
+  "retrieved": [
+    {
+      "id": "v2_disp2",
+      "title": "Displacement within national borders",
+      "text": "UNHCR describes internal displacement as forced flight from home while remaining within one's country. Conflict, persecution and disasters are among its causes. Both the involuntary character of departure and the border crossed matter. Evidence of uprooting can support a displacement interpretation even when a person's legal status is unknown.",
+      "source": "https://www.unhcr.org/about-unhcr/who-we-protect/internally-displaced-people",
+      "status": "source_checked",
+      "similarity": 0.252169
+    },
+    {
+      "id": "v2_form",
+      "title": "Form at the scale of an object and within an image",
+      "text": "Tate uses form both for the physical character of an artwork as a whole and for shapes organized within it. In a sculpture, the outline of the complete object and the distribution of openings through its body can invite separate observations. Naming the material answers another question. Formal evidence should specify a relationship of shape, volume or arrangement.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/form",
+      "status": "source_checked",
+      "similarity": 0.095039
+    },
+    {
+      "id": "v2_condition",
+      "title": "The human condition in existential thought",
+      "text": "Existentialist accounts approach the human condition through lived situations in which people choose, act and give meaning to their lives within limits. This offers a specific reading of a work about responsibility or the possibility of choice under constraint. A figure appearing in a painting supplies little evidence for this broad theme by itself.",
+      "source": "https://plato.stanford.edu/entries/existentialism/",
+      "status": "source_checked",
+      "similarity": 0.054222
+    }
+  ]
+}

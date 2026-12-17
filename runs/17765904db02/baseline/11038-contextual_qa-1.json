@@ -1,0 +1,54 @@
+{
+  "id": "11038-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Regatta at Sainte-Adresse",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "c9607b3f9658c8c9d4f2e609cc689412ef9daeaf88a5c09b64e8cff125c354b5",
+  "source": null,
+  "answer": "1867",
+  "raw": {
+    "created_at": 1797441498,
+    "id": "resp_03AaJ_3KiOrBgFzQAAAAB9aFaGAQF2zrwm6Wm65gCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1867"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3KvJrBgFzQAAAAB9aFaGAQFv7XTaYi1GiwCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 533,
+      "output_tokens": 2,
+      "total_tokens": 535,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

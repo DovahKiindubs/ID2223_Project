@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Munir",
+    "artist": "Emily Jacir",
+    "year": "2001–2003",
+    "visual_description": "A black-and-white photograph shows a small cross on a grave in a sandy, arid landscape. A bird perches on the cross, casting a shadow. A framed text is hung to the left, partially visible."
+  },
+  "image_sha256": "426b70a531626c9cb52e8c981de5008a30d75b038dffcb6c0bc2def6d0f69c99",
+  "retrieved": [
+    {
+      "id": "v2_hospitality",
+      "title": "Hospitality, welcome and the host's power",
+      "text": "Derrida's account of hospitality examines a tension between an unrestricted welcome and the power to set conditions on entry. Asking for papers or deciding who may cross a threshold makes that power visible. In participatory art, an invitation, its eligibility rules and the ability to refuse can shape the encounter as much as what happens once a guest enters.",
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "status": "source_checked",
+      "similarity": 0.167469
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.092268
+    },
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "status": "source_checked",
+      "similarity": 0.090293
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:40:43.564645Z",
+    "message": {
+      "role": "assistant",
+      "content": "A black-and-white photograph shows a small cross on a grave in a sandy, arid landscape. A bird perches on the cross, casting a shadow. A framed text is hung to the left, partially visible."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1673537500,
+    "load_duration": 3047500,
+    "prompt_eval_count": 1099,
+    "prompt_eval_duration": 1199032000,
+    "eval_count": 45,
+    "eval_duration": 446749000
+  }
+}

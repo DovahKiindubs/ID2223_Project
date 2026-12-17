@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "House",
+    "artist": "Rachel Whiteread",
+    "year": "1993",
+    "visual_description": "A large, unfinished building with stacked concrete blocks. The structure has a rough, unfinished appearance with exposed bricks and concrete. There are two people standing near the building, observing its construction. The sky is clear and blue, indicating a sunny day."
+  },
+  "image_sha256": "4f55abdf77df7fd1ba3e623b899a8f390cc0495bb553bd563d7d37d7d65b9557",
+  "retrieved": [
+    {
+      "id": "v2_global2",
+      "title": "Globalization and relations across distance",
+      "text": "Social theories of globalization examine changes in how distance and time structure social relations. Production, media and cultural exchange can connect people whose activities take place far apart. A work following a material through several sites can make such interdependence observable. Its international exhibition history alone does not establish globalization as its subject.",
+      "source": "https://plato.stanford.edu/entries/globalization/",
+      "status": "source_checked",
+      "similarity": 0.143494
+    },
+    {
+      "id": "internet_art",
+      "title": "Internet and software art: network, browser, interface and virtuality",
+      "text": "Internet art is made on or for the internet; its forms include browser-based, software and telematic practices. A browser's code, server links or communication process may constitute artistic material. In software art, the program can be the artwork rather than merely a tool that produces another object. Telematic practices make communication between people part of the medium. Distinguishing these structures requires information about how a work operates, not just its screen appearance.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/internet-art",
+      "status": "source_checked",
+      "similarity": 0.108303
+    },
+    {
+      "id": "v2_toxicity",
+      "title": "Toxicity, lead and delayed injury",
+      "text": "Lead illustrates how a toxic exposure may have lasting effects even when immediate symptoms are not obvious. Children are especially vulnerable to developmental harm. In interpreting works about industrial residues, distinguish a material's capacity to cause injury from evidence that a population was exposed. Neither the identity of a substance nor its dose can be established from its color in a photograph.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+      "status": "source_checked",
+      "similarity": 0.10549
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:51.349206Z",
+    "message": {
+      "role": "assistant",
+      "content": "A large, unfinished building with stacked concrete blocks. The structure has a rough, unfinished appearance with exposed bricks and concrete. There are two people standing near the building, observing its construction. The sky is clear and blue, indicating a sunny day."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1742110750,
+    "load_duration": 6402292,
+    "prompt_eval_count": 1128,
+    "prompt_eval_duration": 1163502000,
+    "eval_count": 50,
+    "eval_duration": 535147000
+  }
+}

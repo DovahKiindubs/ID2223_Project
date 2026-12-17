@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Where We Come From",
+    "artist": "Emily Jacir",
+    "year": "2001",
+    "visual_description": "A white wall displays a series of framed photographs and paintings. The central image is a large, colorful abstract piece. Surrounding it are smaller, varied artworks, some with text labels. The floor is a light wood, and the wall is plain."
+  },
+  "image_sha256": "8be1e86755719927b3be8d7d15ce537fc15d7802f5fe9286472204965a554396",
+  "retrieved": [
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.111115
+    },
+    {
+      "id": "v2_censor",
+      "title": "Censorship, removal and public access",
+      "text": "The American Library Association describes censorship through efforts to suppress access to ideas considered objectionable. Its examples concern US institutions and their particular legal context. For exhibition research, evidence might include a documented demand for removal, the authority that made the decision and the audience whose access changed. An empty wall on its own does not identify the cause of an absence.",
+      "source": "https://www.ala.org/advocacy/intfreedom/censorship",
+      "status": "source_checked",
+      "similarity": 0.089012
+    },
+    {
+      "id": "land_art",
+      "title": "Land art: earthworks, landscape, site, photographs and maps",
+      "text": "Land art works directly with landscapes, earth or natural materials. Practices range from major physical alterations to slight or temporary interventions. Photographs and maps may document a site-specific work, and landscape material may also enter galleries. This distinction between the intervention and its record matters for image-based analysis. Land art and environmental concern can overlap, but working outdoors does not by itself establish ecological protection.",
+      "source": "https://www.tate.org.uk/art/art-terms/l/land-art",
+      "status": "source_checked",
+      "similarity": 0.069107
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:59.817492Z",
+    "message": {
+      "role": "assistant",
+      "content": "A white wall displays a series of framed photographs and paintings. The central image is a large, colorful abstract piece. Surrounding it are smaller, varied artworks, some with text labels. The floor is a light wood, and the wall is plain."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1647116625,
+    "load_duration": 2424542,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1127229000,
+    "eval_count": 51,
+    "eval_duration": 488953000
+  }
+}

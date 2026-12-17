@@ -1,0 +1,28 @@
+{
+  "id": "17490-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Singing Butler",
+    "question": "who are the people in the center doing?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "f0e13c6a9d97781ae9750c7ed4e2723d7b1fbc1571bb1be9379158e109c52aea",
+  "source": null,
+  "answer": "dancing",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:56.079008Z",
+    "message": {
+      "role": "assistant",
+      "content": "dancing"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 73244125,
+    "load_duration": 1396125,
+    "prompt_eval_count": 1183,
+    "prompt_eval_duration": 44709000,
+    "eval_count": 3,
+    "eval_duration": 18591000
+  }
+}

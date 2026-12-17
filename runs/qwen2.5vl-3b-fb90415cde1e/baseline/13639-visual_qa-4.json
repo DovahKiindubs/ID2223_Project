@@ -1,0 +1,28 @@
+{
+  "id": "13639-visual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "La Parisienne",
+    "question": "what is the color of the hat",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "6f77afec5672654ec5230b78b907065f953d90d244d7d94e729609a99d672b8e",
+  "source": null,
+  "answer": "black",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:03.882392Z",
+    "message": {
+      "role": "assistant",
+      "content": "black"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 72168792,
+    "load_duration": 2828500,
+    "prompt_eval_count": 1181,
+    "prompt_eval_duration": 44575000,
+    "eval_count": 2,
+    "eval_duration": 9664000
+  }
+}

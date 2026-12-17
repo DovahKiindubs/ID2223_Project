@@ -1,0 +1,82 @@
+{
+  "id": "9621-contextual_qa-0",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Still Life - Balsam Apples and Vegetables",
+    "question": "who is the author of this painting?",
+    "catalog_evidence": {
+      "creator": [
+        "James Peale"
+      ],
+      "inception": [
+        "1810s (qualified date)"
+      ],
+      "collection": [
+        "Metropolitan Museum of Art"
+      ],
+      "location": [
+        "Metropolitan Museum of Art"
+      ],
+      "material": [
+        "oil paint",
+        "canvas"
+      ],
+      "genre": [
+        "still life"
+      ],
+      "depicts": [
+        "vegetable",
+        "tomato",
+        "still life"
+      ],
+      "country of origin": [
+        "United States"
+      ]
+    }
+  },
+  "image_sha256": "505368830eb12ff447c29048d7a8088d42ee7026a87f303377b5c9f40af77eeb",
+  "source": "https://www.wikidata.org/wiki/Q20170246",
+  "answer": "James Peale",
+  "raw": {
+    "created_at": 1797441586,
+    "id": "resp_03AaJ_3gEhrBdYowAAAAB9aFaGAQH0lyv6R6ExtACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "James Peale"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_3gPGrBdYowAAAAB9aFaGAQFlpHzv43p68wCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 621,
+      "output_tokens": 3,
+      "total_tokens": 624,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

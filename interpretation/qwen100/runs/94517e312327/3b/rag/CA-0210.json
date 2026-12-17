@@ -1,0 +1,44 @@
+{
+  "work": "CA-0210",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "6f92e68820808512381281e2633f81f169e94923a90b63902a02f3c8126d86da",
+  "source_ids": [
+    "v2_vision",
+    "appropriation",
+    "v2_pollution"
+  ],
+  "answer": {
+    "interpretation": "The image depicts a blue butterfly with red spots on its wings, sitting on a collage of newspaper clippings. The butterfly is the central figure, and the newspaper clippings provide a textured background with various texts and images, including a sunflower and a red pin.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:30.841837Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"The image depicts a blue butterfly with red spots on its wings, sitting on a collage of newspaper clippings. The butterfly is the central figure, and the newspaper clippings provide a textured background with various texts and images, including a sunflower and a red pin.\",\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 0,\n  \"S\": 0\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1933379541,
+    "load_duration": 4039791,
+    "prompt_eval_count": 2303,
+    "prompt_eval_duration": 177627000,
+    "eval_count": 165,
+    "eval_duration": 1714822000
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "fields": {
+    "title": "Home Within Home",
+    "artist": "Do Ho Suh",
+    "year": "2013"
+  },
+  "query": "Home Within Home Do Ho Suh",
+  "image_sha256": "77eeea6caa33f5debba834b800d37ce07bb25a3d84aa61c88be0959f26570864",
+  "retrieved": [
+    {
+      "id": "institutional_critique",
+      "title": "Institutional critique: museums, authority, funding and legitimacy",
+      "text": "Institutional critique makes the art institution itself an object of artistic investigation. From the late 1960s, artists questioned museums and galleries as sites of cultural authority and examined the conditions under which work was acquired and displayed. Funding and institutional organization can be relevant mechanisms. Later, institutions themselves hosted critical discussions, creating a tension between criticizing an institution and working within it. A museum setting alone does not identify a work as institutional critique.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/institutional-critique",
+      "score": 4.2124,
+      "trace": {
+        "visible_features": [
+          "exhibition_room"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [
+          "within"
+        ],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "site-specific",
+      "title": "Site-specific / 场所特定性：地点改变了什么",
+      "text": "判断场所特定性可以做一个搬移试验：设想作品被完整搬到另一地点，列出失去的具体关系。例如作物与城市天际线的尺度对照、水面与材料倒影的配合，或一个房间与其原建筑用途的联系。户外位置只是线索；若意义依赖当地土地利用、旧有功能或行人路径，应进一步核对与该地点有关的记录。",
+      "source": "https://www.tate.org.uk/art/art-terms/s/site-specific",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "building_volume"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_ruin",
+      "title": "Ruins, picturesque decay and abrupt destruction",
+      "text": "Artists have used ruins for mourning, picturesque pleasure, satire and speculation about catastrophe. Tate's historical survey distinguishes slow weathering from sudden destruction and traces later reinterpretations of picturesque conventions. In an image of a disused industrial site, evidence of abandonment supports a reading about decay. A claim about war, nostalgia or the cause of closure needs further context.",
+      "source": "https://www.tate.org.uk/whats-on/tate-britain/ruin-lust",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "building_volume"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

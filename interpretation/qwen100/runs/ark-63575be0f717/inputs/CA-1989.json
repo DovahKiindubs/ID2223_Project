@@ -1,0 +1,43 @@
+{
+  "fields": {
+    "title": "Ansichten eines Bauern – Bedrohung I",
+    "artist": "Gerd W. Bieberich",
+    "year": "1986"
+  },
+  "query": "Ansichten eines Bauern – Bedrohung I Gerd W. Bieberich",
+  "image_sha256": "1a4826ba37a2074b85894e8cfd13f6ea6c8a6429df4ee796e12946056408aab2",
+  "retrieved": [
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "rendered_scene"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "rendered_scene"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

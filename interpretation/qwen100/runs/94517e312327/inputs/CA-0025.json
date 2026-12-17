@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "From the Freud Museum",
+    "artist": "Susan Hiller",
+    "year": "1991",
+    "visual_description": "A long, illuminated display case showcases various small, framed artworks. The frames are arranged in neat rows, each containing a unique piece. The display is set against a dark background, with a green light casting a soft glow on the left side. The floor is wooden, adding to the serene atmosphere."
+  },
+  "image_sha256": "ccf2afee0911d5cab1c6614fa385b50afcd5931226ac0fe66f604cf08bb3cd56",
+  "retrieved": [
+    {
+      "id": "v2_lux3",
+      "title": "Luxury, adornment and restrictions of rank",
+      "text": "The V&A describes medieval European jewellery in a hierarchy of rank, with precious metals and gemstones worn by nobles and simpler materials common among lower ranks. Adornment could also carry protective meaning. Luxury can therefore concern socially restricted access to materials as well as display. A contemporary imitation of a jewel may invoke this distinction without itself being expensive.",
+      "source": "https://www.vam.ac.uk/articles/a-history-of-jewellery",
+      "status": "source_checked",
+      "similarity": 0.099698
+    },
+    {
+      "id": "v2_pain3",
+      "title": "Pain and the limits of visible evidence",
+      "text": "Pain has a location, duration and intensity for the person experiencing it. Philosophical accounts also emphasize the first-person character of the experience. In a performance photograph, a demanding posture can be described directly. A claim about the intensity of pain needs additional evidence, such as testimony or documentation of how long the action lasted.",
+      "source": "https://plato.stanford.edu/entries/pain/",
+      "status": "source_checked",
+      "similarity": 0.068133
+    },
+    {
+      "id": "v2_conscious",
+      "title": "Consciousness and the experiencing subject",
+      "text": "Consciousness concerns what it is like to experience oneself and the surrounding world. One question is how successive impressions are experienced as belonging to one subject. An installation that makes a viewer attend to changes in their own perception can invite this reading. A change in light or color alone establishes a change in stimulus.",
+      "source": "https://plato.stanford.edu/entries/consciousness/",
+      "status": "source_checked",
+      "similarity": 0.05902
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:39:48.391131Z",
+    "message": {
+      "role": "assistant",
+      "content": "A long, illuminated display case showcases various small, framed artworks. The frames are arranged in neat rows, each containing a unique piece. The display is set against a dark background, with a green light casting a soft glow on the left side. The floor is wooden, adding to the serene atmosphere."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1745448500,
+    "load_duration": 5839250,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1086921000,
+    "eval_count": 61,
+    "eval_duration": 617556000
+  }
+}

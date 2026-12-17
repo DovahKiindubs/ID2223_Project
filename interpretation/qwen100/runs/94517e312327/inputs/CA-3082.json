@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "title": "Apenas depois da chuva",
+    "artist": "Rebeca Carapiá",
+    "year": "2024",
+    "visual_description": "A serene lake reflects lush green trees. Metal sculptures, resembling abstract leaves or vines, float on the water's surface. The reflections create a symmetrical pattern, enhancing the tranquil atmosphere."
+  },
+  "image_sha256": "f8921df6bb0e3ebad7a43f335107d9cea5b72d9a4b026db3ebfc12bff4d4bdd8",
+  "retrieved": [
+    {
+      "id": "v2_exile3",
+      "title": "Exile, banishment and continued absence",
+      "text": "Exile can involve formal banishment or a prolonged absence from a homeland under compelling circumstances. Its legal consequences have differed across historical settings. An account of a prohibited or dangerous return supports a different reading from an account of voluntary travel. A map showing departure, by itself, leaves that distinction open.",
+      "source": "https://en.wikipedia.org/wiki/Exile",
+      "status": "source_checked",
+      "similarity": 0.177142
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:07.943802Z",
+    "message": {
+      "role": "assistant",
+      "content": "A serene lake reflects lush green trees. Metal sculptures, resembling abstract leaves or vines, float on the water's surface. The reflections create a symmetrical pattern, enhancing the tranquil atmosphere."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1570594416,
+    "load_duration": 4538125,
+    "prompt_eval_count": 1130,
+    "prompt_eval_duration": 1179356000,
+    "eval_count": 38,
+    "eval_duration": 361908000
+  }
+}

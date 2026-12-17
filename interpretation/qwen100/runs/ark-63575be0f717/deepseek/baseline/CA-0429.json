@@ -1,0 +1,71 @@
+{
+  "work": "CA-0429",
+  "arm": "baseline",
+  "model": "deepseek-v4-1-flash-261017",
+  "image_sha256": "0ef8474114db32199c744b474974348f62dc82b2f3b0485b53bcf998c1f4662a",
+  "source_ids": [],
+  "format_retry": 0,
+  "answer": {
+    "I": 2,
+    "B": 2,
+    "M": 1,
+    "P": 2,
+    "C": 2,
+    "G": 0,
+    "V": 1,
+    "A": 0,
+    "T": 1,
+    "E": 1,
+    "O": 3,
+    "N": 1,
+    "F": 4,
+    "S": 1
+  },
+  "raw": {
+    "created_at": 1797464402,
+    "id": "resp_03AaKBOiiorBgL8gAAAAB9aFaGAQK_dulr3FmJmACMaxxityUPPeU",
+    "max_output_tokens": 256,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"I\": 2, \"B\": 2, \"M\": 1, \"P\": 2, \"C\": 2, \"G\": 0, \"V\": 1, \"A\": 0, \"T\": 1, \"E\": 1, \"O\": 3, \"N\": 1, \"F\": 4, \"S\": 1}"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaKBOisJrBgL8gAAAAB9aFaGAQJf8Bxwbi6OjgCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 1279,
+      "output_tokens": 84,
+      "total_tokens": 1363,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "text": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "store": false
+  }
+}

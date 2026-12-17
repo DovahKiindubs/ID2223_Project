@@ -1,0 +1,28 @@
+{
+  "id": "14154-contextual_qa-3",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Dogs Playing Poker",
+    "question": "why was this painting commissioned?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "52e34e4bfb475e0a2d776f28c1c654023eeb16dfb77d8a38ec26c9e9fb23f467",
+  "source": null,
+  "answer": "Dogs Playing Poker",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:45:21.278728Z",
+    "message": {
+      "role": "assistant",
+      "content": "Dogs Playing Poker"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 101818625,
+    "load_duration": 3262125,
+    "prompt_eval_count": 1194,
+    "prompt_eval_duration": 45784000,
+    "eval_count": 5,
+    "eval_duration": 36894000
+  }
+}

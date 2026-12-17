@@ -1,0 +1,77 @@
+{
+  "id": "3795-contextual_qa-1",
+  "arm": "rag",
+  "input_text": {
+    "painting_title": "Portrait of Bia de' Medici",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {
+      "creator": [
+        "Bronzino"
+      ],
+      "inception": [
+        "1540s (qualified date)"
+      ],
+      "collection": [
+        "Uffizi Gallery"
+      ],
+      "material": [
+        "oil paint",
+        "panel"
+      ],
+      "genre": [
+        "portrait"
+      ],
+      "depicts": [
+        "Bia de' Medici"
+      ],
+      "main subject": [
+        "Bia de' Medici"
+      ]
+    }
+  },
+  "image_sha256": "37f27d8fe6e6bd8890d1243b8104ca2277c160aea8184c6d44e6149e985ba92f",
+  "source": "https://www.wikidata.org/wiki/Q3937472",
+  "answer": "1540s",
+  "raw": {
+    "created_at": 1797441779,
+    "id": "resp_03AaJ_4PUDrBgICAAAAAB9aFaGAQHWfUtGsaQTZACMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "1540s"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4PdOrBgICAAAAAB9aFaGAQH-4gfQyVtT3QCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 699,
+      "output_tokens": 3,
+      "total_tokens": 702,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

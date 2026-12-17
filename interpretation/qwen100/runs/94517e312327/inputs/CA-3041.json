@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Controlled Series",
+    "artist": "Po Po",
+    "year": "1991-1997 (remade 2015)",
+    "visual_description": "Three black, rectangular, metal objects with varying textures and colors are arranged on a white surface. The objects have vertical and horizontal bars, some with reflective surfaces and others with matte finishes."
+  },
+  "image_sha256": "8142c9859295a4f1ff775704a5e7a49b5c3a6a5c3d8c9cabb7547d1db17de8c0",
+  "retrieved": [
+    {
+      "id": "feminist_art",
+      "title": "Feminist art: gender, representation, canon and social expectations",
+      "text": "Feminist art history investigates social and economic barriers to recognition, the gendered language of artistic value and unequal conventions for representing bodies. Some feminist practices foregrounded bodily experience and media previously devalued as women's work. Others investigated femininity as a socially prescribed set of poses rather than a fixed essence. These approaches differ, so bodily imagery and critical examination of gender roles should not be collapsed into a single interpretation.",
+      "source": "https://www.tate.org.uk/art/art-terms/f/feminist-art",
+      "status": "source_checked",
+      "similarity": 0.109026
+    },
+    {
+      "id": "conceptual_art",
+      "title": "Conceptual art: idea, art object, medium and value",
+      "text": "Conceptual art gives priority to the idea behind a work over its completed physical object. As a historical movement it developed internationally during the 1960s and 1970s. Its forms can include actions, instructions, language or other materials chosen to convey an idea, rather than a single recognizable visual style. Some practitioners challenged commercial art structures by emphasizing production processes or forms that were difficult to sell as finished objects. The movement also included social and political concerns; those concerns cannot be inferred merely from the absence of a conventional painting or sculpture.",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+      "status": "source_checked",
+      "similarity": 0.099057
+    },
+    {
+      "id": "v2_vision",
+      "title": "Machine vision and making images actionable",
+      "text": "Computer vision processes images or video to recognize objects, reconstruct spatial properties or infer relationships. For visual art, this distinction separates a camera that records from a system that classifies what it records. Evidence might include a description of detected features or an output that changes in response to recognition. A surveillance-like viewpoint alone cannot identify an algorithm.",
+      "source": "https://www.ibm.com/think/topics/computer-vision",
+      "status": "source_checked",
+      "similarity": 0.07394
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:41:45.861927Z",
+    "message": {
+      "role": "assistant",
+      "content": "Three black, rectangular, metal objects with varying textures and colors are arranged on a white surface. The objects have vertical and horizontal bars, some with reflective surfaces and others with matte finishes."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1538364166,
+    "load_duration": 4118500,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1116080000,
+    "eval_count": 38,
+    "eval_duration": 384929000
+  }
+}

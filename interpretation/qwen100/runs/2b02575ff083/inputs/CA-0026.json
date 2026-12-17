@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "title": "House",
+    "artist": "Rachel Whiteread",
+    "year": "1993"
+  },
+  "query": "House Rachel Whiteread",
+  "image_sha256": "4f55abdf77df7fd1ba3e623b899a8f390cc0495bb553bd563d7d37d7d65b9557",
+  "retrieved": []
+}

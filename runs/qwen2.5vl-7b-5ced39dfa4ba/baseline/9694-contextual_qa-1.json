@@ -1,0 +1,28 @@
+{
+  "id": "9694-contextual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "The Artist in His Museum",
+    "question": "when this painting was depicted?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "4a7de2a0e1e5782216f52dc8b96abc8c42f61aebf4d9dd56ce0d5efa71a49d54",
+  "source": null,
+  "answer": "1812",
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T17:53:59.613847Z",
+    "message": {
+      "role": "assistant",
+      "content": "1812"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 178248708,
+    "load_duration": 3606125,
+    "prompt_eval_count": 1167,
+    "prompt_eval_duration": 84925000,
+    "eval_count": 5,
+    "eval_duration": 69523000
+  }
+}

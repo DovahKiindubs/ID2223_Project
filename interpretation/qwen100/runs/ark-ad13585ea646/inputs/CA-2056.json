@@ -1,0 +1,60 @@
+{
+  "fields": {
+    "title": "Lichtblitz [alternativer Titel: mosstrut zkm]",
+    "artist": "Leonardo Mosso",
+    "year": "2005"
+  },
+  "query": "Lichtblitz [alternativer Titel: mosstrut zkm] Leonardo Mosso",
+  "image_sha256": "331445199e5485f63d71e4cfb100823bb7d562842c5eba0b9daa5e009a7d58ce",
+  "retrieved": [
+    {
+      "id": "kinetic-art",
+      "title": "Kinetic art / 运动机构、空气与时间变化",
+      "text": "动态艺术使实际运动参与作品的外观和持续时间。动力可以来自电机，也可以来自空气流动；转轴、吊点和部件之间的间隙提示它们可能怎样移动。静态照片只能显示一个状态，不能单凭形状确认运动频率、是否由观众触发，或是否存在闭环控制。视觉错觉造成的运动感是另一个机制。",
+      "source": "https://www.tate.org.uk/art/art-terms/k/kinetic-art",
+      "score": 8.033,
+      "trace": {
+        "visible_features": [
+          "hanging_structure",
+          "light_array"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "digital_art",
+      "title": "Digital art: computation, image production, artificial intelligence and interaction",
+      "text": "Digital art is made or presented with digital technology. It includes computer-generated images, digitally manipulated recordings and interfaces through which audiences can affect an outcome. Tate's history includes early program-based drawing and later developments in image editing and interactivity. Digital production and artificial intelligence are not synonyms: the actual system and its role must be established. Likewise, a photograph of an artwork cannot alone establish whether software generated its form.",
+      "source": "https://www.tate.org.uk/art/art-terms/d/digital-art",
+      "score": 3.6763,
+      "trace": {
+        "visible_features": [
+          "light_array"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    },
+    {
+      "id": "installation",
+      "title": "Installation art: space, audience, immersion and aesthetic experience",
+      "text": "Installation art often organizes mixed media into a spatial experience, sometimes for a specific site or temporary period. A viewer may move through the work, walk around it or encounter it from a restricted position. The relation among materials, space and spectators matters to the unified experience. Light and sound may be important even when a photograph cannot record their effects. An image of an installation provides incomplete evidence of how audiences experience it.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/installation-art",
+      "score": 3.2834,
+      "trace": {
+        "visible_features": [
+          "industrial_hall"
+        ],
+        "catalog_features": [],
+        "catalog_source": null,
+        "query_terms": [],
+        "graph_path": null
+      }
+    }
+  ]
+}

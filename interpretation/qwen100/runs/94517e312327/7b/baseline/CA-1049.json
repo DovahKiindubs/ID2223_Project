@@ -1,0 +1,41 @@
+{
+  "work": "CA-1049",
+  "arm": "baseline",
+  "model": "qwen2.5vl:7b",
+  "image_sha256": "8839ebc40f9008f0f970b68d8f5431767db12301d8846ed1e8b4c5ee993d93f8",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "这张照片展示了两个人物，一个是真人，另一个是假人，他们并排站立，背景是黑色的。照片的构图和对比强烈，突出了人物的轮廓和质感。真人和假人的并排放置可能象征着真实与虚构、自然与人造的对比。",
+    "I": 2,
+    "B": 3,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 4,
+    "N": 0,
+    "F": 4,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:7b",
+    "created_at": "2026-12-16T20:09:42.406753Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"这张照片展示了两个人物，一个是真人，另一个是假人，他们并排站立，背景是黑色的。照片的构图和对比强烈，突出了人物的轮廓和质感。真人和假人的并排放置可能象征着真实与虚构、自然与人造的对比。\",\n\n \"I\": 2,\n \"B\": 3,\n \"M\": 0,\n \"P\": 0,\n \"C\": 0,\n \"G\": 0,\n \"V\": 0,\n \"A\": 0,\n \"T\": 0,\n \"E\": 0,\n \"O\": 4,\n \"N\": 0,\n \"F\": 4,\n \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3169904875,
+    "load_duration": 2102583,
+    "prompt_eval_count": 2013,
+    "prompt_eval_duration": 78528000,
+    "eval_count": 154,
+    "eval_duration": 3026451000
+  },
+  "format_retry": 0
+}

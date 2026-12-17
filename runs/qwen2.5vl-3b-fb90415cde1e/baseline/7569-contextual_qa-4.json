@@ -1,0 +1,28 @@
+{
+  "id": "7569-contextual_qa-4",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Mistress and Maid",
+    "question": "what Vermeer was known for?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "7041f5a3377d713a7086ab00dc58533acbba5955f2905a3045b7cc828cad6603",
+  "source": null,
+  "answer": "Mistress and Maid",
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T17:44:19.159841Z",
+    "message": {
+      "role": "assistant",
+      "content": "Mistress and Maid"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1266760417,
+    "load_duration": 3179959,
+    "prompt_eval_count": 1316,
+    "prompt_eval_duration": 1201154000,
+    "eval_count": 6,
+    "eval_duration": 46241000
+  }
+}

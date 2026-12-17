@@ -1,0 +1,40 @@
+{
+  "work": "CA-0193",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "e423bac4da7a3a2012d9bb1fe282e37dedd3a94c1238278985c3bb12a0b33191",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "This image depicts a residential neighborhood with houses featuring tiled roofs and red shutters. The foreground shows a construction site with wooden beams, suggesting ongoing development or renovation. The presence of a streetlamp and a parked car in the driveway indicates a typical suburban setting. The image does not provide explicit information about the social, economic, or political aspects of the neighborhood.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 2
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:46:12.890834Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"This image depicts a residential neighborhood with houses featuring tiled roofs and red shutters. The foreground shows a construction site with wooden beams, suggesting ongoing development or renovation. The presence of a streetlamp and a parked car in the driveway indicates a typical suburban setting. The image does not provide explicit information about the social, economic, or political aspects of the neighborhood.\",\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 0,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 3,\n  \"S\": 2\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3260222375,
+    "load_duration": 3548667,
+    "prompt_eval_count": 2059,
+    "prompt_eval_duration": 1265223000,
+    "eval_count": 181,
+    "eval_duration": 1964885000
+  }
+}

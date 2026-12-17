@@ -1,0 +1,54 @@
+{
+  "id": "10778-visual_qa-1",
+  "arm": "baseline",
+  "input_text": {
+    "painting_title": "Olympia",
+    "question": "what is the woman in the background holding?",
+    "catalog_evidence": {}
+  },
+  "image_sha256": "fbd9c3fb1ac640f91e9c9fd7747086864806f1f09e63c88e90d3d3ddb9f80973",
+  "source": null,
+  "answer": "a bouquet of flowers",
+  "raw": {
+    "created_at": 1797441782,
+    "id": "resp_03AaJ_4QB9rBgJUgAAAAB9aFaGAQLbGeRLfRSKwwCMaxxityUPPeU",
+    "max_output_tokens": 100,
+    "model": "deepseek-v4-1-flash-261017",
+    "object": "response",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "a bouquet of flowers"
+          }
+        ],
+        "status": "completed",
+        "id": "msg_03AaJ_4QNQrBgJUgAAAAB9aFaGAQI66WuWmhpZRQCMaxxityUPPeU"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "service_tier": "default",
+    "status": "completed",
+    "temperature": 0,
+    "usage": {
+      "input_tokens": 508,
+      "output_tokens": 4,
+      "total_tokens": 512,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "caching": {
+      "type": "disabled"
+    },
+    "store": false
+  }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "start": "video",
+    "relation": "uses_medium",
+    "end": "installation"
+  },
+  {
+    "start": "video",
+    "relation": "compare",
+    "end": "v2_cyber2"
+  },
+  {
+    "start": "sound-art",
+    "relation": "uses_medium",
+    "end": "installation"
+  },
+  {
+    "start": "sound-art",
+    "relation": "compare",
+    "end": "interactive-art"
+  },
+  {
+    "start": "site-specific",
+    "relation": "compare",
+    "end": "land_art"
+  },
+  {
+    "start": "site-specific",
+    "relation": "related",
+    "end": "public-art"
+  },
+  {
+    "start": "archive",
+    "relation": "related",
+    "end": "individual_collective_memory"
+  },
+  {
+    "start": "archive",
+    "relation": "compare",
+    "end": "testimony_witnessing"
+  },
+  {
+    "start": "portrait",
+    "relation": "related",
+    "end": "identity_politics"
+  },
+  {
+    "start": "portrait",
+    "relation": "compare",
+    "end": "feminist_aesthetics"
+  },
+  {
+    "start": "collage",
+    "relation": "related",
+    "end": "photomontage"
+  },
+  {
+    "start": "collage",
+    "relation": "compare",
+    "end": "assemblage"
+  },
+  {
+    "start": "photomontage",
+    "relation": "related",
+    "end": "appropriation"
+  },
+  {
+    "start": "photomontage",
+    "relation": "compare",
+    "end": "documentary-photography"
+  },
+  {
+    "start": "assemblage",
+    "relation": "related",
+    "end": "readymade"
+  },
+  {
+    "start": "assemblage",
+    "relation": "compare",
+    "end": "collage"
+  },
+  {
+    "start": "kinetic-art",
+    "relation": "related",
+    "end": "v2_cyber2"
+  },
+  {
+    "start": "kinetic-art",
+    "relation": "compare",
+    "end": "op-art"
+  },
+  {
+    "start": "interactive-art",
+    "relation": "related",
+    "end": "v2_cyber2"
+  },
+  {
+    "start": "interactive-art",
+    "relation": "compare",
+    "end": "relational_aesthetics"
+  },
+  {
+    "start": "body-art",
+    "relation": "related",
+    "end": "performance"
+  },
+  {
+    "start": "body-art",
+    "relation": "compare",
+    "end": "v2_pain3"
+  },
+  {
+    "start": "relief",
+    "relation": "compare",
+    "end": "sculpture"
+  },
+  {
+    "start": "relief",
+    "relation": "related",
+    "end": "v2_form"
+  },
+  {
+    "start": "op-art",
+    "relation": "compare",
+    "end": "kinetic-art"
+  },
+  {
+    "start": "op-art",
+    "relation": "related",
+    "end": "abstract-art"
+  },
+  {
+    "start": "monochrome",
+    "relation": "related",
+    "end": "v2_form"
+  },
+  {
+    "start": "monochrome",
+    "relation": "compare",
+    "end": "relief"
+  },
+  {
+    "start": "documentary-photography",
+    "relation": "related",
+    "end": "archive"
+  },
+  {
+    "start": "documentary-photography",
+    "relation": "compare",
+    "end": "portrait"
+  },
+  {
+    "start": "public-art",
+    "relation": "related",
+    "end": "site-specific"
+  },
+  {
+    "start": "public-art",
+    "relation": "compare",
+    "end": "activist_art"
+  },
+  {
+    "start": "sculpture",
+    "relation": "related",
+    "end": "v2_form"
+  },
+  {
+    "start": "sculpture",
+    "relation": "compare",
+    "end": "relief"
+  },
+  {
+    "start": "abstract-art",
+    "relation": "related",
+    "end": "v2_form"
+  },
+  {
+    "start": "abstract-art",
+    "relation": "compare",
+    "end": "op-art"
+  },
+  {
+    "start": "readymade",
+    "relation": "related",
+    "end": "conceptual_art"
+  },
+  {
+    "start": "readymade",
+    "relation": "compare",
+    "end": "appropriation"
+  }
+]

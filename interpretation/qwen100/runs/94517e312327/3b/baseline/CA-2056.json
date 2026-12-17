@@ -1,0 +1,40 @@
+{
+  "work": "CA-2056",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "331445199e5485f63d71e4cfb100823bb7d562842c5eba0b9daa5e009a7d58ce",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "身份与再现：作品中没有明确的人物或作者身份，因此得分较低。",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 0
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:45:49.051039Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"身份与再现：作品中没有明确的人物或作者身份，因此得分较低。\", \"I\": 0, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 0, \"S\": 0 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2412564792,
+    "load_duration": 5333542,
+    "prompt_eval_count": 2106,
+    "prompt_eval_duration": 1258758000,
+    "eval_count": 112,
+    "eval_duration": 1114010000
+  }
+}

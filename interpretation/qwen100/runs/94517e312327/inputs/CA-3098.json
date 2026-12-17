@@ -1,0 +1,51 @@
+{
+  "fields": {
+    "title": "Marcados",
+    "artist": "Claudia Andujar",
+    "year": "1981-83",
+    "visual_description": "Black-and-white mugshots of diverse individuals, numbered 1 to 12, arranged in a 3x3 grid."
+  },
+  "image_sha256": "eef04fd5e667ed9d35735ac332aa5684e6f06ab84ee087ab8739c7cb8cadf8a9",
+  "retrieved": [
+    {
+      "id": "activist_art",
+      "title": "Activist art: resistance, political action and community agency",
+      "text": "Activist art aims to intervene in political or social arrangements rather than only depict them. Tate describes artists addressing cultural power structures and working with individuals or communities, often in public settings. Its relation to action distinguishes it from an image that merely illustrates a political topic. Evidence of an intervention, its participants and the situation it addresses is important when evaluating activist claims.",
+      "source": "https://www.tate.org.uk/art/art-terms/a/activist-art",
+      "status": "source_checked",
+      "similarity": 0.107674
+    },
+    {
+      "id": "migration_borders",
+      "title": "Immigration: borders, exclusion, citizenship, refugees and sovereignty",
+      "text": "Immigration generally concerns moving to another country for an indefinite stay, distinct from brief visits. Philosophical disputes concern states' rights to exclude and individuals' claims to admission or movement. Refugee protection, family reunion, labor recruitment and irregular migration introduce different obligations and vulnerabilities. The entry presents competing arguments rather than a single settled solution. Border crossing alone does not establish that a person is a refugee or in exile.",
+      "source": "https://plato.stanford.edu/entries/immigration/",
+      "status": "source_checked",
+      "similarity": 0.093588
+    },
+    {
+      "id": "identity_politics",
+      "title": "Identity politics: race, gender, belonging and representation",
+      "text": "Tate places identity politics in an anti-authoritarian political and cultural movement concerned with identity, repression, inequality and injustice, often through marginalized experiences. Its artistic context includes Black civil rights, second-wave feminism and gay and lesbian liberation. Debates concerned what art should be made, for whom, and how a less Western-centered art history could be written. This is a historical account of a movement, not evidence that every depiction of an identifiable person addresses identity politics.",
+      "source": "https://www.tate.org.uk/art/art-terms/i/identity-politics",
+      "status": "source_checked",
+      "similarity": 0.091804
+    }
+  ],
+  "caption_response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:42:10.937717Z",
+    "message": {
+      "role": "assistant",
+      "content": "Black-and-white mugshots of diverse individuals, numbered 1 to 12, arranged in a 3x3 grid."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1418814750,
+    "load_duration": 4453459,
+    "prompt_eval_count": 1091,
+    "prompt_eval_duration": 1141095000,
+    "eval_count": 27,
+    "eval_duration": 248052000
+  }
+}

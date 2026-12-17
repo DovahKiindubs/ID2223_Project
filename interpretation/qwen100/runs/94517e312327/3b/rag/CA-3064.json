@@ -1,0 +1,44 @@
+{
+  "work": "CA-3064",
+  "arm": "rag",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "f53dfd532b09b34a4d779fd38463c028416d9b7100e7ba39bd1961d45ed1fce0",
+  "source_ids": [
+    "v2_conscious",
+    "v2_exile3",
+    "v2_pain3"
+  ],
+  "answer": {
+    "interpretation": "This image is a world map with various regions highlighted in green and pink, and red lines connecting different parts of the world. The map also has white dots scattered across the map. The map appears to be a representation of migration patterns, with the red lines possibly indicating routes of travel and the white dots representing specific locations.",
+    "I": 0,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 3,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 0,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:38.727049Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"interpretation\": \"This image is a world map with various regions highlighted in green and pink, and red lines connecting different parts of the world. The map also has white dots scattered across the map. The map appears to be a representation of migration patterns, with the red lines possibly indicating routes of travel and the white dots representing specific locations.\",\n  \"I\": 0,\n  \"B\": 0,\n  \"M\": 0,\n  \"P\": 0,\n  \"C\": 0,\n  \"G\": 3,\n  \"V\": 0,\n  \"A\": 0,\n  \"T\": 0,\n  \"E\": 0,\n  \"O\": 0,\n  \"N\": 0,\n  \"F\": 0,\n  \"S\": 3\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1990769584,
+    "load_duration": 3728584,
+    "prompt_eval_count": 2265,
+    "prompt_eval_duration": 126462000,
+    "eval_count": 174,
+    "eval_duration": 1808990000
+  }
+}

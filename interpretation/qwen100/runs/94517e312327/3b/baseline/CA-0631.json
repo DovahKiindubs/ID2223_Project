@@ -1,0 +1,40 @@
+{
+  "work": "CA-0631",
+  "arm": "baseline",
+  "model": "qwen2.5vl:3b",
+  "image_sha256": "3687e33f1f8fd633da893bc84be6ca0239f551ebd4062d302a13f74640337399",
+  "source_ids": [],
+  "answer": {
+    "interpretation": "身份与再现：作品中没有明确的人物或作者身份，但通过建筑和环境的描绘，可能暗示了某种社会或文化背景。",
+    "I": 1,
+    "B": 0,
+    "M": 0,
+    "P": 0,
+    "C": 0,
+    "G": 0,
+    "V": 0,
+    "A": 0,
+    "T": 0,
+    "E": 0,
+    "O": 0,
+    "N": 0,
+    "F": 3,
+    "S": 3
+  },
+  "raw": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-16T19:49:02.39066Z",
+    "message": {
+      "role": "assistant",
+      "content": "{ \"interpretation\": \"身份与再现：作品中没有明确的人物或作者身份，但通过建筑和环境的描绘，可能暗示了某种社会或文化背景。\", \"I\": 1, \"B\": 0, \"M\": 0, \"P\": 0, \"C\": 0, \"G\": 0, \"V\": 0, \"A\": 0, \"T\": 0, \"E\": 0, \"O\": 0, \"N\": 0, \"F\": 3, \"S\": 3 }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2665623709,
+    "load_duration": 2202459,
+    "prompt_eval_count": 2030,
+    "prompt_eval_duration": 1307902000,
+    "eval_count": 125,
+    "eval_duration": 1334450000
+  }
+}
